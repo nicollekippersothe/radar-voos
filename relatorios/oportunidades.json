@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-28 11:31",
+ "atualizado_em": "2026-11-28 12:01",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -8,18 +8,18 @@
    "data": "2026-11-28",
    "destino": "RIO",
    "detectado_em": "2026-11-27 04:01",
-   "horas_ate_saida": 6.7,
+   "horas_ate_saida": 5.7,
    "id": "00ecc5f194",
-   "mediana_rota": 2352,
+   "mediana_rota": null,
    "menor_preco": 555,
    "origem": "NAT",
    "paradas": 0,
    "preco": 599,
    "preco_inicial": 555,
    "saida": "17:45",
-   "status": "voltou",
+   "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-11-28 11:01",
+   "ultima_vista": "2026-11-28 12:01",
    "voos_parecidos": 0
   },
   "011bbf94fc": {
@@ -1037,7 +1037,7 @@
    "data": "2026-11-28",
    "destino": "VIX",
    "detectado_em": "2026-11-27 18:01",
-   "horas_ate_saida": 7.5,
+   "horas_ate_saida": 7.0,
    "id": "619d084953",
    "mediana_rota": 1721,
    "menor_preco": 288,
@@ -1048,7 +1048,7 @@
    "saida": "19:00",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-11-28 11:31",
+   "ultima_vista": "2026-11-28 12:01",
    "voos_parecidos": 1
   },
   "61e89c68e9": {
@@ -1499,7 +1499,7 @@
    "data": "2026-11-29",
    "destino": "SAO",
    "detectado_em": "2026-11-28 11:31",
-   "horas_ate_saida": 23.3,
+   "horas_ate_saida": 22.8,
    "id": "9a49e9d08a",
    "mediana_rota": 2124,
    "menor_preco": 321,
@@ -1510,7 +1510,7 @@
    "saida": "10:50",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-11-28 11:31",
+   "ultima_vista": "2026-11-28 12:01",
    "voos_parecidos": 1
   },
   "9b0519cbc3": {
@@ -2186,25 +2186,25 @@
    "voos_parecidos": 0
   },
   "f35f936410": {
-   "base": 638,
-   "chegada": "16:00",
+   "base": 313,
+   "chegada": "22:50",
    "companhia": "Gol",
    "data": "2026-11-28",
    "destino": "FLN",
    "detectado_em": "2026-11-27 17:01",
-   "horas_ate_saida": 5.4,
+   "horas_ate_saida": 9.2,
    "id": "f35f936410",
-   "mediana_rota": null,
+   "mediana_rota": 2101,
    "menor_preco": 177,
    "origem": "RIO",
    "paradas": 0,
-   "preco": 263,
+   "preco": 177,
    "preco_inicial": 213,
-   "saida": "14:25",
-   "status": "voltou",
-   "tipo": "queda",
-   "ultima_vista": "2026-11-28 09:01",
-   "voos_parecidos": 0
+   "saida": "21:15",
+   "status": "aberta",
+   "tipo": "barato",
+   "ultima_vista": "2026-11-28 12:01",
+   "voos_parecidos": 1
   },
   "f3a1822ab6": {
    "base": 3248,
