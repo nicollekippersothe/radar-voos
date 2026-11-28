@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-28 16:01",
+ "atualizado_em": "2026-11-28 16:31",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -8,7 +8,7 @@
    "data": "2026-11-28",
    "destino": "RIO",
    "detectado_em": "2026-11-27 04:01",
-   "horas_ate_saida": 1.7,
+   "horas_ate_saida": 1.2,
    "id": "00ecc5f194",
    "mediana_rota": 2238,
    "menor_preco": 555,
@@ -19,7 +19,7 @@
    "saida": "17:45",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-11-28 16:01",
+   "ultima_vista": "2026-11-28 16:31",
    "voos_parecidos": 0
   },
   "011bbf94fc": {
@@ -458,7 +458,7 @@
    "preco": 1150,
    "preco_inicial": 1276,
    "saida": "19:50",
-   "status": "aberta",
+   "status": "sumiu",
    "tipo": "queda",
    "ultima_vista": "2026-11-28 16:01",
    "voos_parecidos": 0
@@ -995,7 +995,7 @@
    "data": "2026-11-29",
    "destino": "GYN",
    "detectado_em": "2026-11-28 14:01",
-   "horas_ate_saida": 15.2,
+   "horas_ate_saida": 14.7,
    "id": "5d079cffab",
    "mediana_rota": 1715,
    "menor_preco": 361,
@@ -1006,7 +1006,7 @@
    "saida": "07:15",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-11-28 16:01",
+   "ultima_vista": "2026-11-28 16:31",
    "voos_parecidos": 0
   },
   "5e02ba87e6": {
@@ -1079,18 +1079,18 @@
    "data": "2026-11-28",
    "destino": "VIX",
    "detectado_em": "2026-11-27 18:01",
-   "horas_ate_saida": 5.8,
+   "horas_ate_saida": 5.3,
    "id": "619d084953",
    "mediana_rota": 1848,
    "menor_preco": 288,
    "origem": "SAO",
    "paradas": 0,
-   "preco": 294,
+   "preco": 344,
    "preco_inicial": 288,
    "saida": "21:50",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-11-28 16:01",
+   "ultima_vista": "2026-11-28 16:31",
    "voos_parecidos": 1
   },
   "61e89c68e9": {
@@ -1163,18 +1163,18 @@
    "data": "2026-11-29",
    "destino": "SAO",
    "detectado_em": "2026-11-28 13:31",
-   "horas_ate_saida": 19.3,
+   "horas_ate_saida": 18.8,
    "id": "67a97b2996",
    "mediana_rota": 2155,
    "menor_preco": 229,
    "origem": "XAP",
    "paradas": 0,
-   "preco": 229,
+   "preco": 279,
    "preco_inicial": 229,
    "saida": "11:20",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-11-28 16:01",
+   "ultima_vista": "2026-11-28 16:31",
    "voos_parecidos": 0
   },
   "6aa04e8baf": {
@@ -1193,7 +1193,7 @@
    "preco": 411,
    "preco_inicial": 411,
    "saida": "17:00",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-11-28 16:01",
    "voos_parecidos": 0
@@ -1457,7 +1457,7 @@
    "data": "2026-11-29",
    "destino": "REC",
    "detectado_em": "2026-11-28 07:31",
-   "horas_ate_saida": 14.1,
+   "horas_ate_saida": 13.6,
    "id": "8ee2aa18d1",
    "mediana_rota": 2057,
    "menor_preco": 818,
@@ -1468,7 +1468,7 @@
    "saida": "06:05",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-11-28 16:01",
+   "ultima_vista": "2026-11-28 16:31",
    "voos_parecidos": 0
   },
   "90a8c01fc9": {
@@ -1634,7 +1634,7 @@
    "preco": 392,
    "preco_inicial": 318,
    "saida": "22:50",
-   "status": "aberta",
+   "status": "sumiu",
    "tipo": "barato",
    "ultima_vista": "2026-11-28 16:01",
    "voos_parecidos": 0
@@ -1667,19 +1667,19 @@
    "data": "2026-11-28",
    "destino": "BSB",
    "detectado_em": "2026-11-27 05:31",
-   "horas_ate_saida": 4.1,
+   "horas_ate_saida": 3.6,
    "id": "9bd35333bf",
    "mediana_rota": 2106,
    "menor_preco": 322,
    "origem": "SSA",
    "paradas": 0,
-   "preco": 358,
+   "preco": 322,
    "preco_inicial": 418,
    "saida": "20:05",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-11-28 16:01",
-   "voos_parecidos": 1
+   "ultima_vista": "2026-11-28 16:31",
+   "voos_parecidos": 0
   },
   "a02a0a8d7e": {
    "base": 2170,
@@ -1787,13 +1787,13 @@
    "voos_parecidos": 0
   },
   "aa81c81c7b": {
-   "base": 318,
+   "base": 355,
    "chegada": "10:05",
    "companhia": "Gol",
    "data": "2026-11-29",
    "destino": "CGR",
    "detectado_em": "2026-11-28 09:31",
-   "horas_ate_saida": 17.2,
+   "horas_ate_saida": 16.7,
    "id": "aa81c81c7b",
    "mediana_rota": 2078,
    "menor_preco": 392,
@@ -1804,7 +1804,7 @@
    "saida": "09:15",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-11-28 16:01",
+   "ultima_vista": "2026-11-28 16:31",
    "voos_parecidos": 0
   },
   "aa889f7ab8": {
@@ -2024,7 +2024,7 @@
    "data": "2026-11-28",
    "destino": "GYN",
    "detectado_em": "2026-11-27 08:31",
-   "horas_ate_saida": 2.6,
+   "horas_ate_saida": 2.1,
    "id": "d7f7e4ad4f",
    "mediana_rota": 1715,
    "menor_preco": 291,
@@ -2035,8 +2035,8 @@
    "saida": "18:35",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-11-28 16:01",
-   "voos_parecidos": 1
+   "ultima_vista": "2026-11-28 16:31",
+   "voos_parecidos": 0
   },
   "d7fc22d65f": {
    "base": 3022,
@@ -2297,9 +2297,9 @@
    "data": "2026-11-28",
    "destino": "FLN",
    "detectado_em": "2026-11-27 17:01",
-   "horas_ate_saida": 5.2,
+   "horas_ate_saida": 4.7,
    "id": "f35f936410",
-   "mediana_rota": 1619,
+   "mediana_rota": 1752,
    "menor_preco": 177,
    "origem": "RIO",
    "paradas": 0,
@@ -2308,7 +2308,7 @@
    "saida": "21:15",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-11-28 16:01",
+   "ultima_vista": "2026-11-28 16:31",
    "voos_parecidos": 0
   },
   "f3a1822ab6": {
