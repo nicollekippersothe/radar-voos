@@ -1,7 +1,7 @@
 {
  "origem": "FLN",
- "gerado_em": "2026-11-28 02:06",
- "voos_observados": 24469,
+ "gerado_em": "2026-11-28 11:03",
+ "voos_observados": 24654,
  "eventos": 404,
  "duracao_min": {
   "mediana": 45,
@@ -400,9 +400,9 @@
    "companhia": "Gol",
    "paradas": 0,
    "inicio": "2026-11-27 19:59",
-   "fim": "2026-11-27 20:01",
-   "leituras": 2,
-   "duracao_min": 32,
+   "fim": "2026-11-27 21:01",
+   "leituras": 6,
+   "duracao_min": 92,
    "menor_preco": 445,
    "preco_normal": 887,
    "queda_pct": 50,
