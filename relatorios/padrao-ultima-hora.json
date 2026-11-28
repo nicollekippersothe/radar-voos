@@ -1,71 +1,71 @@
 {
- "voos_partidos": 122801,
+ "voos_partidos": 124804,
  "ruido": {
   "leituras_acima_2x_mediana_pct": 0.9,
-  "voos_afetados_pct": 8.3
+  "voos_afetados_pct": 8.2
  },
- "voos_avaliados": 78796,
+ "voos_avaliados": 79910,
  "queda_sustentada": {
-  "20pct": 6.1,
+  "20pct": 6.2,
   "30pct": 3.3
  },
- "alta_sustentada_30pct": 9.7,
+ "alta_sustentada_30pct": 9.6,
  "por_companhia": {
   "Azul": {
-   "voos": 19427,
-   "queda20_pct": 6.2
+   "voos": 19664,
+   "queda20_pct": 6.4
   },
   "LATAM": {
-   "voos": 35320,
+   "voos": 35854,
    "queda20_pct": 6.0
   },
   "Gol": {
-   "voos": 24031,
-   "queda20_pct": 6.2
+   "voos": 24374,
+   "queda20_pct": 6.4
   }
  },
  "por_faixa_de_saida": {
   "00-02h": {
-   "voos": 1397,
-   "queda20_pct": 3.6
+   "voos": 1419,
+   "queda20_pct": 3.7
   },
   "03-05h": {
-   "voos": 6072,
-   "queda20_pct": 5.4
+   "voos": 6158,
+   "queda20_pct": 5.5
   },
   "06-08h": {
-   "voos": 11890,
-   "queda20_pct": 4.5
+   "voos": 12073,
+   "queda20_pct": 4.6
   },
   "09-11h": {
-   "voos": 13146,
+   "voos": 13301,
    "queda20_pct": 4.1
   },
   "12-14h": {
-   "voos": 11811,
+   "voos": 11888,
    "queda20_pct": 5.4
   },
   "15-17h": {
-   "voos": 13996,
-   "queda20_pct": 6.5
+   "voos": 14221,
+   "queda20_pct": 6.6
   },
   "18-20h": {
-   "voos": 13380,
-   "queda20_pct": 8.4
+   "voos": 13614,
+   "queda20_pct": 8.6
   },
   "21-23h": {
-   "voos": 7104,
-   "queda20_pct": 9.5
+   "voos": 7236,
+   "queda20_pct": 9.7
   }
  },
- "achados": 170,
+ "achados": 185,
  "achados_pct": 0.2,
  "preco_final_8h": {
   "mediana": 2559,
   "ate_500_pct": 0.4
  },
  "floripa": {
-  "voos": 5194,
+  "voos": 5269,
   "menor_final": 185
  },
  "melhores_achados": [
@@ -134,6 +134,14 @@
    "final": 210
   },
   {
+   "trecho": "FLN-POA",
+   "data": "2026-11-27",
+   "saida": "22:35",
+   "cia": "Gol",
+   "base": 1590,
+   "final": 208
+  },
+  {
    "trecho": "SAO-FLN",
    "data": "2026-11-24",
    "saida": "15:05",
@@ -158,6 +166,14 @@
    "final": 228
   },
   {
+   "trecho": "SAO-VIX",
+   "data": "2026-11-27",
+   "saida": "21:50",
+   "cia": "Gol",
+   "base": 1721,
+   "final": 244
+  },
+  {
    "trecho": "XAP-SAO",
    "data": "2026-10-24",
    "saida": "14:50",
@@ -172,26 +188,10 @@
    "cia": "Gol",
    "base": 2173,
    "final": 334
-  },
-  {
-   "trecho": "XAP-FLN",
-   "data": "2026-11-10",
-   "saida": "17:00",
-   "cia": "Azul",
-   "base": 2793,
-   "final": 432
-  },
-  {
-   "trecho": "SAO-XAP",
-   "data": "2026-10-25",
-   "saida": "07:30",
-   "cia": "LATAM",
-   "base": 1937,
-   "final": 306
   }
  ],
  "periodo": [
   "2026-09-30T15:19",
-  "2026-11-27T16:01"
+  "2026-11-28T14:31"
  ]
 }
