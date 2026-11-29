@@ -1,5 +1,6 @@
 import { Instrument_Sans, Space_Mono, Archivo } from "next/font/google";
 import { Nav } from "./nav";
+import { Voltar } from "./voltar";
 import "./globals.css";
 
 const AUTOR = process.env.NEXT_PUBLIC_AUTOR || "Nicolle";
@@ -51,7 +52,9 @@ export default function Layout({ children }) {
             <Nav />
           </div>
         </header>
-        <main id="conteudo" className="shell flex-1 pb-[6em] pt-[3em]">{children}</main>
+        <main id="conteudo" className="shell flex-1 pb-[6em] pt-[3em]">{children}
+          <Voltar />
+        </main>
         <footer className="shell border-t py-[2em] text-[0.85em] text-muted-foreground">
           <div className="flex flex-col gap-[1.25em] sm:flex-row sm:items-start sm:justify-between">
             <div className="flex max-w-[52ch] flex-col gap-[0.5em]">
