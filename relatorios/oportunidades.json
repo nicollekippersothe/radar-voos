@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29 20:01",
+ "atualizado_em": "2026-11-29 20:31",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -596,7 +596,7 @@
    "data": "2026-11-30",
    "destino": "SAO",
    "detectado_em": "2026-11-29 13:31",
-   "horas_ate_saida": 22.3,
+   "horas_ate_saida": 21.8,
    "id": "384db7f124",
    "mediana_rota": 2155,
    "menor_preco": 329,
@@ -607,7 +607,7 @@
    "saida": "18:20",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-11-29 20:01",
+   "ultima_vista": "2026-11-29 20:31",
    "voos_parecidos": 0
   },
   "39563a6561": {
@@ -731,7 +731,7 @@
    "preco": 1276,
    "preco_inicial": 1276,
    "saida": "20:55",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-11-29 20:01",
    "voos_parecidos": 0
@@ -1205,7 +1205,7 @@
    "data": "2026-11-30",
    "destino": "SAO",
    "detectado_em": "2026-11-29 05:01",
-   "horas_ate_saida": 17.0,
+   "horas_ate_saida": 16.5,
    "id": "771782ca87",
    "mediana_rota": 1725,
    "menor_preco": 299,
@@ -1216,7 +1216,7 @@
    "saida": "13:00",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-11-29 20:01",
+   "ultima_vista": "2026-11-29 20:31",
    "voos_parecidos": 6
   },
   "7bf143551a": {
@@ -1886,7 +1886,7 @@
    "preco": 276,
    "preco_inicial": 276,
    "saida": "16:25",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-11-29 20:01",
    "voos_parecidos": 0
@@ -1907,7 +1907,7 @@
    "preco": 1072,
    "preco_inicial": 1072,
    "saida": "22:15",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-11-29 20:01",
    "voos_parecidos": 0
@@ -2082,23 +2082,23 @@
   },
   "da690badfd": {
    "base": 284,
-   "chegada": "19:25",
+   "chegada": "21:40",
    "companhia": "Gol",
    "data": "2026-11-30",
    "destino": "RIO",
    "detectado_em": "2026-11-29 16:01",
-   "horas_ate_saida": 22.0,
+   "horas_ate_saida": 23.6,
    "id": "da690badfd",
    "mediana_rota": 1592,
-   "menor_preco": 445,
+   "menor_preco": 334,
    "origem": "FLN",
    "paradas": 0,
-   "preco": 445,
+   "preco": 334,
    "preco_inicial": 445,
-   "saida": "18:00",
+   "saida": "20:10",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-11-29 20:01",
+   "ultima_vista": "2026-11-29 20:31",
    "voos_parecidos": 0
   },
   "e256fcb540": {
