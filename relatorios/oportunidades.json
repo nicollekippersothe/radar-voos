@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29 09:31",
+ "atualizado_em": "2026-11-29 10:01",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -1970,7 +1970,7 @@
    "preco": 299,
    "preco_inicial": 299,
    "saida": "13:10",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-11-29 09:31",
    "voos_parecidos": 4
