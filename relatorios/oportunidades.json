@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29 04:31",
+ "atualizado_em": "2026-11-29 05:01",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -1046,7 +1046,7 @@
    "preco": 229,
    "preco_inicial": 229,
    "saida": "11:20",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-11-29 04:31",
    "voos_parecidos": 0
@@ -1133,6 +1133,27 @@
    "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-11-24 05:01",
+   "voos_parecidos": 0
+  },
+  "771782ca87": {
+   "base": 299,
+   "chegada": "06:30",
+   "companhia": "Gol",
+   "data": "2026-11-30",
+   "destino": "SAO",
+   "detectado_em": "2026-11-29 05:01",
+   "horas_ate_saida": 23.8,
+   "id": "771782ca87",
+   "mediana_rota": 1725,
+   "menor_preco": 299,
+   "origem": "GYN",
+   "paradas": 0,
+   "preco": 299,
+   "preco_inicial": 299,
+   "saida": "04:50",
+   "status": "aberta",
+   "tipo": "barato",
+   "ultima_vista": "2026-11-29 05:01",
    "voos_parecidos": 0
   },
   "7bf143551a": {
@@ -1352,9 +1373,9 @@
    "data": "2026-11-29",
    "destino": "REC",
    "detectado_em": "2026-11-29 03:01",
-   "horas_ate_saida": 16.9,
+   "horas_ate_saida": 16.4,
    "id": "938506da93",
-   "mediana_rota": 1536,
+   "mediana_rota": 1540,
    "menor_preco": 480,
    "origem": "BSB",
    "paradas": 0,
@@ -1363,7 +1384,7 @@
    "saida": "21:25",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-11-29 04:31",
+   "ultima_vista": "2026-11-29 05:01",
    "voos_parecidos": 0
   },
   "9453967871": {
@@ -1919,7 +1940,7 @@
    "data": "2026-11-29",
    "destino": "SAO",
    "detectado_em": "2026-11-28 17:01",
-   "horas_ate_saida": 8.7,
+   "horas_ate_saida": 8.2,
    "id": "e256fcb540",
    "mediana_rota": 1725,
    "menor_preco": 299,
@@ -1930,8 +1951,8 @@
    "saida": "13:10",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-11-29 04:31",
-   "voos_parecidos": 8
+   "ultima_vista": "2026-11-29 05:01",
+   "voos_parecidos": 6
   },
   "e271354fb3": {
    "base": 1703,
