@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-28 22:01",
+ "atualizado_em": "2026-11-28 22:31",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -1163,7 +1163,7 @@
    "data": "2026-11-29",
    "destino": "SAO",
    "detectado_em": "2026-11-28 13:31",
-   "horas_ate_saida": 13.3,
+   "horas_ate_saida": 12.8,
    "id": "67a97b2996",
    "mediana_rota": 2155,
    "menor_preco": 229,
@@ -1174,7 +1174,7 @@
    "saida": "11:20",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-11-28 22:01",
+   "ultima_vista": "2026-11-28 22:31",
    "voos_parecidos": 0
   },
   "6aa04e8baf": {
@@ -1583,7 +1583,7 @@
    "data": "2026-11-29",
    "destino": "SAO",
    "detectado_em": "2026-11-28 11:31",
-   "horas_ate_saida": 7.2,
+   "horas_ate_saida": 6.7,
    "id": "9a49e9d08a",
    "mediana_rota": 2124,
    "menor_preco": 321,
@@ -1594,7 +1594,7 @@
    "saida": "05:15",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-11-28 22:01",
+   "ultima_vista": "2026-11-28 22:31",
    "voos_parecidos": 2
   },
   "9b0519cbc3": {
@@ -1997,13 +1997,13 @@
    "voos_parecidos": 0
   },
   "d792980bd7": {
-   "base": 1775,
+   "base": 1711,
    "chegada": "10:55",
    "companhia": "Gol",
    "data": "2026-11-29",
    "destino": "SAO",
    "detectado_em": "2026-11-28 07:07",
-   "horas_ate_saida": 11.2,
+   "horas_ate_saida": 10.7,
    "id": "d792980bd7",
    "mediana_rota": 1739,
    "menor_preco": 300,
@@ -2014,7 +2014,7 @@
    "saida": "09:15",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-11-28 22:01",
+   "ultima_vista": "2026-11-28 22:31",
    "voos_parecidos": 0
   },
   "d7f7e4ad4f": {
@@ -2150,7 +2150,7 @@
    "data": "2026-11-29",
    "destino": "SAO",
    "detectado_em": "2026-11-28 17:01",
-   "horas_ate_saida": 18.7,
+   "horas_ate_saida": 18.2,
    "id": "e256fcb540",
    "mediana_rota": 1725,
    "menor_preco": 299,
@@ -2161,7 +2161,7 @@
    "saida": "16:45",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-11-28 22:01",
+   "ultima_vista": "2026-11-28 22:31",
    "voos_parecidos": 8
   },
   "e271354fb3": {
