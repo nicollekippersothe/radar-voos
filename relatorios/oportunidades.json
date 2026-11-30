@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30 12:31",
+ "atualizado_em": "2026-11-30 13:01",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -1805,6 +1805,27 @@
    "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-11-28 17:31",
+   "voos_parecidos": 0
+  },
+  "c664d1ab6a": {
+   "base": 3046,
+   "chegada": "23:25",
+   "companhia": "LATAM",
+   "data": "2026-11-30",
+   "destino": "SAO",
+   "detectado_em": "2026-11-30 13:01",
+   "horas_ate_saida": 6.9,
+   "id": "c664d1ab6a",
+   "mediana_rota": 3046,
+   "menor_preco": 1276,
+   "origem": "FOR",
+   "paradas": 0,
+   "preco": 1276,
+   "preco_inicial": 1276,
+   "saida": "19:55",
+   "status": "aberta",
+   "tipo": "queda",
+   "ultima_vista": "2026-11-30 13:01",
    "voos_parecidos": 0
   },
   "c71070a9a7": {
