@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30 19:01",
+ "atualizado_em": "2026-11-30 19:31",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -59,7 +59,7 @@
    "preco": 212,
    "preco_inicial": 212,
    "saida": "08:15",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-11-30 19:01",
    "voos_parecidos": 1
@@ -143,7 +143,7 @@
    "preco": 568,
    "preco_inicial": 568,
    "saida": "17:55",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-11-30 19:01",
    "voos_parecidos": 0
@@ -631,6 +631,27 @@
    "ultima_vista": "2026-11-27 23:31",
    "voos_parecidos": 0
   },
+  "3b2e1738ab": {
+   "base": 226,
+   "chegada": "12:20",
+   "companhia": "Gol",
+   "data": "2026-12-01",
+   "destino": "JOI",
+   "detectado_em": "2026-11-30 19:31",
+   "horas_ate_saida": 15.7,
+   "id": "3b2e1738ab",
+   "mediana_rota": 1838,
+   "menor_preco": 226,
+   "origem": "SAO",
+   "paradas": 0,
+   "preco": 226,
+   "preco_inicial": 226,
+   "saida": "11:15",
+   "status": "aberta",
+   "tipo": "barato",
+   "ultima_vista": "2026-11-30 19:31",
+   "voos_parecidos": 0
+  },
   "3f03ba3665": {
    "base": 2773,
    "chegada": "22:10",
@@ -743,7 +764,7 @@
    "data": "2026-12-01",
    "destino": "SAO",
    "detectado_em": "2026-11-30 19:01",
-   "horas_ate_saida": 16.1,
+   "horas_ate_saida": 15.6,
    "id": "4b83ae1dc8",
    "mediana_rota": 2629,
    "menor_preco": 302,
@@ -754,7 +775,7 @@
    "saida": "11:05",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-11-30 19:01",
+   "ultima_vista": "2026-11-30 19:31",
    "voos_parecidos": 1
   },
   "4c23706c19": {
@@ -1088,7 +1109,7 @@
    "preco": 548,
    "preco_inicial": 1842,
    "saida": "20:10",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-11-30 19:01",
    "voos_parecidos": 0
@@ -1238,6 +1259,27 @@
    "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-11-24 05:01",
+   "voos_parecidos": 0
+  },
+  "7664ae3ec5": {
+   "base": 2016,
+   "chegada": "13:45",
+   "companhia": "Gol",
+   "data": "2026-12-01",
+   "destino": "SAO",
+   "detectado_em": "2026-11-30 19:31",
+   "horas_ate_saida": 16.5,
+   "id": "7664ae3ec5",
+   "mediana_rota": 2231,
+   "menor_preco": 674,
+   "origem": "IGU",
+   "paradas": 0,
+   "preco": 674,
+   "preco_inicial": 674,
+   "saida": "12:00",
+   "status": "aberta",
+   "tipo": "queda",
+   "ultima_vista": "2026-11-30 19:31",
    "voos_parecidos": 0
   },
   "771782ca87": {
@@ -1445,7 +1487,7 @@
    "preco": 1518,
    "preco_inicial": 1540,
    "saida": "06:45",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-11-30 19:01",
    "voos_parecidos": 0
@@ -2177,10 +2219,10 @@
    "menor_preco": 375,
    "origem": "FLN",
    "paradas": 0,
-   "preco": 375,
+   "preco": 1818,
    "preco_inicial": 375,
    "saida": "15:15",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-11-30 19:01",
    "voos_parecidos": 0
@@ -2267,6 +2309,27 @@
    "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-11-27 21:01",
+   "voos_parecidos": 0
+  },
+  "e40aef435e": {
+   "base": 2801,
+   "chegada": "21:25",
+   "companhia": "LATAM",
+   "data": "2026-12-01",
+   "destino": "SAO",
+   "detectado_em": "2026-11-30 19:31",
+   "horas_ate_saida": 22.3,
+   "id": "e40aef435e",
+   "mediana_rota": 3046,
+   "menor_preco": 920,
+   "origem": "FOR",
+   "paradas": 0,
+   "preco": 920,
+   "preco_inicial": 920,
+   "saida": "17:50",
+   "status": "aberta",
+   "tipo": "queda",
+   "ultima_vista": "2026-11-30 19:31",
    "voos_parecidos": 0
   },
   "e56a0c141b": {
