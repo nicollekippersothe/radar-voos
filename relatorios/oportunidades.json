@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29 20:31",
+ "atualizado_em": "2026-11-29 21:01",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -596,7 +596,7 @@
    "data": "2026-11-30",
    "destino": "SAO",
    "detectado_em": "2026-11-29 13:31",
-   "horas_ate_saida": 21.8,
+   "horas_ate_saida": 21.3,
    "id": "384db7f124",
    "mediana_rota": 2155,
    "menor_preco": 329,
@@ -607,7 +607,7 @@
    "saida": "18:20",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-11-29 20:31",
+   "ultima_vista": "2026-11-29 21:01",
    "voos_parecidos": 0
   },
   "39563a6561": {
@@ -1205,7 +1205,7 @@
    "data": "2026-11-30",
    "destino": "SAO",
    "detectado_em": "2026-11-29 05:01",
-   "horas_ate_saida": 16.5,
+   "horas_ate_saida": 16.0,
    "id": "771782ca87",
    "mediana_rota": 1725,
    "menor_preco": 299,
@@ -1216,7 +1216,7 @@
    "saida": "13:00",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-11-29 20:31",
+   "ultima_vista": "2026-11-29 21:01",
    "voos_parecidos": 6
   },
   "7bf143551a": {
@@ -2087,7 +2087,7 @@
    "data": "2026-11-30",
    "destino": "RIO",
    "detectado_em": "2026-11-29 16:01",
-   "horas_ate_saida": 23.6,
+   "horas_ate_saida": 23.1,
    "id": "da690badfd",
    "mediana_rota": 1592,
    "menor_preco": 334,
@@ -2098,7 +2098,7 @@
    "saida": "20:10",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-11-29 20:31",
+   "ultima_vista": "2026-11-29 21:01",
    "voos_parecidos": 0
   },
   "e256fcb540": {
@@ -2360,18 +2360,18 @@
    "data": "2026-11-30",
    "destino": "SAO",
    "detectado_em": "2026-11-29 08:31",
-   "horas_ate_saida": 16.5,
+   "horas_ate_saida": 13.5,
    "id": "f83d54e2a8",
-   "mediana_rota": 2081,
+   "mediana_rota": 1946,
    "menor_preco": 321,
    "origem": "CGR",
    "paradas": 0,
    "preco": 321,
    "preco_inicial": 321,
    "saida": "10:30",
-   "status": "voltou",
+   "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-11-29 18:01",
+   "ultima_vista": "2026-11-29 21:01",
    "voos_parecidos": 0
   }
  }
