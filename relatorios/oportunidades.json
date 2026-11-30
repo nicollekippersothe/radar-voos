@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30 17:01",
+ "atualizado_em": "2026-11-30 17:31",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -1037,7 +1037,7 @@
    "data": "2026-11-30",
    "destino": "SAO",
    "detectado_em": "2026-11-30 14:31",
-   "horas_ate_saida": 3.1,
+   "horas_ate_saida": 2.6,
    "id": "64eb876667",
    "mediana_rota": 2231,
    "menor_preco": 548,
@@ -1048,7 +1048,7 @@
    "saida": "20:10",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-11-30 17:01",
+   "ultima_vista": "2026-11-30 17:31",
    "voos_parecidos": 0
   },
   "653e824faa": {
@@ -1324,6 +1324,27 @@
    "ultima_vista": "2026-11-28 01:31",
    "voos_parecidos": 0
   },
+  "7e0c4b778f": {
+   "base": 1410,
+   "chegada": "13:00",
+   "companhia": "Gol",
+   "data": "2026-11-30",
+   "destino": "SAO",
+   "detectado_em": "2026-11-30 17:31",
+   "horas_ate_saida": 5.1,
+   "id": "7e0c4b778f",
+   "mediana_rota": 2421,
+   "menor_preco": 383,
+   "origem": "FLN",
+   "paradas": 2,
+   "preco": 383,
+   "preco_inicial": 383,
+   "saida": "22:35",
+   "status": "aberta",
+   "tipo": "queda",
+   "ultima_vista": "2026-11-30 17:31",
+   "voos_parecidos": 0
+  },
   "80bf0ed882": {
    "base": 313,
    "chegada": "19:30",
@@ -1373,7 +1394,7 @@
    "data": "2026-12-01",
    "destino": "BSB",
    "detectado_em": "2026-11-30 15:31",
-   "horas_ate_saida": 13.7,
+   "horas_ate_saida": 13.2,
    "id": "8356062077",
    "mediana_rota": 2836,
    "menor_preco": 1540,
@@ -1384,8 +1405,8 @@
    "saida": "06:45",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-11-30 17:01",
-   "voos_parecidos": 1
+   "ultima_vista": "2026-11-30 17:31",
+   "voos_parecidos": 0
   },
   "84b3659512": {
    "base": 212,
@@ -1872,12 +1893,12 @@
   },
   "c664d1ab6a": {
    "base": 3046,
-   "chegada": "00:30",
+   "chegada": "23:25",
    "companhia": "LATAM",
    "data": "2026-11-30",
    "destino": "SAO",
    "detectado_em": "2026-11-30 13:01",
-   "horas_ate_saida": 4.0,
+   "horas_ate_saida": 2.4,
    "id": "c664d1ab6a",
    "mediana_rota": 3046,
    "menor_preco": 1276,
@@ -1885,11 +1906,11 @@
    "paradas": 0,
    "preco": 1276,
    "preco_inicial": 1276,
-   "saida": "21:00",
+   "saida": "19:55",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-11-30 17:01",
-   "voos_parecidos": 1
+   "ultima_vista": "2026-11-30 17:31",
+   "voos_parecidos": 0
   },
   "c71070a9a7": {
    "base": 2897,
@@ -2108,7 +2129,7 @@
    "data": "2026-12-01",
    "destino": "XAP",
    "detectado_em": "2026-11-30 16:01",
-   "horas_ate_saida": 22.2,
+   "horas_ate_saida": 21.7,
    "id": "d9246d0ad9",
    "mediana_rota": 2751,
    "menor_preco": 375,
@@ -2119,7 +2140,7 @@
    "saida": "15:15",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-11-30 17:01",
+   "ultima_vista": "2026-11-30 17:31",
    "voos_parecidos": 0
   },
   "da690badfd": {
@@ -2150,7 +2171,7 @@
    "data": "2026-11-30",
    "destino": "IGU",
    "detectado_em": "2026-11-30 15:01",
-   "horas_ate_saida": 5.7,
+   "horas_ate_saida": 5.2,
    "id": "dd9ae61ddb",
    "mediana_rota": 2031,
    "menor_preco": 534,
@@ -2161,7 +2182,7 @@
    "saida": "22:45",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-11-30 17:01",
+   "ultima_vista": "2026-11-30 17:31",
    "voos_parecidos": 0
   },
   "e256fcb540": {
