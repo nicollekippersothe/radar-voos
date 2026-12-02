@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02 09:01",
+ "atualizado_em": "2026-12-02 09:31",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -365,18 +365,18 @@
    "data": "2026-12-02",
    "destino": "XAP",
    "detectado_em": "2026-12-01 16:01",
-   "horas_ate_saida": 14.7,
+   "horas_ate_saida": 5.7,
    "id": "22a338763d",
    "mediana_rota": 2751,
    "menor_preco": 410,
    "origem": "FLN",
    "paradas": 0,
-   "preco": 2668,
+   "preco": 410,
    "preco_inicial": 410,
    "saida": "15:15",
-   "status": "voltou",
+   "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-02 00:31",
+   "ultima_vista": "2026-12-02 09:31",
    "voos_parecidos": 0
   },
   "23fbaddc88": {
@@ -1499,7 +1499,7 @@
    "data": "2026-12-03",
    "destino": "SAO",
    "detectado_em": "2026-12-02 04:01",
-   "horas_ate_saida": 19.1,
+   "horas_ate_saida": 18.1,
    "id": "8b9ca41933",
    "mediana_rota": 2162,
    "menor_preco": 374,
@@ -1508,9 +1508,9 @@
    "preco": 374,
    "preco_inicial": 374,
    "saida": "03:40",
-   "status": "voltou",
+   "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-02 08:31",
+   "ultima_vista": "2026-12-02 09:31",
    "voos_parecidos": 0
   },
   "8bce4d973e": {
