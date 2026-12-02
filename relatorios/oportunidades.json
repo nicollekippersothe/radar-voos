@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02 17:31",
+ "atualizado_em": "2026-12-02 18:01",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -277,23 +277,23 @@
   "1917c17183": {
    "base": 2459,
    "chegada": "17:30",
-   "companhia": "LATAM",
+   "companhia": "Gol",
    "data": "2026-12-03",
    "destino": "MCZ",
    "detectado_em": "2026-12-02 14:31",
-   "horas_ate_saida": 21.0,
+   "horas_ate_saida": 20.6,
    "id": "1917c17183",
-   "mediana_rota": 2623,
-   "menor_preco": 1221,
+   "mediana_rota": 2714,
+   "menor_preco": 1220,
    "origem": "SAO",
    "paradas": 0,
-   "preco": 1221,
+   "preco": 1220,
    "preco_inicial": 1221,
-   "saida": "14:30",
+   "saida": "14:35",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-02 17:31",
-   "voos_parecidos": 0
+   "ultima_vista": "2026-12-02 18:01",
+   "voos_parecidos": 1
   },
   "1d2aed2853": {
    "base": 1637,
@@ -1373,7 +1373,7 @@
    "data": "2026-12-02",
    "destino": "VIX",
    "detectado_em": "2026-12-01 22:01",
-   "horas_ate_saida": 5.8,
+   "horas_ate_saida": 5.3,
    "id": "7d291a3f46",
    "mediana_rota": 2171,
    "menor_preco": 535,
@@ -1384,7 +1384,7 @@
    "saida": "23:20",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-02 17:31",
+   "ultima_vista": "2026-12-02 18:01",
    "voos_parecidos": 1
   },
   "7d8642973f": {
@@ -1478,7 +1478,7 @@
    "data": "2026-12-02",
    "destino": "SAO",
    "detectado_em": "2026-12-01 22:31",
-   "horas_ate_saida": 2.1,
+   "horas_ate_saida": 1.6,
    "id": "8261034ed8",
    "mediana_rota": 2162,
    "menor_preco": 369,
@@ -1489,7 +1489,7 @@
    "saida": "19:40",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-02 17:31",
+   "ultima_vista": "2026-12-02 18:01",
    "voos_parecidos": 1
   },
   "8356062077": {
@@ -2381,7 +2381,7 @@
    "data": "2026-12-03",
    "destino": "VIX",
    "detectado_em": "2026-12-02 12:31",
-   "horas_ate_saida": 20.8,
+   "horas_ate_saida": 20.3,
    "id": "e173cb37f8",
    "mediana_rota": 2171,
    "menor_preco": 535,
@@ -2392,7 +2392,7 @@
    "saida": "14:20",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-02 17:31",
+   "ultima_vista": "2026-12-02 18:01",
    "voos_parecidos": 3
   },
   "e256fcb540": {
