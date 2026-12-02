@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-01 22:01",
+ "atualizado_em": "2026-12-01 22:31",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -422,13 +422,13 @@
    "voos_parecidos": 0
   },
   "22a338763d": {
-   "base": 392,
+   "base": 410,
    "chegada": "16:20",
    "companhia": "Azul",
    "data": "2026-12-02",
    "destino": "XAP",
    "detectado_em": "2026-12-01 16:01",
-   "horas_ate_saida": 17.2,
+   "horas_ate_saida": 16.7,
    "id": "22a338763d",
    "mediana_rota": 2751,
    "menor_preco": 410,
@@ -439,7 +439,7 @@
    "saida": "15:15",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-01 22:01",
+   "ultima_vista": "2026-12-01 22:31",
    "voos_parecidos": 0
   },
   "23fbaddc88": {
@@ -1436,7 +1436,7 @@
    "data": "2026-12-02",
    "destino": "VIX",
    "detectado_em": "2026-12-01 22:01",
-   "horas_ate_saida": 23.8,
+   "horas_ate_saida": 23.3,
    "id": "7d291a3f46",
    "mediana_rota": 2144,
    "menor_preco": 850,
@@ -1447,7 +1447,7 @@
    "saida": "21:50",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-01 22:01",
+   "ultima_vista": "2026-12-01 22:31",
    "voos_parecidos": 0
   },
   "7d8642973f": {
@@ -1533,6 +1533,27 @@
    "tipo": "queda",
    "ultima_vista": "2026-11-27 20:31",
    "voos_parecidos": 0
+  },
+  "8261034ed8": {
+   "base": 2162,
+   "chegada": "13:45",
+   "companhia": "Gol",
+   "data": "2026-12-02",
+   "destino": "SAO",
+   "detectado_em": "2026-12-01 22:31",
+   "horas_ate_saida": 13.7,
+   "id": "8261034ed8",
+   "mediana_rota": 2046,
+   "menor_preco": 369,
+   "origem": "VIX",
+   "paradas": 0,
+   "preco": 369,
+   "preco_inicial": 369,
+   "saida": "12:10",
+   "status": "aberta",
+   "tipo": "queda",
+   "ultima_vista": "2026-12-01 22:31",
+   "voos_parecidos": 1
   },
   "8356062077": {
    "base": 3916,
@@ -1877,7 +1898,7 @@
    "data": "2026-12-02",
    "destino": "RIO",
    "detectado_em": "2026-12-01 19:01",
-   "horas_ate_saida": 11.0,
+   "horas_ate_saida": 10.5,
    "id": "9d438fe70e",
    "mediana_rota": 1832,
    "menor_preco": 1096,
@@ -1888,7 +1909,7 @@
    "saida": "09:00",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-01 22:01",
+   "ultima_vista": "2026-12-01 22:31",
    "voos_parecidos": 0
   },
   "a02a0a8d7e": {
