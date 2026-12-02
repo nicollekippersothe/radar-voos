@@ -1,71 +1,71 @@
 {
- "voos_partidos": 129434,
+ "voos_partidos": 132497,
  "ruido": {
   "leituras_acima_2x_mediana_pct": 0.9,
-  "voos_afetados_pct": 8.2
+  "voos_afetados_pct": 8.4
  },
- "voos_avaliados": 82106,
+ "voos_avaliados": 83997,
  "queda_sustentada": {
   "20pct": 6.1,
   "30pct": 3.3
  },
- "alta_sustentada_30pct": 9.5,
+ "alta_sustentada_30pct": 9.8,
  "por_companhia": {
   "Azul": {
-   "voos": 20120,
+   "voos": 20581,
    "queda20_pct": 6.4
   },
   "Gol": {
-   "voos": 25040,
-   "queda20_pct": 6.4
+   "voos": 25624,
+   "queda20_pct": 6.3
   },
   "LATAM": {
-   "voos": 36928,
+   "voos": 37774,
    "queda20_pct": 5.8
   }
  },
  "por_faixa_de_saida": {
   "00-02h": {
-   "voos": 1462,
+   "voos": 1498,
    "queda20_pct": 3.7
   },
   "03-05h": {
-   "voos": 6363,
-   "queda20_pct": 5.4
+   "voos": 6453,
+   "queda20_pct": 5.3
   },
   "06-08h": {
-   "voos": 12438,
+   "voos": 12649,
    "queda20_pct": 4.5
   },
   "09-11h": {
-   "voos": 13494,
+   "voos": 13733,
    "queda20_pct": 4.1
   },
   "12-14h": {
-   "voos": 12128,
-   "queda20_pct": 5.4
+   "voos": 12366,
+   "queda20_pct": 5.3
   },
   "15-17h": {
-   "voos": 14729,
-   "queda20_pct": 6.5
+   "voos": 15062,
+   "queda20_pct": 6.4
   },
   "18-20h": {
-   "voos": 14034,
-   "queda20_pct": 8.6
+   "voos": 14536,
+   "queda20_pct": 8.4
   },
   "21-23h": {
-   "voos": 7458,
-   "queda20_pct": 9.6
+   "voos": 7700,
+   "queda20_pct": 9.5
   }
  },
- "achados": 195,
+ "achados": 203,
  "achados_pct": 0.2,
  "preco_final_8h": {
   "mediana": 2555,
   "ate_500_pct": 0.5
  },
  "floripa": {
-  "voos": 5425,
+  "voos": 5545,
   "menor_final": 185
  },
  "melhores_achados": [
@@ -158,6 +158,14 @@
    "final": 351
   },
   {
+   "trecho": "FLN-SAO",
+   "data": "2026-12-01",
+   "saida": "19:35",
+   "cia": "Gol",
+   "base": 1908,
+   "final": 268
+  },
+  {
    "trecho": "SAO-VIX",
    "data": "2026-11-26",
    "saida": "16:50",
@@ -180,18 +188,10 @@
    "cia": "LATAM",
    "base": 2291,
    "final": 325
-  },
-  {
-   "trecho": "XAP-FLN",
-   "data": "2026-10-17",
-   "saida": "11:30",
-   "cia": "Gol",
-   "base": 2173,
-   "final": 334
   }
  ],
  "periodo": [
   "2026-09-30T15:19",
-  "2026-11-30T19:31"
+  "2026-12-02T04:01"
  ]
 }
