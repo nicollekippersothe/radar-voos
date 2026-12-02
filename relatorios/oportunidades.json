@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02 13:37",
+ "atualizado_em": "2026-12-02 14:02",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -638,7 +638,7 @@
    "data": "2026-12-03",
    "destino": "SAO",
    "detectado_em": "2026-12-02 13:01",
-   "horas_ate_saida": 23.2,
+   "horas_ate_saida": 22.8,
    "id": "450fea8aee",
    "mediana_rota": 2475,
    "menor_preco": 1237,
@@ -649,7 +649,7 @@
    "saida": "12:50",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-02 13:37",
+   "ultima_vista": "2026-12-02 14:02",
    "voos_parecidos": 0
   },
   "45e6d52a3c": {
@@ -1431,12 +1431,12 @@
   },
   "8261034ed8": {
    "base": 1739,
-   "chegada": "16:50",
+   "chegada": "16:43",
    "companhia": "LATAM",
    "data": "2026-12-02",
    "destino": "SAO",
    "detectado_em": "2026-12-01 22:31",
-   "horas_ate_saida": 1.6,
+   "horas_ate_saida": 1.2,
    "id": "8261034ed8",
    "mediana_rota": 2162,
    "menor_preco": 369,
@@ -1447,7 +1447,7 @@
    "saida": "15:15",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-02 13:37",
+   "ultima_vista": "2026-12-02 14:02",
    "voos_parecidos": 1
   },
   "8356062077": {
@@ -2600,7 +2600,7 @@
    "preco": 476,
    "preco_inicial": 476,
    "saida": "17:30",
-   "status": "aberta",
+   "status": "sumiu",
    "tipo": "queda",
    "ultima_vista": "2026-12-02 13:37",
    "voos_parecidos": 1
