@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02 12:31",
+ "atualizado_em": "2026-12-02 13:01",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -374,7 +374,7 @@
    "preco": 410,
    "preco_inicial": 410,
    "saida": "15:15",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-02 12:31",
    "voos_parecidos": 0
@@ -629,6 +629,27 @@
    "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-11-27 09:01",
+   "voos_parecidos": 0
+  },
+  "450fea8aee": {
+   "base": 2723,
+   "chegada": "15:55",
+   "companhia": "Gol",
+   "data": "2026-12-03",
+   "destino": "SAO",
+   "detectado_em": "2026-12-02 13:01",
+   "horas_ate_saida": 23.8,
+   "id": "450fea8aee",
+   "mediana_rota": 2475,
+   "menor_preco": 1237,
+   "origem": "MCZ",
+   "paradas": 0,
+   "preco": 1237,
+   "preco_inicial": 1237,
+   "saida": "12:50",
+   "status": "aberta",
+   "tipo": "queda",
+   "ultima_vista": "2026-12-02 13:01",
    "voos_parecidos": 0
   },
   "45e6d52a3c": {
@@ -1415,7 +1436,7 @@
    "data": "2026-12-02",
    "destino": "SAO",
    "detectado_em": "2026-12-01 22:31",
-   "horas_ate_saida": 2.7,
+   "horas_ate_saida": 2.2,
    "id": "8261034ed8",
    "mediana_rota": 2162,
    "menor_preco": 369,
@@ -1426,7 +1447,7 @@
    "saida": "15:15",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-02 12:31",
+   "ultima_vista": "2026-12-02 13:01",
    "voos_parecidos": 1
   },
   "8356062077": {
@@ -2297,7 +2318,7 @@
    "data": "2026-12-03",
    "destino": "VIX",
    "detectado_em": "2026-12-02 12:31",
-   "horas_ate_saida": 18.9,
+   "horas_ate_saida": 18.4,
    "id": "e173cb37f8",
    "mediana_rota": 2157,
    "menor_preco": 535,
@@ -2308,7 +2329,7 @@
    "saida": "07:25",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-02 12:31",
+   "ultima_vista": "2026-12-02 13:01",
    "voos_parecidos": 1
   },
   "e256fcb540": {
@@ -2562,6 +2583,27 @@
    "tipo": "barato",
    "ultima_vista": "2026-11-30 04:31",
    "voos_parecidos": 0
+  },
+  "ffe211b154": {
+   "base": 2605,
+   "chegada": "19:20",
+   "companhia": "Gol",
+   "data": "2026-12-02",
+   "destino": "IGU",
+   "detectado_em": "2026-12-02 13:01",
+   "horas_ate_saida": 4.5,
+   "id": "ffe211b154",
+   "mediana_rota": 2605,
+   "menor_preco": 476,
+   "origem": "SAO",
+   "paradas": 0,
+   "preco": 476,
+   "preco_inicial": 476,
+   "saida": "17:30",
+   "status": "aberta",
+   "tipo": "queda",
+   "ultima_vista": "2026-12-02 13:01",
+   "voos_parecidos": 1
   }
  }
 }
