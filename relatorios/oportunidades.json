@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02 00:31",
+ "atualizado_em": "2026-12-02 01:01",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -371,10 +371,10 @@
    "menor_preco": 410,
    "origem": "FLN",
    "paradas": 0,
-   "preco": 410,
+   "preco": 2668,
    "preco_inicial": 410,
    "saida": "15:15",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-02 00:31",
    "voos_parecidos": 0
