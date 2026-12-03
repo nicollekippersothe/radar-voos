@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03 17:31",
+ "atualizado_em": "2026-12-03 18:01",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -857,7 +857,7 @@
    "preco": 357,
    "preco_inicial": 410,
    "saida": "21:50",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-03 17:31",
    "voos_parecidos": 0
@@ -911,7 +911,7 @@
    "data": "2026-12-04",
    "destino": "SAO",
    "detectado_em": "2026-12-03 07:01",
-   "horas_ate_saida": 10.2,
+   "horas_ate_saida": 9.7,
    "id": "5c5336d779",
    "mediana_rota": 2162,
    "menor_preco": 553,
@@ -922,7 +922,7 @@
    "saida": "03:40",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-03 17:31",
+   "ultima_vista": "2026-12-03 18:01",
    "voos_parecidos": 0
   },
   "5d079cffab": {
@@ -1214,7 +1214,7 @@
    "preco": 355,
    "preco_inicial": 355,
    "saida": "06:00",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-03 17:31",
    "voos_parecidos": 1
@@ -1535,24 +1535,24 @@
    "voos_parecidos": 0
   },
   "8b9ca41933": {
-   "base": 3849,
-   "chegada": "21:40",
+   "base": 2162,
+   "chegada": "21:26",
    "companhia": "LATAM",
    "data": "2026-12-03",
    "destino": "SAO",
    "detectado_em": "2026-12-02 04:01",
-   "horas_ate_saida": 20.9,
+   "horas_ate_saida": 1.9,
    "id": "8b9ca41933",
    "mediana_rota": 2162,
    "menor_preco": 374,
    "origem": "VIX",
    "paradas": 0,
-   "preco": 2162,
+   "preco": 691,
    "preco_inicial": 374,
    "saida": "19:55",
-   "status": "voltou",
+   "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-02 23:01",
+   "ultima_vista": "2026-12-03 18:01",
    "voos_parecidos": 0
   },
   "8bce4d973e": {
@@ -1949,7 +1949,7 @@
    "preco": 463,
    "preco_inicial": 893,
    "saida": "15:20",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-03 17:31",
    "voos_parecidos": 1
@@ -2276,7 +2276,7 @@
    "data": "2026-12-03",
    "destino": "VIX",
    "detectado_em": "2026-12-02 12:31",
-   "horas_ate_saida": 3.5,
+   "horas_ate_saida": 2.5,
    "id": "e173cb37f8",
    "mediana_rota": 2171,
    "menor_preco": 534,
@@ -2285,9 +2285,9 @@
    "preco": 535,
    "preco_inicial": 535,
    "saida": "20:30",
-   "status": "voltou",
+   "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-03 17:01",
+   "ultima_vista": "2026-12-03 18:01",
    "voos_parecidos": 1
   },
   "e256fcb540": {
@@ -2423,7 +2423,7 @@
    "data": "2026-12-04",
    "destino": "SAO",
    "detectado_em": "2026-12-03 12:01",
-   "horas_ate_saida": 17.8,
+   "horas_ate_saida": 17.3,
    "id": "eff1406cac",
    "mediana_rota": 2468,
    "menor_preco": 1237,
@@ -2434,7 +2434,7 @@
    "saida": "11:20",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-03 17:31",
+   "ultima_vista": "2026-12-03 18:01",
    "voos_parecidos": 0
   },
   "f35f936410": {
