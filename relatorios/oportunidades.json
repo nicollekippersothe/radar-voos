@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-03 03:31",
+ "atualizado_em": "2026-12-03 04:01",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -248,7 +248,7 @@
    "preco": 1221,
    "preco_inicial": 1221,
    "saida": "14:35",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-03 03:31",
    "voos_parecidos": 1
@@ -2201,7 +2201,7 @@
    "preco": 535,
    "preco_inicial": 535,
    "saida": "14:20",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-03 03:31",
    "voos_parecidos": 6
