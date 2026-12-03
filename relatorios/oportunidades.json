@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02 22:31",
+ "atualizado_em": "2026-12-02 23:01",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -281,7 +281,7 @@
    "data": "2026-12-03",
    "destino": "MCZ",
    "detectado_em": "2026-12-02 14:31",
-   "horas_ate_saida": 16.1,
+   "horas_ate_saida": 15.6,
    "id": "1917c17183",
    "mediana_rota": 2579,
    "menor_preco": 1220,
@@ -292,7 +292,7 @@
    "saida": "14:35",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-02 22:31",
+   "ultima_vista": "2026-12-02 23:01",
    "voos_parecidos": 1
   },
   "1d2aed2853": {
@@ -911,7 +911,7 @@
    "data": "2026-12-03",
    "destino": "XAP",
    "detectado_em": "2026-12-02 17:01",
-   "horas_ate_saida": 23.3,
+   "horas_ate_saida": 22.8,
    "id": "57303c65c5",
    "mediana_rota": 2752,
    "menor_preco": 357,
@@ -922,7 +922,7 @@
    "saida": "21:50",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-02 22:31",
+   "ultima_vista": "2026-12-02 23:01",
    "voos_parecidos": 0
   },
   "5791a4ae47": {
@@ -1562,18 +1562,18 @@
    "data": "2026-12-03",
    "destino": "SAO",
    "detectado_em": "2026-12-02 04:01",
-   "horas_ate_saida": 22.4,
+   "horas_ate_saida": 20.9,
    "id": "8b9ca41933",
    "mediana_rota": 2162,
    "menor_preco": 374,
    "origem": "VIX",
    "paradas": 0,
-   "preco": 2162,
+   "preco": 691,
    "preco_inicial": 374,
    "saida": "19:55",
-   "status": "voltou",
+   "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-02 21:31",
+   "ultima_vista": "2026-12-02 23:01",
    "voos_parecidos": 0
   },
   "8bce4d973e": {
@@ -2381,7 +2381,7 @@
    "data": "2026-12-03",
    "destino": "VIX",
    "detectado_em": "2026-12-02 12:31",
-   "horas_ate_saida": 23.3,
+   "horas_ate_saida": 22.8,
    "id": "e173cb37f8",
    "mediana_rota": 2170,
    "menor_preco": 534,
@@ -2392,7 +2392,7 @@
    "saida": "21:50",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-02 22:31",
+   "ultima_vista": "2026-12-02 23:01",
    "voos_parecidos": 5
   },
   "e256fcb540": {
