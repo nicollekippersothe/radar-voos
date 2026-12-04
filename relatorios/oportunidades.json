@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04 12:31",
+ "atualizado_em": "2026-12-04 13:01",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -533,9 +533,9 @@
    "data": "2026-12-05",
    "destino": "FOR",
    "detectado_em": "2026-12-04 11:42",
-   "horas_ate_saida": 17.5,
+   "horas_ate_saida": 17.0,
    "id": "3b2d844273",
-   "mediana_rota": 2804,
+   "mediana_rota": 2673,
    "menor_preco": 999,
    "origem": "REC",
    "paradas": 0,
@@ -544,7 +544,7 @@
    "saida": "06:00",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-04 12:31",
+   "ultima_vista": "2026-12-04 13:01",
    "voos_parecidos": 0
   },
   "3b2e1738ab": {
@@ -1163,7 +1163,7 @@
    "data": "2026-12-04",
    "destino": "FLN",
    "detectado_em": "2026-12-03 06:31",
-   "horas_ate_saida": 4.5,
+   "horas_ate_saida": 4.0,
    "id": "7663a57750",
    "mediana_rota": 2749,
    "menor_preco": 355,
@@ -1174,7 +1174,7 @@
    "saida": "17:00",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-04 12:31",
+   "ultima_vista": "2026-12-04 13:01",
    "voos_parecidos": 0
   },
   "7664ae3ec5": {
@@ -1730,7 +1730,7 @@
    "data": "2026-12-05",
    "destino": "REC",
    "detectado_em": "2026-12-04 12:31",
-   "horas_ate_saida": 20.4,
+   "horas_ate_saida": 19.9,
    "id": "9f2d6c7dbf",
    "mediana_rota": 2673,
    "menor_preco": 998,
@@ -1741,7 +1741,7 @@
    "saida": "08:55",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-04 12:31",
+   "ultima_vista": "2026-12-04 13:01",
    "voos_parecidos": 0
   },
   "aa81c81c7b": {
@@ -1807,6 +1807,27 @@
    "ultima_vista": "2026-12-01 20:01",
    "voos_parecidos": 0
   },
+  "badbf54e0f": {
+   "base": 2162,
+   "chegada": "11:20",
+   "companhia": "LATAM",
+   "data": "2026-12-05",
+   "destino": "SAO",
+   "detectado_em": "2026-12-04 13:01",
+   "horas_ate_saida": 20.6,
+   "id": "badbf54e0f",
+   "mediana_rota": 2162,
+   "menor_preco": 691,
+   "origem": "VIX",
+   "paradas": 0,
+   "preco": 691,
+   "preco_inicial": 691,
+   "saida": "09:40",
+   "status": "aberta",
+   "tipo": "queda",
+   "ultima_vista": "2026-12-04 13:01",
+   "voos_parecidos": 0
+  },
   "bc7a866660": {
    "base": 1807,
    "chegada": "16:10",
@@ -1823,7 +1844,7 @@
    "preco": 893,
    "preco_inicial": 893,
    "saida": "15:20",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-04 12:31",
    "voos_parecidos": 0
