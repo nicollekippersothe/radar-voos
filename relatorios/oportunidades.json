@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04 03:31",
+ "atualizado_em": "2026-12-04 04:01",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -185,7 +185,7 @@
    "preco": 424,
    "preco_inicial": 424,
    "saida": "03:20",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-04 03:31",
    "voos_parecidos": 0
@@ -470,9 +470,9 @@
    "data": "2026-12-04",
    "destino": "VIX",
    "detectado_em": "2026-12-04 00:31",
-   "horas_ate_saida": 18.3,
+   "horas_ate_saida": 17.8,
    "id": "37a104afe0",
-   "mediana_rota": 2144,
+   "mediana_rota": 2157,
    "menor_preco": 535,
    "origem": "SAO",
    "paradas": 0,
@@ -481,7 +481,7 @@
    "saida": "21:50",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-04 03:31",
+   "ultima_vista": "2026-12-04 04:01",
    "voos_parecidos": 0
   },
   "384db7f124": {
@@ -1772,9 +1772,9 @@
    "data": "2026-12-04",
    "destino": "CGR",
    "detectado_em": "2026-12-03 15:01",
-   "horas_ate_saida": 11.8,
+   "horas_ate_saida": 11.3,
    "id": "bc7a866660",
-   "mediana_rota": 2002,
+   "mediana_rota": 1883,
    "menor_preco": 463,
    "origem": "SAO",
    "paradas": 0,
@@ -1783,7 +1783,7 @@
    "saida": "15:20",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-04 03:31",
+   "ultima_vista": "2026-12-04 04:01",
    "voos_parecidos": 1
   },
   "be3ae88c07": {
@@ -2066,7 +2066,7 @@
    "data": "2026-12-04",
    "destino": "MCZ",
    "detectado_em": "2026-12-04 02:01",
-   "horas_ate_saida": 19.0,
+   "horas_ate_saida": 18.5,
    "id": "e00a55a941",
    "mediana_rota": 2707,
    "menor_preco": 1221,
@@ -2077,7 +2077,7 @@
    "saida": "22:30",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-04 03:31",
+   "ultima_vista": "2026-12-04 04:01",
    "voos_parecidos": 0
   },
   "e173cb37f8": {
@@ -2222,7 +2222,7 @@
    "preco": 1237,
    "preco_inicial": 1237,
    "saida": "12:50",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-04 03:31",
    "voos_parecidos": 0
