@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04 08:01",
+ "atualizado_em": "2026-12-04 08:31",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -2066,18 +2066,18 @@
    "data": "2026-12-04",
    "destino": "MCZ",
    "detectado_em": "2026-12-04 02:01",
-   "horas_ate_saida": 17.0,
+   "horas_ate_saida": 14.0,
    "id": "e00a55a941",
-   "mediana_rota": 2714,
+   "mediana_rota": 2722,
    "menor_preco": 1221,
    "origem": "SAO",
    "paradas": 0,
    "preco": 1221,
    "preco_inicial": 1221,
    "saida": "22:30",
-   "status": "voltou",
+   "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-04 05:31",
+   "ultima_vista": "2026-12-04 08:31",
    "voos_parecidos": 0
   },
   "e173cb37f8": {
