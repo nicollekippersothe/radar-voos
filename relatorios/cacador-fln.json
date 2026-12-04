@@ -1,8 +1,8 @@
 {
  "origem": "FLN",
- "gerado_em": "2026-12-04 05:46",
- "voos_observados": 25976,
- "eventos": 445,
+ "gerado_em": "2026-12-04 14:49",
+ "voos_observados": 25989,
+ "eventos": 447,
  "duracao_min": {
   "mediana": 45,
   "p25": 30,
@@ -20,8 +20,8 @@
   "07h": 11,
   "08h": 18,
   "09h": 14,
-  "10h": 19,
-  "11h": 41,
+  "10h": 20,
+  "11h": 42,
   "12h": 40,
   "13h": 17,
   "14h": 14,
@@ -37,14 +37,14 @@
  },
  "por_companhia": {
   "Gol": 269,
-  "LATAM": 93,
+  "LATAM": 95,
   "Azul": 82,
   "LATAM e Aerolineas Argentinas": 1
  },
  "por_destino": {
   "SAO": 97,
   "RIO": 144,
-  "POA": 61,
+  "POA": 63,
   "CWB": 8,
   "XAP": 116,
   "SSA": 19
@@ -394,6 +394,40 @@
  "recentes": [
   {
    "origem": "FLN",
+   "destino": "POA",
+   "data": "2026-12-04",
+   "saida": "16:30",
+   "companhia": "LATAM",
+   "paradas": 1,
+   "inicio": "2026-12-04 11:41",
+   "fim": "2026-12-04 12:31",
+   "leituras": 3,
+   "duracao_min": 80,
+   "menor_preco": 1590,
+   "preco_normal": 3856,
+   "queda_pct": 59,
+   "horas_ate_partida": 4.8,
+   "hora_do_inicio": 11
+  },
+  {
+   "origem": "FLN",
+   "destino": "POA",
+   "data": "2026-12-04",
+   "saida": "16:30",
+   "companhia": "LATAM",
+   "paradas": 1,
+   "inicio": "2026-12-04 10:31",
+   "fim": "2026-12-04 10:31",
+   "leituras": 1,
+   "duracao_min": 30,
+   "menor_preco": 1590,
+   "preco_normal": 2723,
+   "queda_pct": 42,
+   "horas_ate_partida": 6.0,
+   "hora_do_inicio": 10
+  },
+  {
+   "origem": "FLN",
    "destino": "XAP",
    "data": "2026-12-03",
    "saida": "15:15",
@@ -697,40 +731,6 @@
    "queda_pct": 79,
    "horas_ate_partida": 20.7,
    "hora_do_inicio": 18
-  },
-  {
-   "origem": "FLN",
-   "destino": "SAO",
-   "data": "2026-11-30",
-   "saida": "22:35",
-   "companhia": "Gol",
-   "paradas": 2,
-   "inicio": "2026-11-30 17:31",
-   "fim": "2026-11-30 17:31",
-   "leituras": 1,
-   "duracao_min": 30,
-   "menor_preco": 383,
-   "preco_normal": 1015,
-   "queda_pct": 62,
-   "horas_ate_partida": 5.1,
-   "hora_do_inicio": 17
-  },
-  {
-   "origem": "FLN",
-   "destino": "SAO",
-   "data": "2026-11-30",
-   "saida": "22:35",
-   "companhia": "Gol",
-   "paradas": 2,
-   "inicio": "2026-11-30 16:31",
-   "fim": "2026-11-30 16:31",
-   "leituras": 1,
-   "duracao_min": 30,
-   "menor_preco": 383,
-   "preco_normal": 1648,
-   "queda_pct": 77,
-   "horas_ate_partida": 6.1,
-   "hora_do_inicio": 16
   }
  ]
 }
