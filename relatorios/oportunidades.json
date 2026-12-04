@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04 11:42",
+ "atualizado_em": "2026-12-04 12:01",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -533,9 +533,9 @@
    "data": "2026-12-05",
    "destino": "FOR",
    "detectado_em": "2026-12-04 11:42",
-   "horas_ate_saida": 18.3,
+   "horas_ate_saida": 18.0,
    "id": "3b2d844273",
-   "mediana_rota": 2673,
+   "mediana_rota": 2804,
    "menor_preco": 999,
    "origem": "REC",
    "paradas": 0,
@@ -544,7 +544,7 @@
    "saida": "06:00",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-04 11:42",
+   "ultima_vista": "2026-12-04 12:01",
    "voos_parecidos": 0
   },
   "3b2e1738ab": {
@@ -1163,7 +1163,7 @@
    "data": "2026-12-04",
    "destino": "FLN",
    "detectado_em": "2026-12-03 06:31",
-   "horas_ate_saida": 6.5,
+   "horas_ate_saida": 5.0,
    "id": "7663a57750",
    "mediana_rota": 2749,
    "menor_preco": 355,
@@ -1172,9 +1172,9 @@
    "preco": 411,
    "preco_inicial": 355,
    "saida": "17:00",
-   "status": "voltou",
+   "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-04 10:31",
+   "ultima_vista": "2026-12-04 12:01",
    "voos_parecidos": 0
   },
   "7664ae3ec5": {
@@ -1793,7 +1793,7 @@
    "data": "2026-12-04",
    "destino": "CGR",
    "detectado_em": "2026-12-03 15:01",
-   "horas_ate_saida": 5.3,
+   "horas_ate_saida": 3.3,
    "id": "bc7a866660",
    "mediana_rota": 1883,
    "menor_preco": 463,
@@ -1802,9 +1802,9 @@
    "preco": 893,
    "preco_inicial": 893,
    "saida": "15:20",
-   "status": "voltou",
+   "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-04 10:01",
+   "ultima_vista": "2026-12-04 12:01",
    "voos_parecidos": 0
   },
   "be3ae88c07": {
@@ -2108,7 +2108,7 @@
    "data": "2026-12-05",
    "destino": "VIX",
    "detectado_em": "2026-12-04 11:42",
-   "horas_ate_saida": 22.5,
+   "horas_ate_saida": 22.1,
    "id": "e11432a6f3",
    "mediana_rota": 2171,
    "menor_preco": 535,
@@ -2119,7 +2119,7 @@
    "saida": "10:10",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-04 11:42",
+   "ultima_vista": "2026-12-04 12:01",
    "voos_parecidos": 0
   },
   "e173cb37f8": {
