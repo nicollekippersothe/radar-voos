@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04 09:31",
+ "atualizado_em": "2026-12-04 10:01",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -1136,24 +1136,24 @@
    "voos_parecidos": 0
   },
   "7663a57750": {
-   "base": 355,
-   "chegada": "07:00",
-   "companhia": "Gol",
+   "base": 2014,
+   "chegada": "18:00",
+   "companhia": "Azul",
    "data": "2026-12-04",
    "destino": "FLN",
    "detectado_em": "2026-12-03 06:31",
-   "horas_ate_saida": 1.0,
+   "horas_ate_saida": 7.0,
    "id": "7663a57750",
    "mediana_rota": 2749,
    "menor_preco": 355,
    "origem": "XAP",
    "paradas": 0,
-   "preco": 355,
+   "preco": 411,
    "preco_inicial": 355,
-   "saida": "06:00",
-   "status": "voltou",
-   "tipo": "barato",
-   "ultima_vista": "2026-12-04 05:01",
+   "saida": "17:00",
+   "status": "aberta",
+   "tipo": "queda",
+   "ultima_vista": "2026-12-04 10:01",
    "voos_parecidos": 0
   },
   "7664ae3ec5": {
@@ -1772,9 +1772,9 @@
    "data": "2026-12-04",
    "destino": "CGR",
    "detectado_em": "2026-12-03 15:01",
-   "horas_ate_saida": 5.8,
+   "horas_ate_saida": 5.3,
    "id": "bc7a866660",
-   "mediana_rota": 1845,
+   "mediana_rota": 1883,
    "menor_preco": 463,
    "origem": "SAO",
    "paradas": 0,
@@ -1783,7 +1783,7 @@
    "saida": "15:20",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-04 09:31",
+   "ultima_vista": "2026-12-04 10:01",
    "voos_parecidos": 0
   },
   "be3ae88c07": {
@@ -2072,10 +2072,10 @@
    "menor_preco": 1221,
    "origem": "SAO",
    "paradas": 0,
-   "preco": 1221,
+   "preco": 2459,
    "preco_inicial": 1221,
    "saida": "22:30",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-04 09:31",
    "voos_parecidos": 0
@@ -2213,7 +2213,7 @@
    "data": "2026-12-04",
    "destino": "SAO",
    "detectado_em": "2026-12-03 12:01",
-   "horas_ate_saida": 3.3,
+   "horas_ate_saida": 2.8,
    "id": "eff1406cac",
    "mediana_rota": 2320,
    "menor_preco": 1237,
@@ -2224,7 +2224,7 @@
    "saida": "12:50",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-04 09:31",
+   "ultima_vista": "2026-12-04 10:01",
    "voos_parecidos": 0
   },
   "f35f936410": {
