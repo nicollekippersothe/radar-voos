@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04 10:01",
+ "atualizado_em": "2026-12-04 10:31",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -1142,7 +1142,7 @@
    "data": "2026-12-04",
    "destino": "FLN",
    "detectado_em": "2026-12-03 06:31",
-   "horas_ate_saida": 7.0,
+   "horas_ate_saida": 6.5,
    "id": "7663a57750",
    "mediana_rota": 2749,
    "menor_preco": 355,
@@ -1153,7 +1153,7 @@
    "saida": "17:00",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-04 10:01",
+   "ultima_vista": "2026-12-04 10:31",
    "voos_parecidos": 0
   },
   "7664ae3ec5": {
@@ -1781,7 +1781,7 @@
    "preco": 893,
    "preco_inicial": 893,
    "saida": "15:20",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-04 10:01",
    "voos_parecidos": 0
@@ -2213,9 +2213,9 @@
    "data": "2026-12-04",
    "destino": "SAO",
    "detectado_em": "2026-12-03 12:01",
-   "horas_ate_saida": 2.8,
+   "horas_ate_saida": 2.3,
    "id": "eff1406cac",
-   "mediana_rota": 2320,
+   "mediana_rota": 2475,
    "menor_preco": 1237,
    "origem": "MCZ",
    "paradas": 0,
@@ -2224,7 +2224,7 @@
    "saida": "12:50",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-04 10:01",
+   "ultima_vista": "2026-12-04 10:31",
    "voos_parecidos": 0
   },
   "f35f936410": {
