@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04 13:31",
+ "atualizado_em": "2026-12-04 14:01",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -533,7 +533,7 @@
    "data": "2026-12-05",
    "destino": "FOR",
    "detectado_em": "2026-12-04 11:42",
-   "horas_ate_saida": 17.0,
+   "horas_ate_saida": 16.0,
    "id": "3b2d844273",
    "mediana_rota": 2673,
    "menor_preco": 999,
@@ -542,9 +542,9 @@
    "preco": 999,
    "preco_inicial": 999,
    "saida": "06:00",
-   "status": "voltou",
+   "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-04 13:01",
+   "ultima_vista": "2026-12-04 14:01",
    "voos_parecidos": 0
   },
   "3b2e1738ab": {
@@ -1163,7 +1163,7 @@
    "data": "2026-12-04",
    "destino": "FLN",
    "detectado_em": "2026-12-03 06:31",
-   "horas_ate_saida": 3.5,
+   "horas_ate_saida": 3.0,
    "id": "7663a57750",
    "mediana_rota": 2749,
    "menor_preco": 355,
@@ -1174,7 +1174,7 @@
    "saida": "17:00",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-04 13:31",
+   "ultima_vista": "2026-12-04 14:01",
    "voos_parecidos": 0
   },
   "7664ae3ec5": {
@@ -1730,9 +1730,9 @@
    "data": "2026-12-05",
    "destino": "REC",
    "detectado_em": "2026-12-04 12:31",
-   "horas_ate_saida": 19.4,
+   "horas_ate_saida": 18.9,
    "id": "9f2d6c7dbf",
-   "mediana_rota": 2673,
+   "mediana_rota": 2804,
    "menor_preco": 998,
    "origem": "FOR",
    "paradas": 0,
@@ -1741,7 +1741,7 @@
    "saida": "08:55",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-04 13:31",
+   "ultima_vista": "2026-12-04 14:01",
    "voos_parecidos": 0
   },
   "aa81c81c7b": {
@@ -2297,9 +2297,9 @@
    "data": "2026-12-05",
    "destino": "SAO",
    "detectado_em": "2026-12-04 13:31",
-   "horas_ate_saida": 15.1,
+   "horas_ate_saida": 14.6,
    "id": "ed3df08499",
-   "mediana_rota": 2999,
+   "mediana_rota": 3007,
    "menor_preco": 1035,
    "origem": "BSB",
    "paradas": 0,
@@ -2308,7 +2308,7 @@
    "saida": "04:35",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-04 13:31",
+   "ultima_vista": "2026-12-04 14:01",
    "voos_parecidos": 0
   },
   "eff1406cac": {
