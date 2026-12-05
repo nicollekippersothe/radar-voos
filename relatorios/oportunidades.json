@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05 03:07",
+ "atualizado_em": "2026-12-05 03:31",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -323,9 +323,9 @@
    "data": "2026-12-05",
    "destino": "FOR",
    "detectado_em": "2026-12-04 11:42",
-   "horas_ate_saida": 2.9,
+   "horas_ate_saida": 2.5,
    "id": "3b2d844273",
-   "mediana_rota": 2673,
+   "mediana_rota": null,
    "menor_preco": 999,
    "origem": "REC",
    "paradas": 0,
@@ -334,7 +334,7 @@
    "saida": "06:00",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-05 03:07",
+   "ultima_vista": "2026-12-05 03:31",
    "voos_parecidos": 0
   },
   "3b2e1738ab": {
@@ -416,7 +416,7 @@
    "preco": 1237,
    "preco_inicial": 796,
    "saida": "20:10",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-05 03:07",
    "voos_parecidos": 0
@@ -1373,7 +1373,7 @@
    "data": "2026-12-05",
    "destino": "REC",
    "detectado_em": "2026-12-04 12:31",
-   "horas_ate_saida": 5.8,
+   "horas_ate_saida": 5.4,
    "id": "9f2d6c7dbf",
    "mediana_rota": 2673,
    "menor_preco": 998,
@@ -1384,7 +1384,7 @@
    "saida": "08:55",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-05 03:07",
+   "ultima_vista": "2026-12-05 03:31",
    "voos_parecidos": 1
   },
   "aa81c81c7b": {
@@ -1457,9 +1457,9 @@
    "data": "2026-12-05",
    "destino": "IGU",
    "detectado_em": "2026-12-04 18:01",
-   "horas_ate_saida": 14.4,
+   "horas_ate_saida": 14.0,
    "id": "b7cbf3623b",
-   "mediana_rota": 2494,
+   "mediana_rota": 2388,
    "menor_preco": 1223,
    "origem": "SAO",
    "paradas": 0,
@@ -1468,7 +1468,7 @@
    "saida": "17:30",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-05 03:07",
+   "ultima_vista": "2026-12-05 03:31",
    "voos_parecidos": 0
   },
   "badbf54e0f": {
