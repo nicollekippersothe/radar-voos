@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-05 07:31",
+ "atualizado_em": "2026-12-05 08:31",
  "eventos": {
   "00ecc5f194": {
    "base": 2352,
@@ -506,24 +506,24 @@
    "voos_parecidos": 0
   },
   "51170befb7": {
-   "base": 2165,
-   "chegada": "11:25",
-   "companhia": "Azul",
+   "base": 2219,
+   "chegada": "15:40",
+   "companhia": "Gol",
    "data": "2026-12-05",
    "destino": "CGB",
    "detectado_em": "2026-12-04 14:31",
-   "horas_ate_saida": 10.0,
+   "horas_ate_saida": 5.8,
    "id": "51170befb7",
    "mediana_rota": 1762,
    "menor_preco": 1039,
    "origem": "SAO",
    "paradas": 0,
-   "preco": 2219,
+   "preco": 1039,
    "preco_inicial": 1039,
-   "saida": "10:00",
-   "status": "voltou",
+   "saida": "14:20",
+   "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-05 00:01",
+   "ultima_vista": "2026-12-05 08:31",
    "voos_parecidos": 0
   },
   "519e2fbcf5": {
@@ -1367,25 +1367,25 @@
    "voos_parecidos": 0
   },
   "9f2d6c7dbf": {
-   "base": 2548,
-   "chegada": "10:10",
-   "companhia": "LATAM",
+   "base": 2673,
+   "chegada": "21:00",
+   "companhia": "Azul",
    "data": "2026-12-05",
    "destino": "REC",
    "detectado_em": "2026-12-04 12:31",
-   "horas_ate_saida": 5.4,
+   "horas_ate_saida": 11.2,
    "id": "9f2d6c7dbf",
-   "mediana_rota": 2673,
+   "mediana_rota": 1843,
    "menor_preco": 998,
    "origem": "FOR",
    "paradas": 0,
-   "preco": 998,
+   "preco": 1138,
    "preco_inicial": 998,
-   "saida": "08:55",
-   "status": "voltou",
+   "saida": "19:45",
+   "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-05 03:31",
-   "voos_parecidos": 1
+   "ultima_vista": "2026-12-05 08:31",
+   "voos_parecidos": 0
   },
   "aa81c81c7b": {
    "base": 392,
