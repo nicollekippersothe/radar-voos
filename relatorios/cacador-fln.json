@@ -1,7 +1,7 @@
 {
  "origem": "FLN",
- "gerado_em": "2026-12-06 11:01",
- "voos_observados": 26590,
+ "gerado_em": "2026-12-06 18:52",
+ "voos_observados": 26599,
  "eventos": 454,
  "duracao_min": {
   "mediana": 45,
@@ -18,13 +18,13 @@
   "05h": 4,
   "06h": 6,
   "07h": 12,
-  "08h": 19,
+  "08h": 18,
   "09h": 15,
   "10h": 20,
   "11h": 42,
   "12h": 40,
   "13h": 17,
-  "14h": 14,
+  "14h": 15,
   "15h": 14,
   "16h": 20,
   "17h": 18,
@@ -37,16 +37,16 @@
  },
  "por_companhia": {
   "Gol": 270,
-  "LATAM": 96,
-  "Azul": 87,
+  "LATAM": 97,
+  "Azul": 86,
   "LATAM e Aerolineas Argentinas": 1
  },
  "por_destino": {
   "SAO": 97,
   "RIO": 145,
-  "POA": 64,
+  "POA": 65,
   "CWB": 8,
-  "XAP": 121,
+  "XAP": 120,
   "SSA": 19
  },
  "melhores": [
@@ -394,20 +394,20 @@
  "recentes": [
   {
    "origem": "FLN",
-   "destino": "XAP",
-   "data": "2026-12-08",
-   "saida": "15:15",
-   "companhia": "Azul",
-   "paradas": 0,
-   "inicio": "2026-12-06 08:44",
-   "fim": "2026-12-06 09:01",
-   "leituras": 2,
-   "duracao_min": 47,
-   "menor_preco": 410,
-   "preco_normal": 1539,
-   "queda_pct": 73,
-   "horas_ate_partida": 54.5,
-   "hora_do_inicio": 8
+   "destino": "POA",
+   "data": "2026-12-06",
+   "saida": "16:05",
+   "companhia": "LATAM",
+   "paradas": 1,
+   "inicio": "2026-12-06 14:01",
+   "fim": "2026-12-06 14:01",
+   "leituras": 1,
+   "duracao_min": 30,
+   "menor_preco": 1590,
+   "preco_normal": 3856,
+   "queda_pct": 59,
+   "horas_ate_partida": 2.1,
+   "hora_do_inicio": 14
   },
   {
    "origem": "FLN",
