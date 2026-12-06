@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-06 14:31",
+ "atualizado_em": "2026-12-06 15:01",
  "eventos": {
   "02514dac78": {
    "base": 212,
@@ -1100,7 +1100,7 @@
    "data": "2026-12-06",
    "destino": "XAP",
    "detectado_em": "2026-12-05 09:01",
-   "horas_ate_saida": 7.3,
+   "horas_ate_saida": 6.8,
    "id": "9cd3e6f141",
    "mediana_rota": 2754,
    "menor_preco": 297,
@@ -1111,7 +1111,7 @@
    "saida": "21:50",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-06 14:31",
+   "ultima_vista": "2026-12-06 15:01",
    "voos_parecidos": 0
   },
   "9d438fe70e": {
