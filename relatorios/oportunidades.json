@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-06 11:31",
+ "atualizado_em": "2026-12-06 12:01",
  "eventos": {
   "02514dac78": {
    "base": 212,
@@ -988,6 +988,27 @@
    "ultima_vista": "2026-11-28 21:31",
    "voos_parecidos": 0
   },
+  "90c81e046c": {
+   "base": 2401,
+   "chegada": "20:50",
+   "companhia": "Gol",
+   "data": "2026-12-06",
+   "destino": "SAO",
+   "detectado_em": "2026-12-06 12:01",
+   "horas_ate_saida": 6.0,
+   "id": "90c81e046c",
+   "mediana_rota": null,
+   "menor_preco": 449,
+   "origem": "AJU",
+   "paradas": 0,
+   "preco": 449,
+   "preco_inicial": 449,
+   "saida": "18:00",
+   "status": "aberta",
+   "tipo": "queda",
+   "ultima_vista": "2026-12-06 12:01",
+   "voos_parecidos": 0
+  },
   "938506da93": {
    "base": 1599,
    "chegada": "23:55",
@@ -1058,7 +1079,7 @@
    "data": "2026-12-06",
    "destino": "XAP",
    "detectado_em": "2026-12-05 09:01",
-   "horas_ate_saida": 10.3,
+   "horas_ate_saida": 9.8,
    "id": "9cd3e6f141",
    "mediana_rota": 2787,
    "menor_preco": 297,
@@ -1069,7 +1090,7 @@
    "saida": "21:50",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-06 11:31",
+   "ultima_vista": "2026-12-06 12:01",
    "voos_parecidos": 0
   },
   "9d438fe70e": {
