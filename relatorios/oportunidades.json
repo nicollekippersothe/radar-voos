@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-06 13:01",
+ "atualizado_em": "2026-12-06 13:31",
  "eventos": {
   "02514dac78": {
    "base": 212,
@@ -631,6 +631,27 @@
    "ultima_vista": "2026-11-29 04:31",
    "voos_parecidos": 0
   },
+  "6a2f58db8e": {
+   "base": 2475,
+   "chegada": "21:35",
+   "companhia": "LATAM",
+   "data": "2026-12-06",
+   "destino": "SAO",
+   "detectado_em": "2026-12-06 13:31",
+   "horas_ate_saida": 5.0,
+   "id": "6a2f58db8e",
+   "mediana_rota": 2471,
+   "menor_preco": 1237,
+   "origem": "MCZ",
+   "paradas": 0,
+   "preco": 1237,
+   "preco_inicial": 1237,
+   "saida": "18:30",
+   "status": "aberta",
+   "tipo": "queda",
+   "ultima_vista": "2026-12-06 13:31",
+   "voos_parecidos": 0
+  },
   "6f9534a710": {
    "base": 2593,
    "chegada": "01:05",
@@ -995,9 +1016,9 @@
    "data": "2026-12-06",
    "destino": "SAO",
    "detectado_em": "2026-12-06 12:01",
-   "horas_ate_saida": 5.0,
+   "horas_ate_saida": 4.5,
    "id": "90c81e046c",
-   "mediana_rota": null,
+   "mediana_rota": 2401,
    "menor_preco": 449,
    "origem": "AJU",
    "paradas": 0,
@@ -1006,7 +1027,7 @@
    "saida": "18:00",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-06 13:01",
+   "ultima_vista": "2026-12-06 13:31",
    "voos_parecidos": 0
   },
   "938506da93": {
@@ -1079,7 +1100,7 @@
    "data": "2026-12-06",
    "destino": "XAP",
    "detectado_em": "2026-12-05 09:01",
-   "horas_ate_saida": 8.8,
+   "horas_ate_saida": 8.3,
    "id": "9cd3e6f141",
    "mediana_rota": 2754,
    "menor_preco": 297,
@@ -1090,7 +1111,7 @@
    "saida": "21:50",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-06 13:01",
+   "ultima_vista": "2026-12-06 13:31",
    "voos_parecidos": 0
   },
   "9d438fe70e": {
@@ -1751,7 +1772,7 @@
    "data": "2026-12-07",
    "destino": "FLN",
    "detectado_em": "2026-12-06 08:31",
-   "horas_ate_saida": 17.0,
+   "horas_ate_saida": 16.5,
    "id": "ed901f061d",
    "mediana_rota": 2749,
    "menor_preco": 295,
@@ -1762,7 +1783,7 @@
    "saida": "06:00",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-06 13:01",
+   "ultima_vista": "2026-12-06 13:31",
    "voos_parecidos": 0
   },
   "eff1406cac": {
