@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-06 08:31",
+ "atualizado_em": "2026-12-06 08:44",
  "eventos": {
   "02514dac78": {
    "base": 212,
@@ -815,7 +815,7 @@
    "preco": 999,
    "preco_inicial": 999,
    "saida": "11:05",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-06 08:31",
    "voos_parecidos": 0
@@ -1739,7 +1739,7 @@
    "preco": 295,
    "preco_inicial": 295,
    "saida": "06:00",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-06 08:31",
    "voos_parecidos": 0
