@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07 06:31",
+ "atualizado_em": "2026-12-07 07:01",
  "eventos": {
   "02514dac78": {
    "base": 212,
@@ -398,6 +398,27 @@
    "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-01 15:31",
+   "voos_parecidos": 0
+  },
+  "4fcc35a056": {
+   "base": 346,
+   "chegada": "07:35",
+   "companhia": "Gol",
+   "data": "2026-12-08",
+   "destino": "SAO",
+   "detectado_em": "2026-12-07 07:01",
+   "horas_ate_saida": 22.9,
+   "id": "4fcc35a056",
+   "mediana_rota": 1040,
+   "menor_preco": 346,
+   "origem": "VIX",
+   "paradas": 0,
+   "preco": 346,
+   "preco_inicial": 346,
+   "saida": "05:55",
+   "status": "aberta",
+   "tipo": "barato",
+   "ultima_vista": "2026-12-07 07:01",
    "voos_parecidos": 0
   },
   "5042053f88": {
