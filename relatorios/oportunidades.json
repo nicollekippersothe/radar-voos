@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07 09:01",
+ "atualizado_em": "2026-12-07 10:01",
  "eventos": {
   "02514dac78": {
    "base": 212,
@@ -1088,7 +1088,7 @@
    "preco": 501,
    "preco_inicial": 501,
    "saida": "01:50",
-   "status": "aberta",
+   "status": "sumiu",
    "tipo": "queda",
    "ultima_vista": "2026-12-07 09:01",
    "voos_parecidos": 0
