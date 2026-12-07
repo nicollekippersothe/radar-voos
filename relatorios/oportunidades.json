@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-06 20:31",
+ "atualizado_em": "2026-12-06 21:01",
  "eventos": {
   "02514dac78": {
    "base": 212,
@@ -239,9 +239,9 @@
    "data": "2026-12-07",
    "destino": "VIX",
    "detectado_em": "2026-12-06 19:31",
-   "horas_ate_saida": 20.9,
+   "horas_ate_saida": 20.4,
    "id": "31046c97ca",
-   "mediana_rota": 2381,
+   "mediana_rota": 2160,
    "menor_preco": 535,
    "origem": "SAO",
    "paradas": 0,
@@ -250,7 +250,7 @@
    "saida": "17:25",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-06 20:31",
+   "ultima_vista": "2026-12-06 21:01",
    "voos_parecidos": 0
   },
   "342dc765d9": {
