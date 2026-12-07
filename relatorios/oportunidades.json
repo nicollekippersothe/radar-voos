@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07 13:31",
+ "atualizado_em": "2026-12-07 14:01",
  "eventos": {
   "02514dac78": {
    "base": 212,
@@ -197,18 +197,18 @@
    "data": "2026-12-07",
    "destino": "SAO",
    "detectado_em": "2026-12-06 17:31",
-   "horas_ate_saida": 1.7,
+   "horas_ate_saida": 1.2,
    "id": "24ec1c39dc",
    "mediana_rota": 2154,
    "menor_preco": 379,
    "origem": "VIX",
    "paradas": 0,
-   "preco": 691,
+   "preco": 553,
    "preco_inicial": 589,
    "saida": "15:15",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-07 13:31",
+   "ultima_vista": "2026-12-07 14:01",
    "voos_parecidos": 0
   },
   "28547b72da": {
@@ -260,18 +260,18 @@
    "data": "2026-12-08",
    "destino": "SAO",
    "detectado_em": "2026-12-07 13:01",
-   "horas_ate_saida": 12.8,
+   "horas_ate_saida": 12.3,
    "id": "3282db8732",
    "mediana_rota": 2608,
    "menor_preco": 440,
    "origem": "SLZ",
    "paradas": 0,
-   "preco": 440,
+   "preco": 547,
    "preco_inicial": 440,
    "saida": "02:20",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-07 13:31",
+   "ultima_vista": "2026-12-07 14:01",
    "voos_parecidos": 0
   },
   "37a104afe0": {
@@ -434,10 +434,10 @@
    "menor_preco": 449,
    "origem": "AJU",
    "paradas": 0,
-   "preco": 449,
+   "preco": 2661,
    "preco_inicial": 449,
    "saida": "18:00",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-07 13:31",
    "voos_parecidos": 0
@@ -638,7 +638,7 @@
    "data": "2026-12-08",
    "destino": "SAO",
    "detectado_em": "2026-12-07 13:31",
-   "horas_ate_saida": 13.2,
+   "horas_ate_saida": 12.7,
    "id": "6d075c64cf",
    "mediana_rota": 2045,
    "menor_preco": 706,
@@ -649,7 +649,7 @@
    "saida": "02:45",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-07 13:31",
+   "ultima_vista": "2026-12-07 14:01",
    "voos_parecidos": 1
   },
   "6f9534a710": {
@@ -689,7 +689,7 @@
    "preco": 320,
    "preco_inicial": 320,
    "saida": "14:35",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-07 13:31",
    "voos_parecidos": 0
