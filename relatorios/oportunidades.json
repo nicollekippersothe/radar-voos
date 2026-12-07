@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07 08:01",
+ "atualizado_em": "2026-12-07 08:26",
  "eventos": {
   "02514dac78": {
    "base": 212,
@@ -197,9 +197,9 @@
    "data": "2026-12-07",
    "destino": "SAO",
    "detectado_em": "2026-12-06 17:31",
-   "horas_ate_saida": 8.8,
+   "horas_ate_saida": 8.4,
    "id": "24ec1c39dc",
-   "mediana_rota": 1352,
+   "mediana_rota": 2162,
    "menor_preco": 379,
    "origem": "VIX",
    "paradas": 0,
@@ -208,7 +208,7 @@
    "saida": "16:50",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-07 08:01",
+   "ultima_vista": "2026-12-07 08:26",
    "voos_parecidos": 0
   },
   "28547b72da": {
@@ -416,7 +416,7 @@
    "preco": 346,
    "preco_inicial": 346,
    "saida": "05:55",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-07 08:01",
    "voos_parecidos": 0
