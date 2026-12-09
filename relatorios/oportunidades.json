@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-08 21:31",
+ "atualizado_em": "2026-12-08 22:01",
  "eventos": {
   "02514dac78": {
    "base": 212,
@@ -512,7 +512,7 @@
    "data": "2026-12-09",
    "destino": "SAO",
    "detectado_em": "2026-12-08 17:01",
-   "horas_ate_saida": 14.7,
+   "horas_ate_saida": 14.2,
    "id": "4de709f2c2",
    "mediana_rota": 1806,
    "menor_preco": 449,
@@ -523,7 +523,7 @@
    "saida": "12:10",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-08 21:31",
+   "ultima_vista": "2026-12-08 22:01",
    "voos_parecidos": 1
   },
   "4dfe980db6": {
@@ -1289,7 +1289,7 @@
    "data": "2026-12-09",
    "destino": "SAO",
    "detectado_em": "2026-12-08 04:01",
-   "horas_ate_saida": 6.4,
+   "horas_ate_saida": 5.9,
    "id": "b63b1315c6",
    "mediana_rota": 2303,
    "menor_preco": 440,
@@ -1300,7 +1300,7 @@
    "saida": "03:55",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-08 21:31",
+   "ultima_vista": "2026-12-08 22:01",
    "voos_parecidos": 2
   },
   "b7cbf3623b": {
@@ -1745,24 +1745,24 @@
    "voos_parecidos": 0
   },
   "e740d96124": {
-   "base": 1788,
-   "chegada": "23:45",
-   "companhia": "Azul",
+   "base": 1626,
+   "chegada": "23:30",
+   "companhia": "LATAM",
    "data": "2026-12-09",
    "destino": "BSB",
    "detectado_em": "2026-12-08 13:31",
-   "horas_ate_saida": 23.6,
+   "horas_ate_saida": 22.8,
    "id": "e740d96124",
    "mediana_rota": 1623,
    "menor_preco": 615,
    "origem": "REC",
    "paradas": 0,
-   "preco": 789,
+   "preco": 615,
    "preco_inicial": 615,
-   "saida": "21:05",
+   "saida": "20:50",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-08 21:31",
+   "ultima_vista": "2026-12-08 22:01",
    "voos_parecidos": 1
   },
   "e7af9f4386": {
