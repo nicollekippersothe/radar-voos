@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09 10:01",
+ "atualizado_em": "2026-12-09 10:31",
  "eventos": {
   "03101cfad5": {
    "base": 2835,
@@ -71,9 +71,9 @@
    "data": "2026-12-10",
    "destino": "SAO",
    "detectado_em": "2026-12-09 02:01",
-   "horas_ate_saida": 18.1,
+   "horas_ate_saida": 17.6,
    "id": "1330ea2302",
-   "mediana_rota": 2348,
+   "mediana_rota": 2608,
    "menor_preco": 440,
    "origem": "SLZ",
    "paradas": 0,
@@ -82,7 +82,7 @@
    "saida": "04:05",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-09 10:01",
+   "ultima_vista": "2026-12-09 10:31",
    "voos_parecidos": 1
   },
   "1452ddf0a9": {
@@ -715,6 +715,27 @@
    "ultima_vista": "2026-12-09 08:31",
    "voos_parecidos": 0
   },
+  "73b10194fc": {
+   "base": 2162,
+   "chegada": "05:20",
+   "companhia": "LATAM",
+   "data": "2026-12-10",
+   "destino": "SAO",
+   "detectado_em": "2026-12-09 10:31",
+   "horas_ate_saida": 17.1,
+   "id": "73b10194fc",
+   "mediana_rota": 2162,
+   "menor_preco": 1016,
+   "origem": "VIX",
+   "paradas": 0,
+   "preco": 1016,
+   "preco_inicial": 1016,
+   "saida": "03:40",
+   "status": "aberta",
+   "tipo": "queda",
+   "ultima_vista": "2026-12-09 10:31",
+   "voos_parecidos": 1
+  },
   "75d9fae4b5": {
    "base": 2400,
    "chegada": "16:50",
@@ -1151,7 +1172,7 @@
    "preco": 807,
    "preco_inicial": 807,
    "saida": "06:05",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-09 10:01",
    "voos_parecidos": 0
@@ -1436,9 +1457,9 @@
    "data": "2026-12-10",
    "destino": "BSB",
    "detectado_em": "2026-12-09 10:01",
-   "horas_ate_saida": 22.6,
+   "horas_ate_saida": 22.1,
    "id": "dac645fdff",
-   "mediana_rota": 1244,
+   "mediana_rota": 1626,
    "menor_preco": 862,
    "origem": "REC",
    "paradas": 0,
@@ -1447,7 +1468,7 @@
    "saida": "08:35",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-09 10:01",
+   "ultima_vista": "2026-12-09 10:31",
    "voos_parecidos": 0
   },
   "dec5ca4616": {
@@ -1625,9 +1646,9 @@
    "data": "2026-12-09",
    "destino": "BSB",
    "detectado_em": "2026-12-08 13:31",
-   "horas_ate_saida": 10.8,
+   "horas_ate_saida": 10.3,
    "id": "e740d96124",
-   "mediana_rota": 1244,
+   "mediana_rota": 1626,
    "menor_preco": 615,
    "origem": "REC",
    "paradas": 0,
@@ -1636,8 +1657,8 @@
    "saida": "20:50",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-09 10:01",
-   "voos_parecidos": 2
+   "ultima_vista": "2026-12-09 10:31",
+   "voos_parecidos": 1
   },
   "e7af9f4386": {
    "base": 2165,
