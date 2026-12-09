@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09 12:31",
+ "atualizado_em": "2026-12-09 13:01",
  "eventos": {
   "03101cfad5": {
    "base": 2835,
@@ -71,9 +71,9 @@
    "data": "2026-12-10",
    "destino": "SAO",
    "detectado_em": "2026-12-09 02:01",
-   "horas_ate_saida": 15.6,
+   "horas_ate_saida": 15.1,
    "id": "1330ea2302",
-   "mediana_rota": 2348,
+   "mediana_rota": 1964,
    "menor_preco": 440,
    "origem": "SLZ",
    "paradas": 0,
@@ -82,7 +82,7 @@
    "saida": "04:05",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-09 12:31",
+   "ultima_vista": "2026-12-09 13:01",
    "voos_parecidos": 1
   },
   "1452ddf0a9": {
@@ -134,7 +134,7 @@
    "data": "2026-12-09",
    "destino": "SAO",
    "detectado_em": "2026-12-09 03:01",
-   "horas_ate_saida": 12.2,
+   "horas_ate_saida": 2.6,
    "id": "199cce26ca",
    "mediana_rota": 2232,
    "menor_preco": 485,
@@ -143,10 +143,10 @@
    "preco": 485,
    "preco_inicial": 485,
    "saida": "15:40",
-   "status": "sumiu",
+   "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-09 03:31",
-   "voos_parecidos": 9
+   "ultima_vista": "2026-12-09 13:01",
+   "voos_parecidos": 2
   },
   "1ee3b412fe": {
    "base": 1884,
@@ -407,9 +407,9 @@
    "data": "2026-12-10",
    "destino": "SAO",
    "detectado_em": "2026-12-09 11:31",
-   "horas_ate_saida": 18.4,
+   "horas_ate_saida": 17.9,
    "id": "3f61153b3f",
-   "mediana_rota": null,
+   "mediana_rota": 2406,
    "menor_preco": 260,
    "origem": "JOI",
    "paradas": 0,
@@ -418,7 +418,7 @@
    "saida": "06:55",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-09 12:31",
+   "ultima_vista": "2026-12-09 13:01",
    "voos_parecidos": 0
   },
   "4357d61ee7": {
@@ -512,7 +512,7 @@
    "data": "2026-12-09",
    "destino": "SAO",
    "detectado_em": "2026-12-08 17:01",
-   "horas_ate_saida": 5.5,
+   "horas_ate_saida": 5.0,
    "id": "4de709f2c2",
    "mediana_rota": null,
    "menor_preco": 449,
@@ -523,7 +523,7 @@
    "saida": "18:00",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-09 12:31",
+   "ultima_vista": "2026-12-09 13:01",
    "voos_parecidos": 2
   },
   "4dfe980db6": {
@@ -1058,9 +1058,9 @@
    "data": "2026-12-10",
    "destino": "SAO",
    "detectado_em": "2026-12-09 02:31",
-   "horas_ate_saida": 13.3,
+   "horas_ate_saida": 12.8,
    "id": "9ef9f5795a",
-   "mediana_rota": 2119,
+   "mediana_rota": 2297,
    "menor_preco": 501,
    "origem": "MCZ",
    "paradas": 0,
@@ -1069,7 +1069,7 @@
    "saida": "01:50",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-09 12:31",
+   "ultima_vista": "2026-12-09 13:01",
    "voos_parecidos": 0
   },
   "9f2d6c7dbf": {
@@ -1235,7 +1235,7 @@
    "preco": 440,
    "preco_inicial": 440,
    "saida": "17:15",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-09 12:31",
    "voos_parecidos": 0
@@ -1448,6 +1448,27 @@
    "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-08 21:01",
+   "voos_parecidos": 0
+  },
+  "d5b4283d06": {
+   "base": 2328,
+   "chegada": "14:50",
+   "companhia": "Gol",
+   "data": "2026-12-10",
+   "destino": "SAO",
+   "detectado_em": "2026-12-09 13:01",
+   "horas_ate_saida": 23.3,
+   "id": "d5b4283d06",
+   "mediana_rota": 2232,
+   "menor_preco": 635,
+   "origem": "SSA",
+   "paradas": 0,
+   "preco": 635,
+   "preco_inicial": 635,
+   "saida": "12:20",
+   "status": "aberta",
+   "tipo": "queda",
+   "ultima_vista": "2026-12-09 13:01",
    "voos_parecidos": 0
   },
   "d696cba343": {
@@ -1835,9 +1856,9 @@
    "data": "2026-12-09",
    "destino": "FLN",
    "detectado_em": "2026-12-08 17:01",
-   "horas_ate_saida": 4.5,
+   "horas_ate_saida": 4.0,
    "id": "f3d8789598",
-   "mediana_rota": 2778,
+   "mediana_rota": 2838,
    "menor_preco": 421,
    "origem": "XAP",
    "paradas": 0,
@@ -1846,7 +1867,7 @@
    "saida": "17:00",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-09 12:31",
+   "ultima_vista": "2026-12-09 13:01",
    "voos_parecidos": 0
   },
   "f53f22e8df": {
