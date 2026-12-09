@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09 09:01",
+ "atualizado_em": "2026-12-09 09:37",
  "eventos": {
   "03101cfad5": {
    "base": 2835,
@@ -1058,7 +1058,7 @@
    "data": "2026-12-09",
    "destino": "JOI",
    "detectado_em": "2026-12-08 18:31",
-   "horas_ate_saida": 7.4,
+   "horas_ate_saida": 6.8,
    "id": "a03b373c61",
    "mediana_rota": 2109,
    "menor_preco": 274,
@@ -1069,7 +1069,7 @@
    "saida": "16:25",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-09 09:01",
+   "ultima_vista": "2026-12-09 09:37",
    "voos_parecidos": 0
   },
   "a5b38157ef": {
@@ -1142,7 +1142,7 @@
    "data": "2026-12-10",
    "destino": "SAO",
    "detectado_em": "2026-12-09 08:01",
-   "horas_ate_saida": 21.1,
+   "horas_ate_saida": 20.5,
    "id": "b447c80835",
    "mediana_rota": 2534,
    "menor_preco": 807,
@@ -1153,7 +1153,7 @@
    "saida": "06:05",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-09 09:01",
+   "ultima_vista": "2026-12-09 09:37",
    "voos_parecidos": 0
   },
   "b62988da28": {
