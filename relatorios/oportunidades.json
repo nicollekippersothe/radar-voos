@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09 05:31",
+ "atualizado_em": "2026-12-09 06:01",
  "eventos": {
   "03101cfad5": {
    "base": 2835,
@@ -458,7 +458,7 @@
    "preco": 1121,
    "preco_inicial": 1121,
    "saida": "15:05",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-09 05:31",
    "voos_parecidos": 0
@@ -500,7 +500,7 @@
    "preco": 449,
    "preco_inicial": 449,
    "saida": "12:10",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-09 05:31",
    "voos_parecidos": 3
@@ -710,7 +710,7 @@
    "preco": 391,
    "preco_inicial": 585,
    "saida": "18:20",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-09 05:31",
    "voos_parecidos": 0
@@ -1592,7 +1592,7 @@
    "preco": 615,
    "preco_inicial": 615,
    "saida": "20:50",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-09 05:31",
    "voos_parecidos": 1
