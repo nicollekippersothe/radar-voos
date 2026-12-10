@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10 09:31",
+ "atualizado_em": "2026-12-10 10:01",
  "eventos": {
   "03101cfad5": {
    "base": 2835,
@@ -332,7 +332,7 @@
    "preco": 357,
    "preco_inicial": 357,
    "saida": "21:50",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-10 09:31",
    "voos_parecidos": 0
@@ -365,9 +365,9 @@
    "data": "2026-12-11",
    "destino": "SAO",
    "detectado_em": "2026-12-10 06:08",
-   "horas_ate_saida": 18.4,
+   "horas_ate_saida": 17.9,
    "id": "368b08496f",
-   "mediana_rota": 2050,
+   "mediana_rota": 1720,
    "menor_preco": 440,
    "origem": "SLZ",
    "paradas": 0,
@@ -376,7 +376,7 @@
    "saida": "03:55",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-10 09:31",
+   "ultima_vista": "2026-12-10 10:01",
    "voos_parecidos": 0
   },
   "37a104afe0": {
@@ -470,7 +470,7 @@
    "data": "2026-12-10",
    "destino": "RIO",
    "detectado_em": "2026-12-10 09:01",
-   "horas_ate_saida": 12.6,
+   "horas_ate_saida": 12.1,
    "id": "417deff06e",
    "mediana_rota": null,
    "menor_preco": 879,
@@ -481,7 +481,7 @@
    "saida": "22:05",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-10 09:31",
+   "ultima_vista": "2026-12-10 10:01",
    "voos_parecidos": 0
   },
   "4357d61ee7": {
@@ -542,7 +542,7 @@
    "preco": 467,
    "preco_inicial": 467,
    "saida": "17:45",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-10 09:31",
    "voos_parecidos": 0
@@ -764,7 +764,7 @@
    "data": "2026-12-11",
    "destino": "SAO",
    "detectado_em": "2026-12-10 09:01",
-   "horas_ate_saida": 18.9,
+   "horas_ate_saida": 18.4,
    "id": "595dea27a7",
    "mediana_rota": 2328,
    "menor_preco": 689,
@@ -775,7 +775,7 @@
    "saida": "04:25",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-10 09:31",
+   "ultima_vista": "2026-12-10 10:01",
    "voos_parecidos": 0
   },
   "5c5336d779": {
@@ -878,7 +878,7 @@
    "preco": 1016,
    "preco_inicial": 1016,
    "saida": "12:05",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-10 09:31",
    "voos_parecidos": 0
@@ -1016,9 +1016,9 @@
    "data": "2026-12-10",
    "destino": "RIO",
    "detectado_em": "2026-12-10 08:01",
-   "horas_ate_saida": 4.6,
+   "horas_ate_saida": 4.1,
    "id": "820c9cff16",
-   "mediana_rota": 2362,
+   "mediana_rota": 2197,
    "menor_preco": 1121,
    "origem": "BHZ",
    "paradas": 1,
@@ -1027,7 +1027,7 @@
    "saida": "14:05",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-10 09:31",
+   "ultima_vista": "2026-12-10 10:01",
    "voos_parecidos": 0
   },
   "84fc4c19e3": {
@@ -1613,7 +1613,7 @@
    "preco": 467,
    "preco_inicial": 467,
    "saida": "05:15",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-10 09:31",
    "voos_parecidos": 0
@@ -1625,7 +1625,7 @@
    "data": "2026-12-11",
    "destino": "FLN",
    "detectado_em": "2026-12-10 06:08",
-   "horas_ate_saida": 20.5,
+   "horas_ate_saida": 20.0,
    "id": "d381fe61d5",
    "mediana_rota": 2883,
    "menor_preco": 355,
@@ -1636,29 +1636,29 @@
    "saida": "06:00",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-10 09:31",
+   "ultima_vista": "2026-12-10 10:01",
    "voos_parecidos": 0
   },
   "d5b4283d06": {
-   "base": 1382,
-   "chegada": "13:35",
-   "companhia": "LATAM",
+   "base": 1969,
+   "chegada": "14:00",
+   "companhia": "Gol",
    "data": "2026-12-10",
    "destino": "SAO",
    "detectado_em": "2026-12-09 13:01",
-   "horas_ate_saida": 1.6,
+   "horas_ate_saida": 1.3,
    "id": "d5b4283d06",
    "mediana_rota": 2328,
    "menor_preco": 485,
    "origem": "SSA",
    "paradas": 0,
-   "preco": 574,
+   "preco": 635,
    "preco_inicial": 635,
-   "saida": "11:05",
+   "saida": "11:20",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-10 09:31",
-   "voos_parecidos": 1
+   "ultima_vista": "2026-12-10 10:01",
+   "voos_parecidos": 0
   },
   "dab147fce7": {
    "base": 2723,
