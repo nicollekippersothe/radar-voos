@@ -1,10 +1,10 @@
 {
- "voos_partidos": 147657,
+ "voos_partidos": 150314,
  "ruido": {
   "leituras_acima_2x_mediana_pct": 0.9,
-  "voos_afetados_pct": 8.2
+  "voos_afetados_pct": 8.3
  },
- "voos_avaliados": 92803,
+ "voos_avaliados": 94257,
  "queda_sustentada": {
   "20pct": 6.0,
   "30pct": 3.2
@@ -12,60 +12,60 @@
  "alta_sustentada_30pct": 9.5,
  "por_companhia": {
   "LATAM": {
-   "voos": 41864,
+   "voos": 42544,
    "queda20_pct": 5.7
   },
   "Azul": {
-   "voos": 22592,
-   "queda20_pct": 6.2
+   "voos": 22932,
+   "queda20_pct": 6.3
   },
   "Gol": {
-   "voos": 28326,
+   "voos": 28760,
    "queda20_pct": 6.2
   }
  },
  "por_faixa_de_saida": {
   "00-02h": {
-   "voos": 1676,
-   "queda20_pct": 3.9
+   "voos": 1695,
+   "queda20_pct": 4.1
   },
   "03-05h": {
-   "voos": 7212,
+   "voos": 7307,
    "queda20_pct": 5.3
   },
   "06-08h": {
-   "voos": 14116,
-   "queda20_pct": 4.4
+   "voos": 14305,
+   "queda20_pct": 4.3
   },
   "09-11h": {
-   "voos": 15074,
+   "voos": 15204,
    "queda20_pct": 4.0
   },
   "12-14h": {
-   "voos": 13611,
+   "voos": 13769,
    "queda20_pct": 5.3
   },
   "15-17h": {
-   "voos": 16681,
+   "voos": 17082,
    "queda20_pct": 6.3
   },
   "18-20h": {
-   "voos": 16007,
+   "voos": 16354,
    "queda20_pct": 8.2
   },
   "21-23h": {
-   "voos": 8426,
+   "voos": 8541,
    "queda20_pct": 9.4
   }
  },
- "achados": 239,
+ "achados": 250,
  "achados_pct": 0.3,
  "preco_final_8h": {
-  "mediana": 2559,
+  "mediana": 2556,
   "ate_500_pct": 0.5
  },
  "floripa": {
-  "voos": 6141,
+  "voos": 6230,
   "menor_final": 185
  },
  "melhores_achados": [
@@ -134,6 +134,14 @@
    "final": 210
   },
   {
+   "trecho": "BPS-SAO",
+   "data": "2026-12-09",
+   "saida": "17:50",
+   "cia": "LATAM",
+   "base": 2447,
+   "final": 320
+  },
+  {
    "trecho": "FLN-POA",
    "data": "2026-11-27",
    "saida": "22:35",
@@ -166,32 +174,24 @@
    "final": 351
   },
   {
+   "trecho": "JOI-SAO",
+   "data": "2026-12-09",
+   "saida": "13:45",
+   "cia": "Gol",
+   "base": 1870,
+   "final": 260
+  },
+  {
    "trecho": "FLN-SAO",
    "data": "2026-12-01",
    "saida": "19:35",
    "cia": "Gol",
    "base": 1908,
    "final": 268
-  },
-  {
-   "trecho": "SAO-VIX",
-   "data": "2026-11-26",
-   "saida": "16:50",
-   "cia": "Gol",
-   "base": 1617,
-   "final": 228
-  },
-  {
-   "trecho": "SAO-VIX",
-   "data": "2026-11-27",
-   "saida": "21:50",
-   "cia": "Gol",
-   "base": 1721,
-   "final": 244
   }
  ],
  "periodo": [
   "2026-09-30T15:19",
-  "2026-12-08T18:31"
+  "2026-12-09T21:01"
  ]
 }
