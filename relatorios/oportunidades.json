@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11 00:01",
+ "atualizado_em": "2026-12-11 00:31",
  "eventos": {
   "03101cfad5": {
    "base": 2835,
@@ -701,9 +701,9 @@
    "data": "2026-12-11",
    "destino": "SAO",
    "detectado_em": "2026-12-10 09:01",
-   "horas_ate_saida": 6.8,
+   "horas_ate_saida": 6.3,
    "id": "595dea27a7",
-   "mediana_rota": 2232,
+   "mediana_rota": 1274,
    "menor_preco": 397,
    "origem": "SSA",
    "paradas": 0,
@@ -712,7 +712,7 @@
    "saida": "06:50",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-11 00:01",
+   "ultima_vista": "2026-12-11 00:31",
    "voos_parecidos": 1
   },
   "5c5336d779": {
@@ -752,7 +752,7 @@
    "preco": 887,
    "preco_inicial": 887,
    "saida": "22:05",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-11 00:01",
    "voos_parecidos": 0
@@ -1025,7 +1025,7 @@
    "preco": 720,
    "preco_inicial": 720,
    "saida": "04:55",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-11 00:01",
    "voos_parecidos": 0
@@ -1064,10 +1064,10 @@
    "menor_preco": 1396,
    "origem": "FLN",
    "paradas": 0,
-   "preco": 1396,
+   "preco": 2795,
    "preco_inicial": 1396,
    "saida": "15:15",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-11 00:01",
    "voos_parecidos": 0
@@ -1088,7 +1088,7 @@
    "preco": 1237,
    "preco_inicial": 1216,
    "saida": "13:20",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-11 00:01",
    "voos_parecidos": 0
