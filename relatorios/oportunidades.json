@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11 02:37",
+ "atualizado_em": "2026-12-11 03:01",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -8,9 +8,9 @@
    "data": "2026-12-12",
    "destino": "SAO",
    "detectado_em": "2026-12-11 02:01",
-   "horas_ate_saida": 23.3,
+   "horas_ate_saida": 22.9,
    "id": "013ba33e18",
-   "mediana_rota": 1493,
+   "mediana_rota": 1666,
    "menor_preco": 440,
    "origem": "SLZ",
    "paradas": 0,
@@ -19,7 +19,7 @@
    "saida": "01:55",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-11 02:37",
+   "ultima_vista": "2026-12-11 03:01",
    "voos_parecidos": 0
   },
   "03101cfad5": {
@@ -617,9 +617,9 @@
    "data": "2026-12-11",
    "destino": "SAO",
    "detectado_em": "2026-12-10 16:31",
-   "horas_ate_saida": 13.6,
+   "horas_ate_saida": 13.2,
    "id": "4ed330bb67",
-   "mediana_rota": 2740,
+   "mediana_rota": 2770,
    "menor_preco": 652,
    "origem": "FOR",
    "paradas": 0,
@@ -628,7 +628,7 @@
    "saida": "16:10",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-11 02:37",
+   "ultima_vista": "2026-12-11 03:01",
    "voos_parecidos": 0
   },
   "4fcc35a056": {
@@ -722,9 +722,9 @@
    "data": "2026-12-11",
    "destino": "SAO",
    "detectado_em": "2026-12-10 09:01",
-   "horas_ate_saida": 4.2,
+   "horas_ate_saida": 3.8,
    "id": "595dea27a7",
-   "mediana_rota": 1274,
+   "mediana_rota": 1859,
    "menor_preco": 397,
    "origem": "SSA",
    "paradas": 0,
@@ -733,7 +733,7 @@
    "saida": "06:50",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-11 02:37",
+   "ultima_vista": "2026-12-11 03:01",
    "voos_parecidos": 0
   },
   "5c5336d779": {
@@ -1037,7 +1037,7 @@
    "data": "2026-12-11",
    "destino": "SAO",
    "detectado_em": "2026-12-10 18:01",
-   "horas_ate_saida": 2.9,
+   "horas_ate_saida": 1.9,
    "id": "86ce0d2fcb",
    "mediana_rota": 2289,
    "menor_preco": 720,
@@ -1046,9 +1046,9 @@
    "preco": 720,
    "preco_inicial": 720,
    "saida": "04:55",
-   "status": "voltou",
+   "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-11 02:01",
+   "ultima_vista": "2026-12-11 03:01",
    "voos_parecidos": 0
   },
   "89861514d6": {
