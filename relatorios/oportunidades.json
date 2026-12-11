@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11 06:31",
+ "atualizado_em": "2026-12-11 07:01",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -71,9 +71,9 @@
    "data": "2026-12-11",
    "destino": "SAO",
    "detectado_em": "2026-12-11 03:31",
-   "horas_ate_saida": 13.2,
+   "horas_ate_saida": 12.7,
    "id": "0c8884fca6",
-   "mediana_rota": 1442,
+   "mediana_rota": 1992,
    "menor_preco": 861,
    "origem": "VIX",
    "paradas": 0,
@@ -82,7 +82,7 @@
    "saida": "19:40",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-11 06:31",
+   "ultima_vista": "2026-12-11 07:01",
    "voos_parecidos": 0
   },
   "0f59527626": {
@@ -638,9 +638,9 @@
    "data": "2026-12-11",
    "destino": "SAO",
    "detectado_em": "2026-12-10 16:31",
-   "horas_ate_saida": 9.7,
+   "horas_ate_saida": 9.2,
    "id": "4ed330bb67",
-   "mediana_rota": 2560,
+   "mediana_rota": 2740,
    "menor_preco": 652,
    "origem": "FOR",
    "paradas": 0,
@@ -649,7 +649,7 @@
    "saida": "16:10",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-11 06:31",
+   "ultima_vista": "2026-12-11 07:01",
    "voos_parecidos": 0
   },
   "4fcc35a056": {
@@ -1058,18 +1058,18 @@
    "data": "2026-12-12",
    "destino": "SAO",
    "detectado_em": "2026-12-11 04:31",
-   "horas_ate_saida": 22.1,
+   "horas_ate_saida": 21.1,
    "id": "82ff415af1",
-   "mediana_rota": 1372,
+   "mediana_rota": 1493,
    "menor_preco": 501,
    "origem": "MCZ",
    "paradas": 0,
    "preco": 501,
    "preco_inicial": 501,
    "saida": "04:10",
-   "status": "voltou",
+   "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-11 06:01",
+   "ultima_vista": "2026-12-11 07:01",
    "voos_parecidos": 0
   },
   "863a79ea1c": {
@@ -1646,7 +1646,7 @@
    "data": "2026-12-12",
    "destino": "SAO",
    "detectado_em": "2026-12-11 06:31",
-   "horas_ate_saida": 23.6,
+   "horas_ate_saida": 23.1,
    "id": "cd5942daaf",
    "mediana_rota": 2232,
    "menor_preco": 485,
@@ -1657,8 +1657,8 @@
    "saida": "06:10",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-11 06:31",
-   "voos_parecidos": 0
+   "ultima_vista": "2026-12-11 07:01",
+   "voos_parecidos": 1
   },
   "cf8b34234e": {
    "base": 1447,
