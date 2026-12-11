@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-11 05:31",
+ "atualizado_em": "2026-12-11 06:01",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -17,7 +17,7 @@
    "preco": 440,
    "preco_inicial": 440,
    "saida": "01:55",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-11 05:31",
    "voos_parecidos": 1
@@ -80,7 +80,7 @@
    "preco": 861,
    "preco_inicial": 861,
    "saida": "19:40",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-11 05:31",
    "voos_parecidos": 0
@@ -638,7 +638,7 @@
    "data": "2026-12-11",
    "destino": "SAO",
    "detectado_em": "2026-12-10 16:31",
-   "horas_ate_saida": 10.7,
+   "horas_ate_saida": 10.2,
    "id": "4ed330bb67",
    "mediana_rota": 2560,
    "menor_preco": 652,
@@ -649,7 +649,7 @@
    "saida": "16:10",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-11 05:31",
+   "ultima_vista": "2026-12-11 06:01",
    "voos_parecidos": 0
   },
   "4fcc35a056": {
@@ -749,10 +749,10 @@
    "menor_preco": 397,
    "origem": "SSA",
    "paradas": 0,
-   "preco": 485,
+   "preco": 3757,
    "preco_inicial": 689,
    "saida": "06:50",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-11 05:31",
    "voos_parecidos": 0
@@ -890,7 +890,7 @@
    "data": "2026-12-12",
    "destino": "SAO",
    "detectado_em": "2026-12-11 04:01",
-   "horas_ate_saida": 22.1,
+   "horas_ate_saida": 21.6,
    "id": "742db1180a",
    "mediana_rota": 2289,
    "menor_preco": 432,
@@ -901,7 +901,7 @@
    "saida": "03:40",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-11 05:31",
+   "ultima_vista": "2026-12-11 06:01",
    "voos_parecidos": 1
   },
   "75d9fae4b5": {
@@ -1058,18 +1058,18 @@
    "data": "2026-12-12",
    "destino": "SAO",
    "detectado_em": "2026-12-11 04:31",
-   "horas_ate_saida": 23.1,
+   "horas_ate_saida": 22.1,
    "id": "82ff415af1",
-   "mediana_rota": 1365,
+   "mediana_rota": 1372,
    "menor_preco": 501,
    "origem": "MCZ",
    "paradas": 0,
    "preco": 501,
    "preco_inicial": 501,
    "saida": "04:10",
-   "status": "voltou",
+   "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-11 05:01",
+   "ultima_vista": "2026-12-11 06:01",
    "voos_parecidos": 0
   },
   "863a79ea1c": {
