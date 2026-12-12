@@ -1,71 +1,71 @@
 {
- "voos_partidos": 152915,
+ "voos_partidos": 155290,
  "ruido": {
   "leituras_acima_2x_mediana_pct": 0.9,
-  "voos_afetados_pct": 8.3
+  "voos_afetados_pct": 8.2
  },
- "voos_avaliados": 95786,
+ "voos_avaliados": 97165,
  "queda_sustentada": {
   "20pct": 6.0,
   "30pct": 3.2
  },
- "alta_sustentada_30pct": 9.5,
+ "alta_sustentada_30pct": 9.4,
  "por_companhia": {
+  "Azul": {
+   "voos": 23677,
+   "queda20_pct": 6.2
+  },
   "LATAM": {
-   "voos": 43244,
-   "queda20_pct": 5.7
+   "voos": 43861,
+   "queda20_pct": 5.8
   },
   "Gol": {
-   "voos": 29209,
-   "queda20_pct": 6.2
-  },
-  "Azul": {
-   "voos": 23312,
-   "queda20_pct": 6.2
+   "voos": 29606,
+   "queda20_pct": 6.1
   }
  },
  "por_faixa_de_saida": {
   "00-02h": {
-   "voos": 1726,
-   "queda20_pct": 4.1
+   "voos": 1757,
+   "queda20_pct": 4.3
   },
   "03-05h": {
-   "voos": 7411,
+   "voos": 7523,
    "queda20_pct": 5.4
   },
   "06-08h": {
-   "voos": 14506,
+   "voos": 14712,
    "queda20_pct": 4.3
   },
   "09-11h": {
-   "voos": 15455,
+   "voos": 15683,
    "queda20_pct": 4.0
   },
   "12-14h": {
-   "voos": 13950,
+   "voos": 14139,
    "queda20_pct": 5.3
   },
   "15-17h": {
-   "voos": 17322,
-   "queda20_pct": 6.3
+   "voos": 17591,
+   "queda20_pct": 6.2
   },
   "18-20h": {
-   "voos": 16710,
+   "voos": 16950,
    "queda20_pct": 8.3
   },
   "21-23h": {
-   "voos": 8706,
+   "voos": 8810,
    "queda20_pct": 9.5
   }
  },
- "achados": 264,
+ "achados": 267,
  "achados_pct": 0.3,
  "preco_final_8h": {
-  "mediana": 2556,
+  "mediana": 2555,
   "ate_500_pct": 0.5
  },
  "floripa": {
-  "voos": 6330,
+  "voos": 6413,
   "menor_final": 185
  },
  "melhores_achados": [
@@ -192,6 +192,6 @@
  ],
  "periodo": [
   "2026-09-30T15:19",
-  "2026-12-10T23:31"
+  "2026-12-11T23:31"
  ]
 }
