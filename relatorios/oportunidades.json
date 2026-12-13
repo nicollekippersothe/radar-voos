@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-13 19:01",
+ "atualizado_em": "2026-12-13 19:31",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -722,18 +722,18 @@
    "data": "2026-12-14",
    "destino": "RIO",
    "detectado_em": "2026-12-13 16:31",
-   "horas_ate_saida": 20.1,
+   "horas_ate_saida": 19.6,
    "id": "510fbcc33c",
    "mediana_rota": 1409,
-   "menor_preco": 908,
+   "menor_preco": 755,
    "origem": "BHZ",
    "paradas": 0,
-   "preco": 908,
+   "preco": 755,
    "preco_inicial": 908,
    "saida": "15:05",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-13 19:01",
+   "ultima_vista": "2026-12-13 19:31",
    "voos_parecidos": 0
   },
   "5263e4d5e8": {
@@ -947,24 +947,24 @@
    "voos_parecidos": 0
   },
   "6affe4acfe": {
-   "base": 2144,
+   "base": 2133,
    "chegada": "15:50",
    "companhia": "Azul",
    "data": "2026-12-14",
    "destino": "BHZ",
    "detectado_em": "2026-12-13 16:31",
-   "horas_ate_saida": 22.2,
+   "horas_ate_saida": 19.2,
    "id": "6affe4acfe",
-   "mediana_rota": 1912,
+   "mediana_rota": 3277,
    "menor_preco": 823,
    "origem": "RIO",
    "paradas": 0,
    "preco": 823,
    "preco_inicial": 823,
    "saida": "14:45",
-   "status": "voltou",
+   "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-13 16:31",
+   "ultima_vista": "2026-12-13 19:31",
    "voos_parecidos": 0
   },
   "6b65471e02": {
@@ -1571,7 +1571,7 @@
    "preco": 391,
    "preco_inicial": 432,
    "saida": "03:05",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-13 19:01",
    "voos_parecidos": 0
@@ -1856,7 +1856,7 @@
    "data": "2026-12-14",
    "destino": "RIO",
    "detectado_em": "2026-12-13 16:31",
-   "horas_ate_saida": 20.2,
+   "horas_ate_saida": 19.7,
    "id": "cb706caae0",
    "mediana_rota": 2342,
    "menor_preco": 1228,
@@ -1867,7 +1867,7 @@
    "saida": "15:15",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-13 19:01",
+   "ultima_vista": "2026-12-13 19:31",
    "voos_parecidos": 0
   },
   "cd31194638": {
