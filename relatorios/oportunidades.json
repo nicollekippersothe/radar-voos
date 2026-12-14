@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14 13:31",
+ "atualizado_em": "2026-12-14 14:01",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -932,7 +932,7 @@
    "data": "2026-12-14",
    "destino": "BHZ",
    "detectado_em": "2026-12-13 16:31",
-   "horas_ate_saida": 3.6,
+   "horas_ate_saida": 3.1,
    "id": "6affe4acfe",
    "mediana_rota": 2421,
    "menor_preco": 755,
@@ -943,7 +943,7 @@
    "saida": "17:10",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-14 13:31",
+   "ultima_vista": "2026-12-14 14:01",
    "voos_parecidos": 0
   },
   "6b65471e02": {
@@ -1016,9 +1016,9 @@
    "data": "2026-12-14",
    "destino": "CGR",
    "detectado_em": "2026-12-14 12:36",
-   "horas_ate_saida": 9.5,
+   "horas_ate_saida": 9.0,
    "id": "6d147056fa",
-   "mediana_rota": 2121,
+   "mediana_rota": 2159,
    "menor_preco": 798,
    "origem": "SAO",
    "paradas": 0,
@@ -1027,7 +1027,7 @@
    "saida": "23:00",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-14 13:31",
+   "ultima_vista": "2026-12-14 14:01",
    "voos_parecidos": 0
   },
   "7033f25cd1": {
@@ -1974,6 +1974,27 @@
    "tipo": "queda",
    "ultima_vista": "2026-12-10 08:31",
    "voos_parecidos": 0
+  },
+  "dac2ea4646": {
+   "base": 1093,
+   "chegada": "20:25",
+   "companhia": "LATAM",
+   "data": "2026-12-14",
+   "destino": "SAO",
+   "detectado_em": "2026-12-14 14:01",
+   "horas_ate_saida": 3.3,
+   "id": "dac2ea4646",
+   "mediana_rota": 1591,
+   "menor_preco": 501,
+   "origem": "MCZ",
+   "paradas": 0,
+   "preco": 501,
+   "preco_inicial": 501,
+   "saida": "17:20",
+   "status": "aberta",
+   "tipo": "queda",
+   "ultima_vista": "2026-12-14 14:01",
+   "voos_parecidos": 1
   },
   "dac645fdff": {
    "base": 2727,
