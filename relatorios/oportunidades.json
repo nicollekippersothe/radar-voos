@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14 10:01",
+ "atualizado_em": "2026-12-14 10:31",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -479,7 +479,7 @@
    "preco": 473,
    "preco_inicial": 473,
    "saida": "01:50",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-14 10:01",
    "voos_parecidos": 0
@@ -926,25 +926,25 @@
    "voos_parecidos": 2
   },
   "6affe4acfe": {
-   "base": 1942,
-   "chegada": "22:20",
-   "companhia": "Gol",
+   "base": 3957,
+   "chegada": "18:15",
+   "companhia": "Azul",
    "data": "2026-12-14",
    "destino": "BHZ",
    "detectado_em": "2026-12-13 16:31",
-   "horas_ate_saida": 23.1,
+   "horas_ate_saida": 6.7,
    "id": "6affe4acfe",
-   "mediana_rota": 3277,
+   "mediana_rota": 2982,
    "menor_preco": 755,
    "origem": "RIO",
    "paradas": 0,
-   "preco": 755,
+   "preco": 1169,
    "preco_inicial": 823,
-   "saida": "21:10",
-   "status": "voltou",
+   "saida": "17:10",
+   "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-13 22:01",
-   "voos_parecidos": 0
+   "ultima_vista": "2026-12-14 10:31",
+   "voos_parecidos": 1
   },
   "6b65471e02": {
    "base": 556,
@@ -2072,10 +2072,10 @@
    "menor_preco": 449,
    "origem": "AJU",
    "paradas": 0,
-   "preco": 449,
+   "preco": 2661,
    "preco_inicial": 449,
    "saida": "12:10",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-14 10:01",
    "voos_parecidos": 0
