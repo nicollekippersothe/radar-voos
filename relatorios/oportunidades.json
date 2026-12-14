@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14 12:36",
+ "atualizado_em": "2026-12-14 13:01",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -164,7 +164,7 @@
    "preco": 447,
    "preco_inicial": 447,
    "saida": "14:05",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-14 12:36",
    "voos_parecidos": 0
@@ -1016,7 +1016,7 @@
    "data": "2026-12-14",
    "destino": "CGR",
    "detectado_em": "2026-12-14 12:36",
-   "horas_ate_saida": 10.4,
+   "horas_ate_saida": 10.0,
    "id": "6d147056fa",
    "mediana_rota": 2121,
    "menor_preco": 798,
@@ -1027,7 +1027,7 @@
    "saida": "23:00",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-14 12:36",
+   "ultima_vista": "2026-12-14 13:01",
    "voos_parecidos": 0
   },
   "7033f25cd1": {
@@ -2201,7 +2201,7 @@
    "preco": 424,
    "preco_inicial": 447,
    "saida": "03:20",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-14 12:36",
    "voos_parecidos": 4
