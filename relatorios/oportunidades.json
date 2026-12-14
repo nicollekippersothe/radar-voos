@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14 13:01",
+ "atualizado_em": "2026-12-14 13:31",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -932,19 +932,19 @@
    "data": "2026-12-14",
    "destino": "BHZ",
    "detectado_em": "2026-12-13 16:31",
-   "horas_ate_saida": 6.2,
+   "horas_ate_saida": 3.6,
    "id": "6affe4acfe",
-   "mediana_rota": 2982,
+   "mediana_rota": 2421,
    "menor_preco": 755,
    "origem": "RIO",
    "paradas": 0,
-   "preco": 1169,
+   "preco": 1159,
    "preco_inicial": 823,
    "saida": "17:10",
-   "status": "voltou",
+   "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-14 11:01",
-   "voos_parecidos": 1
+   "ultima_vista": "2026-12-14 13:31",
+   "voos_parecidos": 0
   },
   "6b65471e02": {
    "base": 556,
@@ -1016,7 +1016,7 @@
    "data": "2026-12-14",
    "destino": "CGR",
    "detectado_em": "2026-12-14 12:36",
-   "horas_ate_saida": 10.0,
+   "horas_ate_saida": 9.5,
    "id": "6d147056fa",
    "mediana_rota": 2121,
    "menor_preco": 798,
@@ -1027,7 +1027,7 @@
    "saida": "23:00",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-14 13:01",
+   "ultima_vista": "2026-12-14 13:31",
    "voos_parecidos": 0
   },
   "7033f25cd1": {
