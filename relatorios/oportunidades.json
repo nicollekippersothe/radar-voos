@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14 10:31",
+ "atualizado_em": "2026-12-14 11:01",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -932,7 +932,7 @@
    "data": "2026-12-14",
    "destino": "BHZ",
    "detectado_em": "2026-12-13 16:31",
-   "horas_ate_saida": 6.7,
+   "horas_ate_saida": 6.2,
    "id": "6affe4acfe",
    "mediana_rota": 2982,
    "menor_preco": 755,
@@ -943,7 +943,7 @@
    "saida": "17:10",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-14 10:31",
+   "ultima_vista": "2026-12-14 11:01",
    "voos_parecidos": 1
   },
   "6b65471e02": {
