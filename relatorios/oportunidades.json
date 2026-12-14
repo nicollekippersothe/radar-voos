@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14 18:31",
+ "atualizado_em": "2026-12-14 19:01",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -1997,15 +1997,15 @@
    "voos_parecidos": 0
   },
   "da4ece0b77": {
-   "base": 1585,
+   "base": 1602,
    "chegada": "13:05",
    "companhia": "Gol",
    "data": "2026-12-15",
    "destino": "IGU",
    "detectado_em": "2026-12-14 14:31",
-   "horas_ate_saida": 16.7,
+   "horas_ate_saida": 16.2,
    "id": "da4ece0b77",
-   "mediana_rota": 1976,
+   "mediana_rota": 2019,
    "menor_preco": 384,
    "origem": "SAO",
    "paradas": 0,
@@ -2014,7 +2014,7 @@
    "saida": "11:15",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-14 18:31",
+   "ultima_vista": "2026-12-14 19:01",
    "voos_parecidos": 1
   },
   "dab147fce7": {
