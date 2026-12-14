@@ -1,8 +1,8 @@
 {
  "origem": "FLN",
- "gerado_em": "2026-12-13 05:20",
- "voos_observados": 28261,
- "eventos": 477,
+ "gerado_em": "2026-12-13 21:14",
+ "voos_observados": 28455,
+ "eventos": 479,
  "duracao_min": {
   "mediana": 40,
   "p25": 30,
@@ -16,10 +16,10 @@
   "03h": 4,
   "04h": 2,
   "05h": 4,
-  "06h": 6,
+  "06h": 7,
   "07h": 16,
   "08h": 18,
-  "09h": 15,
+  "09h": 16,
   "10h": 21,
   "11h": 42,
   "12h": 41,
@@ -36,17 +36,17 @@
   "23h": 34
  },
  "por_companhia": {
-  "Gol": 276,
+  "Gol": 277,
   "LATAM": 97,
-  "Azul": 103,
+  "Azul": 104,
   "LATAM e Aerolineas Argentinas": 1
  },
  "por_destino": {
   "SAO": 97,
-  "RIO": 149,
+  "RIO": 150,
   "POA": 65,
   "CWB": 8,
-  "XAP": 135,
+  "XAP": 136,
   "SSA": 23
  },
  "melhores": [
@@ -394,6 +394,40 @@
  "recentes": [
   {
    "origem": "FLN",
+   "destino": "RIO",
+   "data": "2026-12-15",
+   "saida": "11:15",
+   "companhia": "Gol",
+   "paradas": 0,
+   "inicio": "2026-12-13 09:31",
+   "fim": "2026-12-13 09:31",
+   "leituras": 1,
+   "duracao_min": 30,
+   "menor_preco": 1042,
+   "preco_normal": 2257,
+   "queda_pct": 54,
+   "horas_ate_partida": 49.7,
+   "hora_do_inicio": 9
+  },
+  {
+   "origem": "FLN",
+   "destino": "XAP",
+   "data": "2026-12-15",
+   "saida": "15:15",
+   "companhia": "Azul",
+   "paradas": 0,
+   "inicio": "2026-12-13 06:31",
+   "fim": "2026-12-13 08:01",
+   "leituras": 4,
+   "duracao_min": 120,
+   "menor_preco": 1378,
+   "preco_normal": 2795,
+   "queda_pct": 51,
+   "horas_ate_partida": 56.7,
+   "hora_do_inicio": 6
+  },
+  {
+   "origem": "FLN",
    "destino": "XAP",
    "data": "2026-12-15",
    "saida": "15:15",
@@ -697,40 +731,6 @@
    "queda_pct": 50,
    "horas_ate_partida": 63.6,
    "hora_do_inicio": 0
-  },
-  {
-   "origem": "FLN",
-   "destino": "XAP",
-   "data": "2026-12-07",
-   "saida": "05:35",
-   "companhia": "Gol",
-   "paradas": 2,
-   "inicio": "2026-12-06 23:59",
-   "fim": "2026-12-06 23:59",
-   "leituras": 1,
-   "duracao_min": 30,
-   "menor_preco": 1059,
-   "preco_normal": 2557,
-   "queda_pct": 59,
-   "horas_ate_partida": 5.6,
-   "hora_do_inicio": 23
-  },
-  {
-   "origem": "FLN",
-   "destino": "XAP",
-   "data": "2026-12-09",
-   "saida": "21:55",
-   "companhia": "Gol",
-   "paradas": 2,
-   "inicio": "2026-12-06 23:54",
-   "fim": "2026-12-06 23:54",
-   "leituras": 1,
-   "duracao_min": 30,
-   "menor_preco": 635,
-   "preco_normal": 4056,
-   "queda_pct": 84,
-   "horas_ate_partida": 70.0,
-   "hora_do_inicio": 23
   }
  ]
 }
