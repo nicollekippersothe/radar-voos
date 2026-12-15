@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15 10:01",
+ "atualizado_em": "2026-12-15 10:31",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -38,7 +38,7 @@
    "preco": 424,
    "preco_inicial": 424,
    "saida": "03:20",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-15 10:01",
    "voos_parecidos": 3
@@ -344,7 +344,7 @@
    "data": "2026-12-16",
    "destino": "IGU",
    "detectado_em": "2026-12-15 07:01",
-   "horas_ate_saida": 20.7,
+   "horas_ate_saida": 20.2,
    "id": "30970dbab9",
    "mediana_rota": 2003,
    "menor_preco": 560,
@@ -355,7 +355,7 @@
    "saida": "06:45",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-15 10:01",
+   "ultima_vista": "2026-12-15 10:31",
    "voos_parecidos": 0
   },
   "3141f63d79": {
@@ -959,10 +959,10 @@
    "menor_preco": 246,
    "origem": "VIX",
    "paradas": 0,
-   "preco": 267,
+   "preco": 246,
    "preco_inicial": 249,
    "saida": "19:50",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-15 10:01",
    "voos_parecidos": 1
@@ -1793,19 +1793,19 @@
    "data": "2026-12-16",
    "destino": "SAO",
    "detectado_em": "2026-12-15 06:01",
-   "horas_ate_saida": 19.1,
+   "horas_ate_saida": 18.6,
    "id": "c58d4b5706",
-   "mediana_rota": 852,
-   "menor_preco": 267,
+   "mediana_rota": 712,
+   "menor_preco": 246,
    "origem": "VIX",
    "paradas": 0,
-   "preco": 267,
+   "preco": 246,
    "preco_inicial": 267,
    "saida": "05:10",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-15 10:01",
-   "voos_parecidos": 3
+   "ultima_vista": "2026-12-15 10:31",
+   "voos_parecidos": 1
   },
   "c6c5c81172": {
    "base": 1739,
@@ -2024,7 +2024,7 @@
    "data": "2026-12-15",
    "destino": "IGU",
    "detectado_em": "2026-12-14 14:31",
-   "horas_ate_saida": 2.1,
+   "horas_ate_saida": 1.6,
    "id": "da4ece0b77",
    "mediana_rota": 2003,
    "menor_preco": 384,
@@ -2035,7 +2035,7 @@
    "saida": "12:10",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-15 10:01",
+   "ultima_vista": "2026-12-15 10:31",
    "voos_parecidos": 0
   },
   "dab147fce7": {
