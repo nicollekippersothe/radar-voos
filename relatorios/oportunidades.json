@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15 16:31",
+ "atualizado_em": "2026-12-15 17:01",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -521,7 +521,7 @@
    "preco": 1286,
    "preco_inicial": 473,
    "saida": "17:20",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-15 16:31",
    "voos_parecidos": 0
@@ -890,9 +890,9 @@
    "data": "2026-12-16",
    "destino": "SAO",
    "detectado_em": "2026-12-15 16:31",
-   "horas_ate_saida": 18.7,
+   "horas_ate_saida": 18.2,
    "id": "575fca0828",
-   "mediana_rota": 2443,
+   "mediana_rota": 2512,
    "menor_preco": 541,
    "origem": "SLZ",
    "paradas": 0,
@@ -901,7 +901,7 @@
    "saida": "11:15",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-15 16:31",
+   "ultima_vista": "2026-12-15 17:01",
    "voos_parecidos": 0
   },
   "593e0445f6": {
@@ -1004,7 +1004,7 @@
    "preco": 246,
    "preco_inicial": 249,
    "saida": "19:50",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-15 16:31",
    "voos_parecidos": 0
@@ -1865,7 +1865,7 @@
    "preco": 246,
    "preco_inicial": 267,
    "saida": "03:40",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-15 16:31",
    "voos_parecidos": 3
@@ -2438,24 +2438,24 @@
    "voos_parecidos": 0
   },
   "f4a88ee598": {
-   "base": 807,
-   "chegada": "19:30",
-   "companhia": "Gol",
+   "base": 2289,
+   "chegada": "23:50",
+   "companhia": "Azul",
    "data": "2026-12-15",
    "destino": "SAO",
    "detectado_em": "2026-12-14 05:44",
-   "horas_ate_saida": 4.7,
+   "horas_ate_saida": 3.6,
    "id": "f4a88ee598",
-   "mediana_rota": 775,
+   "mediana_rota": null,
    "menor_preco": 391,
    "origem": "REC",
    "paradas": 0,
-   "preco": 391,
+   "preco": 775,
    "preco_inicial": 432,
-   "saida": "16:10",
-   "status": "voltou",
+   "saida": "20:35",
+   "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-15 11:31",
+   "ultima_vista": "2026-12-15 17:01",
    "voos_parecidos": 0
   },
   "f53f22e8df": {
