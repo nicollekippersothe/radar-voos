@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16 08:31",
+ "atualizado_em": "2026-12-16 09:01",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -344,9 +344,9 @@
    "data": "2026-12-16",
    "destino": "IGU",
    "detectado_em": "2026-12-15 07:01",
-   "horas_ate_saida": 14.2,
+   "horas_ate_saida": 13.7,
    "id": "30970dbab9",
-   "mediana_rota": 2003,
+   "mediana_rota": 2325,
    "menor_preco": 518,
    "origem": "SAO",
    "paradas": 0,
@@ -355,7 +355,7 @@
    "saida": "22:45",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-16 08:31",
+   "ultima_vista": "2026-12-16 09:01",
    "voos_parecidos": 0
   },
   "31ab9d6bb7": {
@@ -566,6 +566,27 @@
    "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-09 15:02",
+   "voos_parecidos": 0
+  },
+  "447752d412": {
+   "base": 360,
+   "chegada": "08:10",
+   "companhia": "LATAM",
+   "data": "2026-12-17",
+   "destino": "SAO",
+   "detectado_em": "2026-12-16 09:01",
+   "horas_ate_saida": 19.3,
+   "id": "447752d412",
+   "mediana_rota": 2723,
+   "menor_preco": 389,
+   "origem": "SLZ",
+   "paradas": 0,
+   "preco": 389,
+   "preco_inicial": 389,
+   "saida": "04:20",
+   "status": "aberta",
+   "tipo": "barato",
+   "ultima_vista": "2026-12-16 09:01",
    "voos_parecidos": 0
   },
   "477aa4f198": {
@@ -794,7 +815,7 @@
    "preco": 595,
    "preco_inicial": 541,
    "saida": "11:15",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-16 08:31",
    "voos_parecidos": 0
@@ -1613,7 +1634,7 @@
    "preco": 274,
    "preco_inicial": 274,
    "saida": "05:55",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-16 08:31",
    "voos_parecidos": 2
