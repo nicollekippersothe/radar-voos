@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16 05:37",
+ "atualizado_em": "2026-12-16 06:01",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -785,7 +785,7 @@
    "data": "2026-12-16",
    "destino": "SAO",
    "detectado_em": "2026-12-15 16:31",
-   "horas_ate_saida": 5.6,
+   "horas_ate_saida": 5.2,
    "id": "575fca0828",
    "mediana_rota": 2652,
    "menor_preco": 541,
@@ -796,7 +796,7 @@
    "saida": "11:15",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-16 05:37",
+   "ultima_vista": "2026-12-16 06:01",
    "voos_parecidos": 0
   },
   "593e0445f6": {
@@ -1163,7 +1163,7 @@
    "data": "2026-12-16",
    "destino": "CGR",
    "detectado_em": "2026-12-16 01:01",
-   "horas_ate_saida": 7.5,
+   "horas_ate_saida": 7.1,
    "id": "7f73b23539",
    "mediana_rota": 2279,
    "menor_preco": 808,
@@ -1174,7 +1174,7 @@
    "saida": "13:05",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-16 05:37",
+   "ultima_vista": "2026-12-16 06:01",
    "voos_parecidos": 0
   },
   "816f45d0d9": {
@@ -1597,6 +1597,27 @@
    "ultima_vista": "2026-12-13 11:01",
    "voos_parecidos": 1
   },
+  "bbd46cb90c": {
+   "base": 324,
+   "chegada": "07:35",
+   "companhia": "Gol",
+   "data": "2026-12-17",
+   "destino": "SAO",
+   "detectado_em": "2026-12-16 06:01",
+   "horas_ate_saida": 23.9,
+   "id": "bbd46cb90c",
+   "mediana_rota": 1124,
+   "menor_preco": 274,
+   "origem": "VIX",
+   "paradas": 0,
+   "preco": 274,
+   "preco_inicial": 274,
+   "saida": "05:55",
+   "status": "aberta",
+   "tipo": "barato",
+   "ultima_vista": "2026-12-16 06:01",
+   "voos_parecidos": 1
+  },
   "bbfdd07efb": {
    "base": 1761,
    "chegada": "10:25",
@@ -1667,7 +1688,7 @@
    "data": "2026-12-16",
    "destino": "SAO",
    "detectado_em": "2026-12-15 06:01",
-   "horas_ate_saida": 13.5,
+   "horas_ate_saida": 13.1,
    "id": "c58d4b5706",
    "mediana_rota": 1124,
    "menor_preco": 246,
@@ -1678,7 +1699,7 @@
    "saida": "19:05",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-16 05:37",
+   "ultima_vista": "2026-12-16 06:01",
    "voos_parecidos": 3
   },
   "c6c5c81172": {
