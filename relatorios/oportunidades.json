@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15 21:31",
+ "atualizado_em": "2026-12-15 22:01",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -1268,7 +1268,7 @@
    "data": "2026-12-16",
    "destino": "RIO",
    "detectado_em": "2026-12-15 15:01",
-   "horas_ate_saida": 8.8,
+   "horas_ate_saida": 8.3,
    "id": "816f45d0d9",
    "mediana_rota": 1943,
    "menor_preco": 916,
@@ -1279,7 +1279,7 @@
    "saida": "06:20",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-15 21:31",
+   "ultima_vista": "2026-12-15 22:01",
    "voos_parecidos": 0
   },
   "820c9cff16": {
@@ -1865,7 +1865,7 @@
    "preco": 246,
    "preco_inicial": 267,
    "saida": "03:40",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-15 21:31",
    "voos_parecidos": 8
