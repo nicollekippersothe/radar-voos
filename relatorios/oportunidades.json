@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16 03:29",
+ "atualizado_em": "2026-12-16 03:31",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -38,7 +38,7 @@
    "preco": 460,
    "preco_inicial": 424,
    "saida": "18:15",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-16 03:29",
    "voos_parecidos": 3
@@ -764,7 +764,7 @@
    "data": "2026-12-16",
    "destino": "SAO",
    "detectado_em": "2026-12-15 16:31",
-   "horas_ate_saida": 7.8,
+   "horas_ate_saida": 7.7,
    "id": "575fca0828",
    "mediana_rota": 2443,
    "menor_preco": 541,
@@ -775,7 +775,7 @@
    "saida": "11:15",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-16 03:29",
+   "ultima_vista": "2026-12-16 03:31",
    "voos_parecidos": 0
   },
   "593e0445f6": {
@@ -988,6 +988,27 @@
    "ultima_vista": "2026-12-09 17:31",
    "voos_parecidos": 0
   },
+  "713c728530": {
+   "base": 391,
+   "chegada": "06:30",
+   "companhia": "Gol",
+   "data": "2026-12-17",
+   "destino": "SAO",
+   "detectado_em": "2026-12-16 03:31",
+   "horas_ate_saida": 23.6,
+   "id": "713c728530",
+   "mediana_rota": 1205,
+   "menor_preco": 423,
+   "origem": "REC",
+   "paradas": 0,
+   "preco": 423,
+   "preco_inicial": 423,
+   "saida": "03:05",
+   "status": "aberta",
+   "tipo": "barato",
+   "ultima_vista": "2026-12-16 03:31",
+   "voos_parecidos": 1
+  },
   "734d4f8f29": {
    "base": 1761,
    "chegada": "10:25",
@@ -1121,7 +1142,7 @@
    "data": "2026-12-16",
    "destino": "CGR",
    "detectado_em": "2026-12-16 01:01",
-   "horas_ate_saida": 10.6,
+   "horas_ate_saida": 9.6,
    "id": "7f73b23539",
    "mediana_rota": 2279,
    "menor_preco": 808,
@@ -1130,9 +1151,9 @@
    "preco": 808,
    "preco_inicial": 808,
    "saida": "13:05",
-   "status": "voltou",
+   "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-16 02:31",
+   "ultima_vista": "2026-12-16 03:31",
    "voos_parecidos": 0
   },
   "816f45d0d9": {
@@ -1636,7 +1657,7 @@
    "saida": "19:05",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-16 03:29",
+   "ultima_vista": "2026-12-16 03:31",
    "voos_parecidos": 6
   },
   "c6c5c81172": {
