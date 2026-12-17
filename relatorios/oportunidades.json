@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17 06:01",
+ "atualizado_em": "2026-12-17 06:31",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -20,6 +20,27 @@
    "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-12 01:31",
+   "voos_parecidos": 0
+  },
+  "016c22e784": {
+   "base": 1567,
+   "chegada": "23:00",
+   "companhia": "Gol",
+   "data": "2026-12-17",
+   "destino": "XAP",
+   "detectado_em": "2026-12-17 06:31",
+   "horas_ate_saida": 15.3,
+   "id": "016c22e784",
+   "mediana_rota": null,
+   "menor_preco": 480,
+   "origem": "FLN",
+   "paradas": 0,
+   "preco": 480,
+   "preco_inicial": 480,
+   "saida": "21:50",
+   "status": "aberta",
+   "tipo": "queda",
+   "ultima_vista": "2026-12-17 06:31",
    "voos_parecidos": 0
   },
   "057d261af7": {
@@ -953,7 +974,7 @@
    "data": "2026-12-17",
    "destino": "XAP",
    "detectado_em": "2026-12-17 06:01",
-   "horas_ate_saida": 10.1,
+   "horas_ate_saida": 9.6,
    "id": "740ae33ce0",
    "mediana_rota": null,
    "menor_preco": 415,
@@ -964,7 +985,7 @@
    "saida": "16:05",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-17 06:01",
+   "ultima_vista": "2026-12-17 06:31",
    "voos_parecidos": 0
   },
   "742db1180a": {
