@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17 05:31",
+ "atualizado_em": "2026-12-17 06:01",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -944,6 +944,27 @@
    "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-10 09:31",
+   "voos_parecidos": 0
+  },
+  "740ae33ce0": {
+   "base": 1641,
+   "chegada": "17:40",
+   "companhia": "Gol",
+   "data": "2026-12-17",
+   "destino": "XAP",
+   "detectado_em": "2026-12-17 06:01",
+   "horas_ate_saida": 10.1,
+   "id": "740ae33ce0",
+   "mediana_rota": null,
+   "menor_preco": 415,
+   "origem": "SAO",
+   "paradas": 0,
+   "preco": 415,
+   "preco_inicial": 415,
+   "saida": "16:05",
+   "status": "aberta",
+   "tipo": "queda",
+   "ultima_vista": "2026-12-17 06:01",
    "voos_parecidos": 0
   },
   "742db1180a": {
