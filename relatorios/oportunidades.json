@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17 06:31",
+ "atualizado_em": "2026-12-17 06:39",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -29,7 +29,7 @@
    "data": "2026-12-17",
    "destino": "XAP",
    "detectado_em": "2026-12-17 06:31",
-   "horas_ate_saida": 15.3,
+   "horas_ate_saida": 15.2,
    "id": "016c22e784",
    "mediana_rota": null,
    "menor_preco": 480,
@@ -40,7 +40,7 @@
    "saida": "21:50",
    "status": "aberta",
    "tipo": "queda",
-   "ultima_vista": "2026-12-17 06:31",
+   "ultima_vista": "2026-12-17 06:39",
    "voos_parecidos": 0
   },
   "057d261af7": {
@@ -983,7 +983,7 @@
    "preco": 415,
    "preco_inicial": 415,
    "saida": "16:05",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-17 06:31",
    "voos_parecidos": 0
