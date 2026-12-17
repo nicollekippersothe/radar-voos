@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17 07:01",
+ "atualizado_em": "2026-12-17 12:01",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -38,7 +38,7 @@
    "preco": 480,
    "preco_inicial": 480,
    "saida": "21:50",
-   "status": "aberta",
+   "status": "sumiu",
    "tipo": "queda",
    "ultima_vista": "2026-12-17 07:01",
    "voos_parecidos": 0
