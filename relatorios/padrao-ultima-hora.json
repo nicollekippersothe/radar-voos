@@ -1,10 +1,10 @@
 {
- "voos_partidos": 165547,
+ "voos_partidos": 167231,
  "ruido": {
   "leituras_acima_2x_mediana_pct": 0.9,
   "voos_afetados_pct": 8.5
  },
- "voos_avaliados": 102689,
+ "voos_avaliados": 102694,
  "queda_sustentada": {
   "20pct": 6.0,
   "30pct": 3.2
@@ -12,16 +12,16 @@
  "alta_sustentada_30pct": 9.5,
  "por_companhia": {
   "Azul": {
-   "voos": 24930,
+   "voos": 24933,
+   "queda20_pct": 6.2
+  },
+  "Gol": {
+   "voos": 31315,
    "queda20_pct": 6.2
   },
   "LATAM": {
-   "voos": 46423,
+   "voos": 46424,
    "queda20_pct": 5.7
-  },
-  "Gol": {
-   "voos": 31314,
-   "queda20_pct": 6.2
   }
  },
  "por_faixa_de_saida": {
@@ -42,7 +42,7 @@
    "queda20_pct": 4.1
   },
   "12-14h": {
-   "voos": 14922,
+   "voos": 14927,
    "queda20_pct": 5.3
   },
   "15-17h": {
@@ -65,7 +65,7 @@
   "ate_500_pct": 0.6
  },
  "floripa": {
-  "voos": 6785,
+  "voos": 6790,
   "menor_final": 185
  },
  "melhores_achados": [
@@ -192,6 +192,6 @@
  ],
  "periodo": [
   "2026-09-30T15:19",
-  "2026-12-16T16:31"
+  "2026-12-17T12:31"
  ]
 }
