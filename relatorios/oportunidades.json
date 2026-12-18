@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18 17:31",
+ "atualizado_em": "2026-12-18 18:01",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -860,6 +860,27 @@
    "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-12 11:31",
+   "voos_parecidos": 0
+  },
+  "7617c05494": {
+   "base": 2856,
+   "chegada": "01:00",
+   "companhia": "Azul",
+   "data": "2026-12-18",
+   "destino": "RIO",
+   "detectado_em": "2026-12-18 18:01",
+   "horas_ate_saida": 4.1,
+   "id": "7617c05494",
+   "mediana_rota": null,
+   "menor_preco": 879,
+   "origem": "REC",
+   "paradas": 0,
+   "preco": 879,
+   "preco_inicial": 879,
+   "saida": "22:05",
+   "status": "aberta",
+   "tipo": "queda",
+   "ultima_vista": "2026-12-18 18:01",
    "voos_parecidos": 0
   },
   "7f73b23539": {
