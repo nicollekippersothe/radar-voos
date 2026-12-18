@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18 18:31",
+ "atualizado_em": "2026-12-18 18:58",
  "eventos": {
   "013ba33e18": {
    "base": 440,
@@ -878,7 +878,7 @@
    "preco": 879,
    "preco_inicial": 879,
    "saida": "22:05",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-18 18:31",
    "voos_parecidos": 0
