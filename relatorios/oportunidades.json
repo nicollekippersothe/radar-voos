@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20 17:31",
+ "atualizado_em": "2026-12-20 18:01",
  "eventos": {
   "016c22e784": {
    "base": 1567,
@@ -584,7 +584,7 @@
    "preco": 334,
    "preco_inicial": 334,
    "saida": "06:30",
-   "status": "aberta",
+   "status": "sumiu",
    "tipo": "barato",
    "ultima_vista": "2026-12-20 17:31",
    "voos_parecidos": 0
@@ -1151,7 +1151,7 @@
    "preco": 429,
    "preco_inicial": 429,
    "saida": "11:20",
-   "status": "aberta",
+   "status": "sumiu",
    "tipo": "barato",
    "ultima_vista": "2026-12-20 17:31",
    "voos_parecidos": 0
