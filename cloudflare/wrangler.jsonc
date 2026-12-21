@@ -22,9 +22,6 @@
     "GITHUB_REF": "main"
   },
 
-  // Prévias por branch (o build do Cloudflare roda "wrangler preview" fora da main).
-  "previews": {},
-
   // Arquivos .sql viram texto importável no Worker.
   "rules": [{ "type": "Text", "globs": ["**/*.sql"], "fallthrough": true }]
 }
