@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-22 01:01",
+ "atualizado_em": "2026-12-22 01:31",
  "eventos": {
   "016c22e784": {
    "base": 1567,
@@ -113,7 +113,7 @@
    "data": "2026-12-22",
    "destino": "FLN",
    "detectado_em": "2026-12-22 01:01",
-   "horas_ate_saida": 12.8,
+   "horas_ate_saida": 12.3,
    "id": "3311c37c2a",
    "mediana_rota": 2853,
    "menor_preco": 293,
@@ -124,7 +124,7 @@
    "saida": "13:50",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-22 01:01",
+   "ultima_vista": "2026-12-22 01:31",
    "voos_parecidos": 0
   },
   "3c57774f33": {
