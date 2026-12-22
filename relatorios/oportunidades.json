@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-22 00:31",
+ "atualizado_em": "2026-12-22 01:01",
  "eventos": {
   "016c22e784": {
    "base": 1567,
@@ -104,6 +104,27 @@
    "status": "voltou",
    "tipo": "queda",
    "ultima_vista": "2026-12-16 09:01",
+   "voos_parecidos": 0
+  },
+  "3311c37c2a": {
+   "base": null,
+   "chegada": "15:05",
+   "companhia": "Gol",
+   "data": "2026-12-22",
+   "destino": "FLN",
+   "detectado_em": "2026-12-22 01:01",
+   "horas_ate_saida": 12.8,
+   "id": "3311c37c2a",
+   "mediana_rota": 2853,
+   "menor_preco": 293,
+   "origem": "SAO",
+   "paradas": 0,
+   "preco": 293,
+   "preco_inicial": 293,
+   "saida": "13:50",
+   "status": "aberta",
+   "tipo": "barato",
+   "ultima_vista": "2026-12-22 01:01",
    "voos_parecidos": 0
   },
   "3c57774f33": {
