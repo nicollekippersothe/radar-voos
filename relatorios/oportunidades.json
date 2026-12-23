@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23 02:01",
+ "atualizado_em": "2026-12-23 03:01",
  "eventos": {
   "016c22e784": {
    "base": 1567,
@@ -294,6 +294,27 @@
    "tipo": "queda",
    "ultima_vista": "2026-12-16 00:01",
    "voos_parecidos": 0
+  },
+  "a96f78de69": {
+   "base": null,
+   "chegada": "23:25",
+   "companhia": "Gol",
+   "data": "2026-12-23",
+   "destino": "SAO",
+   "detectado_em": "2026-12-23 03:01",
+   "horas_ate_saida": 19.1,
+   "id": "a96f78de69",
+   "mediana_rota": 1028,
+   "menor_preco": 284,
+   "origem": "RIO",
+   "paradas": 0,
+   "preco": 284,
+   "preco_inicial": 284,
+   "saida": "22:10",
+   "status": "aberta",
+   "tipo": "barato",
+   "ultima_vista": "2026-12-23 03:01",
+   "voos_parecidos": 12
   },
   "bbd46cb90c": {
    "base": 324,
