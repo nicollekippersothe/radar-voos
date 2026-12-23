@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23 03:31",
+ "atualizado_em": "2026-12-23 04:01",
  "eventos": {
   "016c22e784": {
    "base": 1567,
@@ -311,7 +311,7 @@
    "preco": 284,
    "preco_inicial": 284,
    "saida": "22:10",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-23 03:31",
    "voos_parecidos": 12
