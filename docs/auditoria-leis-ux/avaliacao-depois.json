@@ -1,0 +1,444 @@
+{
+ "produto": "Radar de Voos",
+ "tela": "Pra onde, Orçamento, Melhor dia e Vai baixar?",
+ "tipo_de_tela": [
+  "formulario",
+  "listagem"
+ ],
+ "leis_extras": [
+  {
+   "lei": "pico-fim",
+   "motivo": "A busca vazia e a falha da fonte são os pontos de atrito conhecidos."
+  },
+  {
+   "lei": "jakob",
+   "motivo": "O menu se repete nas quatro telas e mudou de rótulo."
+  }
+ ],
+ "resultados": [
+  {
+   "id": "PROX-01",
+   "status": "passa",
+   "evidencia": "360-pagina das quatro telas: campos separados por 16 a 20 px dentro do cartão, blocos por 40 px."
+  },
+  {
+   "id": "PROX-02",
+   "status": "passa",
+   "evidencia": "erro-360.png: mensagem encostada no campo De, antes do rótulo Pra."
+  },
+  {
+   "id": "PROX-03",
+   "status": "passa",
+   "evidencia": "filtros.jsx: label htmlFor em todo campo e fieldset/legend em Quando; axe sem violação em 10 endereços."
+  },
+  {
+   "id": "REG-01",
+   "status": "passa",
+   "evidencia": "360-pagina: cada cartão reúne um assunto (busca, veredito, lista de voos)."
+  },
+  {
+   "id": "REG-02",
+   "status": "passa",
+   "evidencia": "360-pagina: Compartilhar e aviso logo acima da lista; Ver destinos dentro do cartão da busca."
+  },
+  {
+   "id": "REG-03",
+   "status": "passa",
+   "evidencia": "360-cinza: no máximo página, cartão e linha."
+  },
+  {
+   "id": "SEM-01",
+   "status": "falha",
+   "evidencia": "360-pagina e erro-360: o mesmo tom de vermelho serve para preço mais barato, link do Google e mensagem de erro. Posição e texto diferenciam, a cor não.",
+   "gravidade": "leve",
+   "correcao": "Escolher outra cor para preço em destaque ou para erro. É decisão de marca, ficou com a dona do projeto."
+  },
+  {
+   "id": "SEM-02",
+   "status": "passa",
+   "evidencia": "360-pagina: sublinhado e pílula com borda aparecem só em link e botão."
+  },
+  {
+   "id": "SEM-03",
+   "status": "passa",
+   "evidencia": "360-cinza e 1440-cinza: selos, preços e aba ativa seguem legíveis por texto e contraste."
+  },
+  {
+   "id": "SEM-04",
+   "status": "passa",
+   "evidencia": "fim.py: as quatro telas trazem Pra onde, Orçamento, Melhor dia, Vai baixar?; mesmo texto nas larguras."
+  },
+  {
+   "id": "CON-01",
+   "status": "passa",
+   "evidencia": "360-pagina: a seta aparece só entre origem e destino ou de preço para preço."
+  },
+  {
+   "id": "CON-02",
+   "status": "passa",
+   "evidencia": "360-pagina: campos e botão de busca no mesmo cartão após a quebra."
+  },
+  {
+   "id": "HICK-01",
+   "status": "passa",
+   "evidencia": "360-desfocada: um só botão vermelho cheio por tela."
+  },
+  {
+   "id": "HICK-02",
+   "status": "passa",
+   "evidencia": "estado-360.png e t.txt: 'santa catarina', 'SC', 'floripa' e 'gru' filtram; dois grupos nomeados."
+  },
+  {
+   "id": "HICK-03",
+   "status": "passa",
+   "evidencia": "relatorio/page.js: recortes em details."
+  },
+  {
+   "id": "ESC-01",
+   "status": "passa",
+   "evidencia": "360-pagina: toda linha mostra nome, direto ou não, data, companhia, duração e preço, nessa ordem."
+  },
+  {
+   "id": "ESC-02",
+   "status": "passa",
+   "evidencia": "Digitação filtra a lista de cidades."
+  },
+  {
+   "id": "ESC-03",
+   "status": "passa",
+   "evidencia": "melhordia: indica o dia mais barato e o motivo."
+  },
+  {
+   "id": "CARGA-01",
+   "status": "passa",
+   "evidencia": "home: um aviso só, índice removido."
+  },
+  {
+   "id": "CARGA-02",
+   "status": "passa",
+   "evidencia": "enviado-360.png: horário da leitura, trecho e preço no mesmo bloco."
+  },
+  {
+   "id": "CARGA-03",
+   "status": "passa",
+   "evidencia": "t.txt: links das abas levam origem, destino e valor preenchidos."
+  },
+  {
+   "id": "CARGA-04",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há login."
+  },
+  {
+   "id": "TES-01",
+   "status": "passa",
+   "evidencia": "Campos vêm com trecho, valor e período iniciais."
+  },
+  {
+   "id": "TES-02",
+   "status": "passa",
+   "evidencia": "Todos os padrões são campos editáveis."
+  },
+  {
+   "id": "BLO-01",
+   "status": "passa",
+   "evidencia": "Valores formatados com milhar (R$ 1.039) e datas em blocos (qua 06/01)."
+  },
+  {
+   "id": "BLO-02",
+   "status": "passa",
+   "evidencia": "360-pagina: cada trecho longo tem subtítulo descritivo."
+  },
+  {
+   "id": "BLO-03",
+   "status": "passa",
+   "evidencia": "Formulários de 3 a 5 campos."
+  },
+  {
+   "id": "MEM-01",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há etapa de revisão ou confirmação: a compra acontece fora do site."
+  },
+  {
+   "id": "MEM-02",
+   "status": "passa",
+   "evidencia": "t.txt: voltar devolve a busca e o valor 333; erro mantém o que foi digitado, salvo cidade ambígua, citada na mensagem."
+  },
+  {
+   "id": "MEM-03",
+   "status": "passa",
+   "evidencia": "360-pagina: campos repetem a busca feita e a aba ativa é marcada."
+  },
+  {
+   "id": "VON-01",
+   "status": "passa",
+   "evidencia": "360-desfocada: o botão vermelho domina a primeira dobra."
+  },
+  {
+   "id": "VON-02",
+   "status": "passa",
+   "evidencia": "360-desfocada: o destaque é o botão de buscar, a tarefa da tela."
+  },
+  {
+   "id": "VON-03",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há recusa nem oferta com alternativa."
+  },
+  {
+   "id": "ATE-01",
+   "status": "passa",
+   "evidencia": "enviado-360.png: a tela para no resultado; erro recebe foco no campo."
+  },
+  {
+   "id": "ATE-02",
+   "status": "passa",
+   "evidencia": "1440-dobra: conteúdo na coluna principal, sem faixa com cara de anúncio."
+  },
+  {
+   "id": "ATE-03",
+   "status": "passa",
+   "evidencia": "Só há o giro do botão durante a busca, indicador de carregamento, parado com prefers-reduced-motion."
+  },
+  {
+   "id": "FITTS-01",
+   "status": "passa",
+   "evidencia": "Itens da lista com 44 px; botão de busca com 312 por 44 px."
+  },
+  {
+   "id": "FITTS-02",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há ação destrutiva."
+  },
+  {
+   "id": "FITTS-03",
+   "status": "falha",
+   "evidencia": "medidas.json 360: links Sobre (34 px) e Termos (43 px) do rodapé têm 44 px só na altura.",
+   "gravidade": "leve",
+   "correcao": "Alargar os links do rodapé."
+  },
+  {
+   "id": "FITTS-04",
+   "status": "passa",
+   "evidencia": "medidas.json: nenhum alvo real menor que 24 px em 320 e 360."
+  },
+  {
+   "id": "FITTS-05",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há arrasto."
+  },
+  {
+   "id": "DOH-01",
+   "status": "passa",
+   "evidencia": "fim.py: 'Buscando…' aparece 7 ms após o clique, em rede normal com resposta atrasada em 2 s."
+  },
+  {
+   "id": "DOH-02",
+   "status": "passa",
+   "evidencia": "Sem percentual: esqueleto e texto 'Carregando preços'."
+  },
+  {
+   "id": "DOH-03",
+   "status": "passa",
+   "evidencia": "fim.py: três cliques seguidos geraram um pedido."
+  },
+  {
+   "id": "DOH-04",
+   "status": "passa",
+   "evidencia": "role=status em 'Buscando', no carregamento e no resumo do resultado; não testado com leitor de tela real."
+  },
+  {
+   "id": "PARK-02",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há limite de tempo."
+  },
+  {
+   "id": "JAK-01",
+   "status": "nao_verificado",
+   "evidencia": "Exige comparar com produtos que o público usa."
+  },
+  {
+   "id": "JAK-02",
+   "status": "nao_verificado",
+   "evidencia": "Não há dado de quem já usa o site."
+  },
+  {
+   "id": "JAK-03",
+   "status": "passa",
+   "evidencia": "O menu tem a mesma ordem nas quatro telas."
+  },
+  {
+   "id": "JAK-04",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há canal de ajuda repetido entre páginas."
+  },
+  {
+   "id": "MOD-01",
+   "status": "passa",
+   "evidencia": "Rótulos em linguagem comum: Saindo de, Quero gastar até, Vai baixar?."
+  },
+  {
+   "id": "MOD-02",
+   "status": "passa",
+   "evidencia": "Link 'Google' com seta e aviso de nova aba para leitor de tela."
+  },
+  {
+   "id": "MOD-03",
+   "status": "nao_verificado",
+   "evidencia": "Não há teste com usuários no repositório."
+  },
+  {
+   "id": "META-02",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há progresso exibido."
+  },
+  {
+   "id": "PICO-01",
+   "status": "passa",
+   "evidencia": "O resultado oferece abrir no Google Voos e comparar por dia."
+  },
+  {
+   "id": "PICO-02",
+   "status": "passa",
+   "evidencia": "nada-360.png e data-360.png: vazio oferece busca com resultado; com a fonte fora do ar (testado com o servidor sem dados) aparece 'Não conseguimos carregar os preços' e 'Tentar de novo'."
+  },
+  {
+   "id": "PICO-03",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há cancelamento."
+  },
+  {
+   "id": "VIES-02",
+   "status": "passa",
+   "evidencia": "modelo.js referencia(): até 2 dias usa o típico de última hora; depois, a média do trecho na mesma antecedência, com o valor escrito (R$ 2.008). Origem: relatorios/modelo.json, gerado por analise.py."
+  },
+  {
+   "id": "POS-01",
+   "status": "passa",
+   "evidencia": "t.txt: 333, 1.200 e R$ 1.200,50 aceitos."
+  },
+  {
+   "id": "POS-02",
+   "status": "passa",
+   "evidencia": "erro-360.png: 'porto' avisa que serve para 3 cidades."
+  },
+  {
+   "id": "POS-03",
+   "status": "passa",
+   "evidencia": "t.txt: vazio, abc, 10, sem data, origem igual ao destino e cidade ambígua têm mensagem própria."
+  },
+  {
+   "id": "POS-04",
+   "status": "passa",
+   "evidencia": "Mensagens dão o formato aceito ('como 500 ou 1.200') e o mínimo."
+  },
+  {
+   "id": "POS-05",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há transação nem dado do usuário armazenado."
+  },
+  {
+   "id": "ACES-01",
+   "status": "passa",
+   "evidencia": "Ícones com aria-hidden; axe sem violação."
+  },
+  {
+   "id": "ACES-02",
+   "status": "passa",
+   "evidencia": "axe: zero violação em 10 endereços, nos temas claro e escuro."
+  },
+  {
+   "id": "ACES-03",
+   "status": "passa",
+   "evidencia": "globals.css: borda #85807b dá 3,8:1 sobre o cartão claro."
+  },
+  {
+   "id": "ACES-04",
+   "status": "passa",
+   "evidencia": "zoom.txt: letra base em 200% nas larguras 360 e 1280, sem corte nem rolagem lateral em 5 telas."
+  },
+  {
+   "id": "ACES-05",
+   "status": "passa",
+   "evidencia": "medidas.json e zoom.txt: sem rolagem horizontal em 320 px."
+  },
+  {
+   "id": "ACES-06",
+   "status": "passa",
+   "evidencia": "fim.py: 'bahia', seta, Enter e envio só com teclado."
+  },
+  {
+   "id": "ACES-07",
+   "status": "passa",
+   "evidencia": "Tab percorre a página inteira e volta ao começo (fim.py)."
+  },
+  {
+   "id": "ACES-08",
+   "status": "passa",
+   "evidencia": "fim.py: ordem de Tab igual à visual."
+  },
+  {
+   "id": "ACES-09",
+   "status": "passa",
+   "evidencia": "foco-06 a foco-12: anel visível em abas e campos."
+  },
+  {
+   "id": "ACES-10",
+   "status": "passa",
+   "evidencia": "fim.py: nenhum elemento focado ficou sob o cabeçalho fixo."
+  },
+  {
+   "id": "ACES-11",
+   "status": "passa",
+   "evidencia": "Todo campo tem rótulo visível."
+  },
+  {
+   "id": "ACES-12",
+   "status": "passa",
+   "evidencia": "axe sem violação; combobox com nome, aria-invalid e aria-describedby."
+  },
+  {
+   "id": "ACES-13",
+   "status": "passa",
+   "evidencia": "Link traz 'Voos em qua 06/01, abre em nova aba'."
+  },
+  {
+   "id": "ACES-14",
+   "status": "passa",
+   "evidencia": "html lang=pt-BR."
+  },
+  {
+   "id": "ACES-15",
+   "status": "passa",
+   "evidencia": "axe.txt: Melhor dia e Vai baixar? trazem o trecho; Meu orçamento tem título próprio."
+  },
+  {
+   "id": "ACES-16",
+   "status": "passa",
+   "evidencia": "aria-label que divergia do texto foi removido das linhas; nomes começam pelo texto visível."
+  },
+  {
+   "id": "HON-01",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há contador nem prazo."
+  },
+  {
+   "id": "HON-02",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há escassez exibida."
+  },
+  {
+   "id": "HON-03",
+   "status": "passa",
+   "evidencia": "Contagens de voos observados saem de relatorios/modelo.json."
+  },
+  {
+   "id": "HON-04",
+   "status": "passa",
+   "evidencia": "'Buscando…' dura até a página trocar; sem atraso artificial no código."
+  },
+  {
+   "id": "HON-05",
+   "status": "passa",
+   "evidencia": "O site não cobra nada; o preço final é confirmado em quem vende, com aviso acima da lista."
+  }
+ ]
+}

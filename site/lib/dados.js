@@ -9,22 +9,7 @@ const BASE = `https://raw.githubusercontent.com/${REPO}/${RAMO}`;
 // Origens lidas todos os dias de 31 a 90 (as outras, de 3 em 3 dias). Espelha ORIGENS_ESTENDIDAS do coletor.
 export const ORIGENS_90D = ["FLN"];
 
-export const CIDADES = {
-  SAO: "São Paulo", FLN: "Florianópolis", RIO: "Rio de Janeiro", POA: "Porto Alegre",
-  CWB: "Curitiba", BHZ: "Belo Horizonte", BSB: "Brasília", SSA: "Salvador", REC: "Recife",
-  FOR: "Fortaleza", CGB: "Cuiabá", GYN: "Goiânia",
-  RBR: "Rio Branco", MCZ: "Maceió", MCP: "Macapá", MAO: "Manaus", VIX: "Vitória", SLZ: "São Luís",
-  CGR: "Campo Grande", BEL: "Belém", JPA: "João Pessoa", THE: "Teresina", NAT: "Natal", PVH: "Porto Velho",
-  BVB: "Boa Vista", AJU: "Aracaju", PMW: "Palmas", IGU: "Foz do Iguaçu", BPS: "Porto Seguro", IOS: "Ilhéus",
-  JDO: "Juazeiro do Norte", PNZ: "Petrolina", LDB: "Londrina", MGF: "Maringá", UDI: "Uberlândia",
-  RAO: "Ribeirão Preto", JOI: "Joinville", NVT: "Navegantes", IMP: "Imperatriz", MAB: "Marabá",
-  STM: "Santarém", CXJ: "Caxias do Sul", VDC: "Vitória da Conquista", MOC: "Montes Claros",
-  XAP: "Chapecó", CKS: "Carajás",
-};
-
-export function nome(codigo) {
-  return CIDADES[codigo] || codigo;
-}
+export { CIDADES, nome } from "./cidades";
 
 /** Baixa um arquivo do repositório. Tenta o raw primeiro; se falhar, usa a API do GitHub. */
 export async function baixar(caminho) {

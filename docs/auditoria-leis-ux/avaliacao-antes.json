@@ -1,0 +1,489 @@
+{
+ "produto": "Radar de Voos",
+ "tela": "Pra onde, Orçamento, Melhor dia e Vai baixar?",
+ "tipo_de_tela": [
+  "formulario",
+  "listagem"
+ ],
+ "leis_extras": [
+  {
+   "lei": "pico-fim",
+   "motivo": "A busca vazia e a falha da fonte são os pontos de atrito conhecidos."
+  },
+  {
+   "lei": "jakob",
+   "motivo": "O menu se repete nas quatro telas e mudou de rótulo."
+  }
+ ],
+ "resultados": [
+  {
+   "id": "PROX-01",
+   "status": "passa",
+   "evidencia": "360-pagina das quatro telas: campos separados por 16 a 20 px dentro do cartão, blocos por 40 px."
+  },
+  {
+   "id": "PROX-02",
+   "status": "nao_verificado",
+   "evidencia": "Erros próprios não existiam; o navegador mostrava balão."
+  },
+  {
+   "id": "PROX-03",
+   "status": "falha",
+   "evidencia": "filtros.jsx: rótulos visíveis eram <span> soltos; o nome vinha de aria-label com outro texto.",
+   "gravidade": "moderada",
+   "correcao": "Usar label com htmlFor e fieldset com legend."
+  },
+  {
+   "id": "REG-01",
+   "status": "passa",
+   "evidencia": "360-pagina: cada cartão reúne um assunto (busca, veredito, lista de voos)."
+  },
+  {
+   "id": "REG-02",
+   "status": "falha",
+   "evidencia": "Compartilhar e aviso de preço ficavam longe da lista a que se referem.",
+   "gravidade": "leve",
+   "correcao": "Pôr junto do resultado."
+  },
+  {
+   "id": "REG-03",
+   "status": "passa",
+   "evidencia": "360-cinza: no máximo página, cartão e linha."
+  },
+  {
+   "id": "SEM-01",
+   "status": "falha",
+   "evidencia": "Preço da linha e link de compra dividiam a cor do botão, sem distinção de função.",
+   "gravidade": "leve",
+   "correcao": "Reservar o vermelho cheio para a ação principal."
+  },
+  {
+   "id": "SEM-02",
+   "status": "passa",
+   "evidencia": "360-pagina: sublinhado e pílula com borda aparecem só em link e botão."
+  },
+  {
+   "id": "SEM-03",
+   "status": "passa",
+   "evidencia": "360-cinza e 1440-cinza: selos, preços e aba ativa seguem legíveis por texto e contraste."
+  },
+  {
+   "id": "SEM-04",
+   "status": "falha",
+   "evidencia": "Aba com nome curto no celular ('Dias') e outro no desktop ('Melhor dia').",
+   "gravidade": "leve",
+   "correcao": "Um nome só."
+  },
+  {
+   "id": "CON-01",
+   "status": "passa",
+   "evidencia": "360-pagina: a seta aparece só entre origem e destino ou de preço para preço."
+  },
+  {
+   "id": "CON-02",
+   "status": "passa",
+   "evidencia": "360-pagina: campos e botão de busca no mesmo cartão após a quebra."
+  },
+  {
+   "id": "HICK-01",
+   "status": "passa",
+   "evidencia": "360-desfocada: um só botão vermelho cheio por tela."
+  },
+  {
+   "id": "HICK-02",
+   "status": "falha",
+   "evidencia": "seletor-360.png: 46 cidades sem campo de texto, com a ordem alfabética recomeçando no meio da lista.",
+   "gravidade": "grave",
+   "correcao": "Busca por cidade, estado e aeroporto, com lista em ordem."
+  },
+  {
+   "id": "HICK-03",
+   "status": "falha",
+   "evidencia": "relatorio: tabelas de recorte abertas na página, com amostras pequenas.",
+   "gravidade": "leve",
+   "correcao": "Feita na versão seguinte."
+  },
+  {
+   "id": "ESC-01",
+   "status": "passa",
+   "evidencia": "360-pagina: toda linha mostra nome, direto ou não, data, companhia, duração e preço, nessa ordem."
+  },
+  {
+   "id": "ESC-02",
+   "status": "falha",
+   "evidencia": "Lista de cidades sem filtro.",
+   "gravidade": "leve",
+   "correcao": "Feita na versão seguinte."
+  },
+  {
+   "id": "ESC-03",
+   "status": "passa",
+   "evidencia": "melhordia: indica o dia mais barato e o motivo."
+  },
+  {
+   "id": "CARGA-01",
+   "status": "falha",
+   "evidencia": "home: avisos repetidos sobre o preço e índice numérico em cada linha.",
+   "gravidade": "leve",
+   "correcao": "Feita na versão seguinte."
+  },
+  {
+   "id": "CARGA-02",
+   "status": "passa",
+   "evidencia": "home: preço, data e horário da leitura na mesma linha."
+  },
+  {
+   "id": "CARGA-03",
+   "status": "falha",
+   "evidencia": "nav.js: trocar de aba apagava origem, destino e valor.",
+   "gravidade": "moderada",
+   "correcao": "Levar a busca nos links das abas."
+  },
+  {
+   "id": "CARGA-04",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há login."
+  },
+  {
+   "id": "TES-01",
+   "status": "passa",
+   "evidencia": "Campos vêm com trecho, valor e período iniciais."
+  },
+  {
+   "id": "TES-02",
+   "status": "passa",
+   "evidencia": "Todos os padrões são campos editáveis."
+  },
+  {
+   "id": "BLO-01",
+   "status": "passa",
+   "evidencia": "Valores formatados com milhar (R$ 1.039) e datas em blocos (qua 06/01)."
+  },
+  {
+   "id": "BLO-02",
+   "status": "passa",
+   "evidencia": "360-pagina: cada trecho longo tem subtítulo descritivo."
+  },
+  {
+   "id": "BLO-03",
+   "status": "passa",
+   "evidencia": "Formulários de 3 a 5 campos."
+  },
+  {
+   "id": "MEM-01",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há etapa de revisão ou confirmação: a compra acontece fora do site."
+  },
+  {
+   "id": "MEM-02",
+   "status": "nao_verificado",
+   "evidencia": "Não testado na versão anterior."
+  },
+  {
+   "id": "MEM-03",
+   "status": "falha",
+   "evidencia": "Vai baixar?: destino mostrado não acompanhava a origem escolhida.",
+   "gravidade": "moderada",
+   "correcao": "Ligar os dois campos ao estado da busca."
+  },
+  {
+   "id": "VON-01",
+   "status": "passa",
+   "evidencia": "360-desfocada: o botão vermelho domina a primeira dobra."
+  },
+  {
+   "id": "VON-02",
+   "status": "passa",
+   "evidencia": "360-desfocada: o destaque é o botão de buscar, a tarefa da tela."
+  },
+  {
+   "id": "VON-03",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há recusa nem oferta com alternativa."
+  },
+  {
+   "id": "ATE-01",
+   "status": "falha",
+   "evidencia": "Após buscar, a página recarregava no topo; o resultado ficava abaixo da dobra no celular.",
+   "gravidade": "moderada",
+   "correcao": "Rolar e focar o resultado."
+  },
+  {
+   "id": "ATE-02",
+   "status": "passa",
+   "evidencia": "1440-dobra: conteúdo na coluna principal, sem faixa com cara de anúncio."
+  },
+  {
+   "id": "ATE-03",
+   "status": "passa",
+   "evidencia": "Só há o giro do botão durante a busca, indicador de carregamento, parado com prefers-reduced-motion."
+  },
+  {
+   "id": "FITTS-01",
+   "status": "falha",
+   "evidencia": "seletor-360.png: itens com 26 px de altura.",
+   "gravidade": "moderada",
+   "correcao": "Itens de 44 px."
+  },
+  {
+   "id": "FITTS-02",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há ação destrutiva."
+  },
+  {
+   "id": "FITTS-03",
+   "status": "falha",
+   "evidencia": "Itens do seletor com 26 px e tabelas com 20 px.",
+   "gravidade": "leve",
+   "correcao": "Feita na versão seguinte."
+  },
+  {
+   "id": "FITTS-04",
+   "status": "falha",
+   "evidencia": "medidas.json: 'Tabelas completas' com 305 por 20 px em Vai baixar?.",
+   "gravidade": "leve",
+   "correcao": "Altura mínima de 44 px."
+  },
+  {
+   "id": "FITTS-05",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há arrasto."
+  },
+  {
+   "id": "DOH-01",
+   "status": "nao_verificado",
+   "evidencia": "Não medido na versão anterior."
+  },
+  {
+   "id": "DOH-02",
+   "status": "passa",
+   "evidencia": "Sem percentual: esqueleto e texto 'Carregando preços'."
+  },
+  {
+   "id": "DOH-03",
+   "status": "nao_verificado",
+   "evidencia": "Não medido na versão anterior."
+  },
+  {
+   "id": "DOH-04",
+   "status": "passa",
+   "evidencia": "atualizar.jsx e compartilhar.jsx já anunciavam; a busca recarregava a página inteira."
+  },
+  {
+   "id": "PARK-02",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há limite de tempo."
+  },
+  {
+   "id": "JAK-01",
+   "status": "nao_verificado",
+   "evidencia": "Exige comparar com produtos que o público usa."
+  },
+  {
+   "id": "JAK-02",
+   "status": "nao_verificado",
+   "evidencia": "Não há dado de quem já usa o site."
+  },
+  {
+   "id": "JAK-03",
+   "status": "passa",
+   "evidencia": "O menu tem a mesma ordem nas quatro telas."
+  },
+  {
+   "id": "JAK-04",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há canal de ajuda repetido entre páginas."
+  },
+  {
+   "id": "MOD-01",
+   "status": "falha",
+   "evidencia": "relatorio: jargão estatístico nos títulos e rótulos.",
+   "gravidade": "leve",
+   "correcao": "Feita na versão seguinte."
+  },
+  {
+   "id": "MOD-02",
+   "status": "falha",
+   "evidencia": "Link 'Comprar' abria uma busca do Google Voos, sem dizer.",
+   "gravidade": "moderada",
+   "correcao": "Dizer para onde leva."
+  },
+  {
+   "id": "MOD-03",
+   "status": "nao_verificado",
+   "evidencia": "Não há teste com usuários no repositório."
+  },
+  {
+   "id": "META-02",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há progresso exibido."
+  },
+  {
+   "id": "PICO-01",
+   "status": "passa",
+   "evidencia": "O resultado oferece abrir no Google Voos e comparar por dia."
+  },
+  {
+   "id": "PICO-02",
+   "status": "falha",
+   "evidencia": "Vazio citava botão 'Atualizar' e alerta que não existem.",
+   "gravidade": "moderada",
+   "correcao": "Sugerir saída que existe."
+  },
+  {
+   "id": "PICO-03",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há cancelamento."
+  },
+  {
+   "id": "VIES-02",
+   "status": "falha",
+   "evidencia": "modelo.js: 'X% abaixo do comum' comparava qualquer voo com o preço típico das últimas 48 h antes da decolagem, até para voo a 13 dias. SAO→FLN de R$ 175 era medido contra R$ 1.525.",
+   "correcao": "Comparar com a mesma antecedência e dizer a base."
+  },
+  {
+   "id": "POS-01",
+   "status": "falha",
+   "evidencia": "'1.200' e '333' eram recusados.",
+   "gravidade": "leve",
+   "correcao": "Feita na versão seguinte."
+  },
+  {
+   "id": "POS-02",
+   "status": "nao_verificado",
+   "evidencia": "Não havia texto livre."
+  },
+  {
+   "id": "POS-03",
+   "status": "falha",
+   "evidencia": "valor=abc mostrava 'R$ NaN' e a recusa vinha em balão do navegador, em inglês no teste.",
+   "gravidade": "grave",
+   "correcao": "Mensagem em português junto do campo."
+  },
+  {
+   "id": "POS-04",
+   "status": "falha",
+   "evidencia": "333 era recusado com 'nearest valid values are 300 and 350', em inglês no teste, sem motivo real para o limite.",
+   "gravidade": "moderada",
+   "correcao": "Aceitar qualquer valor inteiro na faixa."
+  },
+  {
+   "id": "POS-05",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há transação nem dado do usuário armazenado."
+  },
+  {
+   "id": "ACES-01",
+   "status": "passa",
+   "evidencia": "Ícones com aria-hidden; axe sem violação."
+  },
+  {
+   "id": "ACES-02",
+   "status": "falha",
+   "evidencia": "axe: selos em 4,35 e 4,05, linhas com opacidade em 2,63, tema escuro em 2,66.",
+   "gravidade": "grave",
+   "correcao": "Cores próprias para texto e sem opacidade."
+  },
+  {
+   "id": "ACES-03",
+   "status": "falha",
+   "evidencia": "globals.css: borda #bdb9b3 dá 1,87:1 sobre o cartão.",
+   "gravidade": "moderada",
+   "correcao": "Escurecer a borda."
+  },
+  {
+   "id": "ACES-04",
+   "status": "nao_verificado",
+   "evidencia": "Não medido na versão anterior."
+  },
+  {
+   "id": "ACES-05",
+   "status": "falha",
+   "evidencia": "medidas.json: rolagem horizontal em 320 px nas quatro telas.",
+   "gravidade": "moderada",
+   "correcao": "Menu e grades que quebram linha."
+  },
+  {
+   "id": "ACES-06",
+   "status": "nao_verificado",
+   "evidencia": "Não percorrido na versão anterior."
+  },
+  {
+   "id": "ACES-07",
+   "status": "passa",
+   "evidencia": "Tab percorre a página inteira e volta ao começo (fim.py)."
+  },
+  {
+   "id": "ACES-08",
+   "status": "passa",
+   "evidencia": "fim.py: ordem de Tab igual à visual."
+  },
+  {
+   "id": "ACES-09",
+   "status": "passa",
+   "evidencia": "foco-06 a foco-12: anel visível em abas e campos."
+  },
+  {
+   "id": "ACES-10",
+   "status": "nao_verificado",
+   "evidencia": "Não medido na versão anterior."
+  },
+  {
+   "id": "ACES-11",
+   "status": "passa",
+   "evidencia": "Todo campo tem rótulo visível."
+  },
+  {
+   "id": "ACES-12",
+   "status": "nao_verificado",
+   "evidencia": "O problema de rótulo está registrado em PROX-03; estados não foram conferidos."
+  },
+  {
+   "id": "ACES-13",
+   "status": "passa",
+   "evidencia": "aria-label trazia o dia e o Google Voos."
+  },
+  {
+   "id": "ACES-14",
+   "status": "passa",
+   "evidencia": "html lang=pt-BR."
+  },
+  {
+   "id": "ACES-15",
+   "status": "falha",
+   "evidencia": "medidas.json: início, Melhor dia e Vai baixar? com o mesmo título.",
+   "gravidade": "moderada",
+   "correcao": "Título por tela e trecho."
+  },
+  {
+   "id": "ACES-16",
+   "status": "nao_verificado",
+   "evidencia": "Não medido na versão anterior."
+  },
+  {
+   "id": "HON-01",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há contador nem prazo."
+  },
+  {
+   "id": "HON-02",
+   "status": "nao_se_aplica",
+   "evidencia": "Não há escassez exibida."
+  },
+  {
+   "id": "HON-03",
+   "status": "passa",
+   "evidencia": "Contagens de voos observados saem de relatorios/modelo.json."
+  },
+  {
+   "id": "HON-04",
+   "status": "passa",
+   "evidencia": "'Buscando…' dura até a página trocar; sem atraso artificial no código."
+  },
+  {
+   "id": "HON-05",
+   "status": "passa",
+   "evidencia": "O site não cobra nada; o preço final é confirmado em quem vende, com aviso acima da lista."
+  }
+ ]
+}

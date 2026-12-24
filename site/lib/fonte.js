@@ -5,6 +5,13 @@ import { leituras } from "./dados";
 import { chamar, temApi } from "./api";
 import { hojeIso, somaDias } from "./formato";
 
+/** { SAO: ["FLN", ...] }: os destinos lidos a partir de cada origem. */
+function agrupar(trechos) {
+  const m = {};
+  for (const { origem, destino } of trechos) (m[origem] ||= new Set()).add(destino);
+  return Object.fromEntries(Object.entries(m).map(([o, d]) => [o, [...d]]));
+}
+
 /** Pra tela "Pra onde dá pra ir?": o voo mais barato de cada destino. */
 export async function dadosHome({ origem, valor, dias, de, ate }) {
   if (temApi()) {
@@ -58,8 +65,7 @@ export async function dadosDia({ origem, destino, soDiretos, dia }) {
         dias,
         diaSel,
         todosDoDia: (v?.voos || []).filter((x) => !soDiretos || x.paradas === 0).map((x) => ({ ...x, origem, destino })),
-        origens: [...new Set(trechos.map((x) => x.origem))].sort(),
-        destinos: [...new Set(trechos.filter((x) => x.origem === origem).map((x) => x.destino))].sort(),
+        trechos: agrupar(trechos),
         lidoEm: r?.lido_em || "",
         erro: false,
       };
@@ -79,8 +85,7 @@ export async function dadosDia({ origem, destino, soDiretos, dia }) {
   return {
     dias, diaSel,
     todosDoDia: doTrecho.filter((v) => v.data_voo === diaSel).sort((a, b) => a.preco - b.preco),
-    origens: [...new Set(voos.map((v) => v.origem))].sort(),
-    destinos: [...new Set(voos.filter((v) => v.origem === origem).map((v) => v.destino))].sort(),
+    trechos: agrupar(voos),
     lidoEm, erro,
   };
 }
