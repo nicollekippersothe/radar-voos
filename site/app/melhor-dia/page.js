@@ -10,7 +10,6 @@ import { FormDia } from "../filtros";
 import { Atualizar } from "../atualizar";
 import { temApi } from "@/lib/api";
 import { Vazio, Acao, Linha, Secao, Erro, OfertaAviasales, AvisoAfiliado, AvisoPreco, plural } from "../blocos";
-import { Button } from "@/components/ui/button";
 import { ArrowUpRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -206,9 +205,9 @@ export default async function MelhorDia({ searchParams }) {
               </div>
               {todosDoDia.length > voosDoDia.length && (
                 <div className="mt-[1em]">
-                  <Button variant="outline" className="h-[44px] rounded-full px-[1em] text-[0.9em]" nativeButton={false} render={<a href={`${base}&dia=${diaSel}&todos=1#voos-do-dia`} />}>
+                  <a href={`${base}&dia=${diaSel}&todos=1#voos-do-dia`} className="inline-flex min-h-[44px] items-center rounded-full border bg-card px-[1em] py-[0.25em] text-[0.9em] font-medium outline-none transition-colors hover:bg-muted focus-visible:ring-3 focus-visible:ring-ring/50">
                     Ver todos os {todosDoDia.length} voos
-                  </Button>
+                  </a>
                 </div>
               )}
             </>

@@ -10,7 +10,7 @@ As notas saem de `nota.py` da skill, com `avaliacao-antes.json` e `avaliacao-dep
 ## Escopo
 - Tarefa principal: achar um voo barato e saber se vale comprar (suposta)
 - Público: quem viaja de última hora saindo do Brasil (suposto, a partir dos textos do site)
-- Larguras e estados observados: 320, 360, 768 e 1440 px; lista aberta, sem correspondência, erro, vazio, envio, resultado e fonte fora do ar; tema claro e escuro
+- Larguras e estados observados: 320, 360, 768 e 1440 px; lista aberta, sem correspondência, calendário aberto, erro, vazio, envio, resultado e fonte fora do ar; tema claro e escuro
 - Tipo de tela: formulario e listagem
 - Leis avaliadas: agrupamento em blocos, atenção seletiva, carga cognitiva, conexão uniforme, Doherty, Fitts, Hick, memória de trabalho, modelo mental, Postel, proximidade, região comum, semelhança, sobrecarga de escolha, Tesler e von Restorff
 - Leis extras: pico-fim (busca vazia e falha da fonte são os pontos de atrito conhecidos); Jakob (o menu se repete nas quatro telas e mudou de rótulo)
@@ -53,7 +53,10 @@ Nenhum bloqueio nos critérios verificados. Na versão anterior havia um:
 | ACES-15 | moderada | Três telas com o mesmo título | Título por tela e trecho |
 | FITTS-04 | leve | "Tabelas completas" com 20 px | 44 px |
 | SEM-04 | leve | "Dias" no celular, "Melhor dia" no computador | Um nome só |
-| REG-02 | leve | Compartilhar e aviso longe da lista | Junto dela |
+| REG-02 | leve | Compartilhar (hoje "Salvar link") e aviso longe da lista | Junto dela |
+
+## Reavaliação depois de juntar os pull requests 4 e 5
+Entraram o calendário em português (`imagens/depois-calendario-360.png`), a folga em botões, "Salvar link", a faixa de versão beta e a busca por valor consistente. Capturas, axe, 320 px, letra em 200% e teclado foram repetidos, inclusive com o calendário aberto. A nota não mudou. O botão "Voltar" ficou de fora: repete o do navegador.
 
 ## Sugestões de preferência (fora da nota)
 - FITTS-03: Sobre e Termos, no rodapé, têm 44 px de altura e 34 e 43 px de largura.

@@ -65,7 +65,7 @@
   {
    "id": "SEM-03",
    "status": "passa",
-   "evidencia": "360-cinza e 1440-cinza: selos, preços e aba ativa seguem legíveis por texto e contraste."
+   "evidencia": "360-cinza e 1440-cinza: selos, preços e aba ativa seguem legíveis por texto e contraste. No calendário, os dias da folga também são sublinhados."
   },
   {
    "id": "SEM-04",
@@ -152,7 +152,7 @@
   {
    "id": "TES-02",
    "status": "passa",
-   "evidencia": "Todos os padrões são campos editáveis."
+   "evidencia": "Todos os padrões são campos editáveis; a data opcional pode ser tirada."
   },
   {
    "id": "BLO-01",

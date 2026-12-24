@@ -39,7 +39,7 @@
   {
    "id": "REG-02",
    "status": "passa",
-   "evidencia": "360-pagina: Compartilhar e aviso logo acima da lista; Ver destinos dentro do cartão da busca."
+   "evidencia": "360-pagina: Salvar link e aviso logo acima da lista; Ver destinos dentro do cartão da busca."
   },
   {
    "id": "REG-03",
@@ -61,7 +61,7 @@
   {
    "id": "SEM-03",
    "status": "passa",
-   "evidencia": "360-cinza e 1440-cinza: selos, preços e aba ativa seguem legíveis por texto e contraste."
+   "evidencia": "360-cinza e 1440-cinza: selos, preços e aba ativa seguem legíveis por texto e contraste. No calendário, os dias da folga também são sublinhados."
   },
   {
    "id": "SEM-04",
@@ -136,7 +136,7 @@
   {
    "id": "TES-02",
    "status": "passa",
-   "evidencia": "Todos os padrões são campos editáveis."
+   "evidencia": "Todos os padrões são campos editáveis; a data opcional pode ser tirada."
   },
   {
    "id": "BLO-01",
@@ -363,7 +363,7 @@
   {
    "id": "ACES-06",
    "status": "passa",
-   "evidencia": "fim.py: 'bahia', seta, Enter e envio só com teclado."
+   "evidencia": "fim.py e t5.py: cidade, calendário (setas, Enter, Escape) e envio só com teclado."
   },
   {
    "id": "ACES-07",

@@ -10,7 +10,6 @@ import { FormHome } from "./filtros";
 import { Compartilhar } from "./compartilhar";
 import { Vazio, Acao, Linha, Secao, Erro, OfertaAviasales, AvisoAfiliado, AvisoPreco, plural } from "./blocos";
 import { Fragment } from "react";
-import { Button } from "@/components/ui/button";
 import { CalendarDays } from "lucide-react";
 
 export const dynamic = "force-dynamic";
@@ -153,9 +152,9 @@ export default async function Home({ searchParams }) {
           <p className="mt-[1.5em] text-[0.95em] text-muted-foreground">Dá pra mudar a data? Compare o preço dia a dia:</p>
           <div className="mt-[1em] flex flex-wrap gap-[0.5em]">
             {lista.slice(0, 3).map((v) => (
-              <Button key={v.destino} variant="outline" className="h-[44px] rounded-full px-[1em] text-[0.9em]" nativeButton={false} render={<a href={`/melhor-dia?origem=${v.origem}&destino=${v.destino}${data ? `&data=${data}&folga=${Math.max(folga, 1)}` : ""}`} />}>
-                <CalendarDays data-icon="inline-start" aria-hidden="true" /> {nome(origem)} → {nome(v.destino)}
-              </Button>
+              <a key={v.destino} href={`/melhor-dia?origem=${v.origem}&destino=${v.destino}${data ? `&data=${data}&folga=${Math.max(folga, 1)}` : ""}`} className="inline-flex min-h-[44px] max-w-full items-center gap-[0.5em] rounded-full border bg-card px-[1em] py-[0.25em] text-[0.9em] font-medium outline-none transition-colors hover:bg-muted focus-visible:ring-3 focus-visible:ring-ring/50">
+                <CalendarDays className="size-[1em] shrink-0" aria-hidden="true" /> {nome(origem)} → {nome(v.destino)}
+              </a>
             ))}
           </div>
         </>

@@ -5,6 +5,8 @@ import { leituras } from "./dados";
 import { chamar, temApi } from "./api";
 import { hojeIso, somaDias } from "./formato";
 
+const TETO = 20000; // o máximo que a API aceita em "valor"
+
 /** { SAO: ["FLN", ...] }: os destinos lidos a partir de cada origem. */
 function agrupar(trechos) {
   const m = {};
@@ -16,14 +18,16 @@ function agrupar(trechos) {
 export async function dadosHome({ origem, valor, dias, de, ate }) {
   if (temApi()) {
     const [r, t] = await Promise.all([
-      chamar("/api/destinos", de && ate ? { origem, valor, de, ate } : { origem, valor, dias }),
+      // Pede sempre sem teto e filtra aqui: assim todo valor sai da mesma leitura (mesmo cache)
+      // e um destino que aparece por até R$ 500 nunca some ao subir pra R$ 600.
+      chamar("/api/destinos", de && ate ? { origem, valor: TETO, de, ate } : { origem, valor: TETO, dias }),
       chamar("/api/trechos"),
     ]);
     const origens = [...new Set((t?.trechos || []).map((x) => x.origem))].sort();
     // Se o banco falhar (por exemplo, limite diário do plano gratuito), cai pros arquivos do repositório.
     if (r !== null && t !== null) {
       return {
-        lista: (r?.destinos || []).map((d) => ({ ...d, origem })),
+        lista: (r?.destinos || []).filter((d) => d.preco <= valor).map((d) => ({ ...d, origem })),
         origens,
         lidoEm: r?.lido_em || "",
         erro: false,
@@ -35,8 +39,11 @@ export async function dadosHome({ origem, valor, dias, de, ate }) {
   const hoje = hojeIso();
   const inicio = de && de > hoje ? de : hoje;
   const limite = ate || somaDias(hoje, dias);
+  const agora = Date.now();
   const porDestino = new Map();
   for (const v of voos) {
+    // Mesmo critério do banco: preço válido e voo que ainda não decolou.
+    if (!(v.preco > 0) || new Date(`${v.data_voo}T${v.h_saida || "23:59"}:00-03:00`).getTime() <= agora) continue;
     if (v.origem !== origem || v.preco > valor || v.data_voo < inicio || v.data_voo > limite) continue;
     const atual = porDestino.get(v.destino);
     if (!atual || v.preco < atual.preco || (v.preco === atual.preco && v.paradas < atual.paradas)) porDestino.set(v.destino, v);

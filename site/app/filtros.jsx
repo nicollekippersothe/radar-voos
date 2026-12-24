@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeftRight, ArrowRight, LoaderCircle } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { erroDoValor, numero } from "@/lib/entrada";
+import { Calendario, curto, soma } from "./calendario";
 import { Cidade } from "./cidade";
 
 // 16px no mínimo: abaixo disso o iPhone dá zoom sozinho ao tocar no campo.
@@ -60,20 +61,42 @@ function Dinheiro({ rotulo, valor, erro, onChange }) {
   );
 }
 
-function Data({ rotulo, data, minData, erro, onChange }) {
+function Data({ rotulo, erro, ...resto }) {
   return (
     <Campo rotulo={rotulo} erro={erro}>
-      {({ id, erroId }) => (
-        <Input
-          id={id} type="date" name="data" defaultValue={data} min={minData} onChange={onChange}
-          aria-invalid={erro ? true : undefined} aria-describedby={erro ? erroId : undefined} className={ENTRADA}
-        />
-      )}
+      {(ids) => <Calendario {...ids} {...resto} erro={erro} className={ENTRADA} />}
     </Campo>
   );
 }
 
-const FOLGAS = [["0", "Só esse dia"], ["1", "1 dia pra cada lado"], ["2", "2 dias pra cada lado"], ["3", "3 dias pra cada lado"]];
+/** Poucas opções, todas à vista. Por baixo são radios do navegador. */
+function Botoes({ rotulo, name, valor, opcoes, onChange }) {
+  return (
+    <fieldset className="min-w-0">
+      <legend className="t-label mb-[0.5em] text-muted-foreground">{rotulo}</legend>
+      <div className="flex w-fit max-w-full flex-wrap gap-0.5 rounded-[24px] bg-muted p-0.5">
+        {opcoes.map(([v, r]) => (
+          <label key={v} className="flex min-h-[44px] cursor-pointer items-center rounded-full px-[0.8em] text-[0.95em] font-medium text-muted-foreground transition-colors hover:text-foreground has-checked:bg-foreground has-checked:text-background has-focus-visible:ring-3 has-focus-visible:ring-ring/50">
+            <input type="radio" name={name} value={v} checked={String(valor) === v} onChange={() => onChange(v)} className="sr-only" />
+            {r}
+          </label>
+        ))}
+      </div>
+    </fieldset>
+  );
+}
+
+const FOLGAS = [["0", "Só esse dia"], ["1", "± 1 dia"], ["2", "± 2 dias"], ["3", "± 3 dias"]];
+
+function Folga({ rotulo, data, folga, setFolga, minData, opcoes = FOLGAS }) {
+  const de = data && soma(data, -folga);
+  return (
+    <div className="flex min-w-0 flex-col gap-[0.5em]">
+      <Botoes rotulo={rotulo} name="folga" valor={folga} opcoes={opcoes} onChange={(v) => setFolga(Number(v))} />
+      {data && folga > 0 && <p className="text-[0.85em] text-muted-foreground" aria-live="polite">Entram voos de {curto(de < minData ? minData : de)} a {curto(soma(data, folga))}.</p>}
+    </div>
+  );
+}
 
 /** De e Pra, com o botão de inverter no meio. A lista de destinos acompanha a origem escolhida. */
 function Trecho({ de = "De", pra = "Pra", origem, destino, setOrigem, setDestino, trechos, grupo, erros, setErro }) {
@@ -126,15 +149,10 @@ function useBusca() {
       const e = erroDoValor(q.get("valor"));
       if (e) novos.valor = e; else q.set("valor", numero(q.get("valor")));
     }
-    const data = form.elements.namedItem("data");
-    if (data) {
-      if (data.validity.badInput) novos.data = "Essa data não existe. Confira dia e mês.";
-      else if (data.validity.rangeUnderflow) novos.data = "Essa data já passou. Escolha de hoje em diante.";
-      else if (!data.value && q.get("modo") === "data") novos.data = "Escolha o dia da viagem.";
-    }
+    if (q.get("modo") === "data" && !q.get("data")) novos.data = "Escolha o dia da viagem.";
     setErros(novos);
     if (Object.keys(novos).length) {
-      setTimeout(() => form.querySelector("[aria-invalid=true]")?.focus());
+      setTimeout(() => form.querySelector("[aria-invalid=true], [data-erro=true]")?.focus());
       return;
     }
     q.delete("modo");
@@ -178,45 +196,27 @@ function Formulario({ busca, acao, children }) {
   );
 }
 
-const PAR = "grid gap-[1em] grid-cols-[repeat(auto-fit,minmax(min(100%,10em),1fr))]";
+const MODOS = [["janela", "Próximos dias"], ["data", "Data exata"]];
 
-function Modo({ modo, setModo }) {
-  return (
-    <fieldset>
-      <legend className="t-label mb-[0.5em] text-muted-foreground">Quando</legend>
-      <div className="flex w-fit max-w-full flex-wrap gap-0.5 rounded-[24px] bg-muted p-0.5">
-        {[["janela", "Próximos dias"], ["data", "Data exata"]].map(([v, r]) => (
-          <label key={v} className="flex min-h-[44px] cursor-pointer items-center rounded-full px-[1em] text-[0.95em] font-medium text-muted-foreground transition-colors hover:text-foreground has-checked:bg-foreground has-checked:text-background has-focus-visible:ring-3 has-focus-visible:ring-ring/50">
-            <input type="radio" name="modo" value={v} checked={modo === v} onChange={() => setModo(v)} className="sr-only" />
-            {r}
-          </label>
-        ))}
-      </div>
-    </fieldset>
-  );
-}
-
-export function FormHome({ origem: inicial, origens, valor, dias, janelas, data = "", folga = 1, minData }) {
+export function FormHome({ origem: inicial, origens, valor, dias, janelas, data: dataInicial = "", folga: folgaInicial = 1, minData }) {
   const busca = useBusca();
   const [origem, setOrigem] = useState(inicial);
-  const [modo, setModo] = useState(data ? "data" : "janela");
+  const [modo, setModo] = useState(dataInicial ? "data" : "janela");
+  const [data, setData] = useState(dataInicial);
+  const [folga, setFolga] = useState(folgaInicial);
   return (
     <Formulario busca={busca} acao="Ver destinos">
       <div className="grid grid-cols-1 gap-[1em] sm:grid-cols-2">
         <Cidade name="origem" rotulo="Saindo de" valor={origem} onChange={setOrigem} lidas={origens} erro={busca.erros.origem} onErro={(t) => busca.setErro("origem", t)} />
         <Dinheiro rotulo="Quero gastar até" valor={valor} erro={busca.erros.valor} onChange={() => busca.setErro("valor", "")} />
       </div>
-      <div className="grid grid-cols-1 gap-[1em] sm:grid-cols-[auto_1fr] sm:items-end">
-        <Modo modo={modo} setModo={setModo} />
-        {modo === "janela" ? (
-          <Escolha rotulo="Período" name="dias" valor={String(dias)} opcoes={janelas} />
-        ) : (
-          <div className={PAR}>
-            <Data rotulo="Quero ir em" data={data} minData={minData} erro={busca.erros.data} onChange={() => busca.setErro("data", "")} />
-            <Escolha rotulo="Posso mexer" name="folga" valor={String(folga)} opcoes={FOLGAS} />
-          </div>
-        )}
+      <div className="grid grid-cols-1 gap-[1em] sm:grid-cols-[auto_1fr]">
+        <Botoes rotulo="Quando" name="modo" valor={modo} opcoes={MODOS} onChange={setModo} />
+        {modo === "janela"
+          ? <Escolha rotulo="Período" name="dias" valor={String(dias)} opcoes={janelas} />
+          : <Data rotulo="Quero ir em" valor={data} folga={folga} min={minData} erro={busca.erros.data} onChange={(d) => { setData(d); busca.setErro("data", ""); }} />}
       </div>
+      {modo === "data" && <Folga rotulo="Posso mexer na data" data={data} folga={folga} setFolga={setFolga} minData={minData} />}
     </Formulario>
   );
 }
@@ -227,30 +227,32 @@ function useTrecho(origem, destino, trechos, busca, grupo) {
   return { origem: o, destino: d, setOrigem, setDestino, trechos, grupo, erros: busca.erros, setErro: busca.setErro };
 }
 
-export function FormDia({ origem, destino, trechos, diretos, data = "", folga = 2, minData }) {
+export function FormDia({ origem, destino, trechos, diretos, data: dataInicial = "", folga: folgaInicial = 2, minData }) {
   const busca = useBusca();
   const trecho = useTrecho(origem, destino, trechos, busca);
-  const [temData, setTemData] = useState(!!data);
+  const [data, setData] = useState(dataInicial);
+  const [folga, setFolga] = useState(folgaInicial || 2);
   return (
     <Formulario busca={busca} acao="Comparar dias">
       <Trecho {...trecho} />
       <div className="grid grid-cols-1 gap-[1em] sm:grid-cols-3">
         <Escolha rotulo="Voos" name="diretos" valor={diretos ? "1" : "0"} opcoes={[["1", "Só diretos"], ["0", "Com paradas também"]]} />
-        <Data rotulo="Quero ir em (opcional)" data={data} minData={minData} erro={busca.erros.data} onChange={(e) => { setTemData(!!e.target.value); busca.setErro("data", ""); }} />
-        {temData && <Escolha rotulo="Comparar com" name="folga" valor={String(folga)} opcoes={FOLGAS.slice(1)} />}
+        <Data rotulo="Quero ir em (opcional)" valor={data} folga={data ? folga : 0} min={minData} opcional onChange={setData} />
       </div>
+      {data && <Folga rotulo="Comparar com" data={data} folga={folga} setFolga={setFolga} minData={minData} opcoes={FOLGAS.slice(1)} />}
     </Formulario>
   );
 }
 
-export function FormRota({ origem, destino, trechos, cia, cias, faixa, data, minData }) {
+export function FormRota({ origem, destino, trechos, cia, cias, faixa, data: dataInicial, minData }) {
+  const [data, setData] = useState(dataInicial);
   const busca = useBusca();
   const trecho = useTrecho(origem, destino, trechos, busca, "Com histórico");
   return (
     <Formulario busca={busca} acao="Ver chance de baixar">
       <Trecho {...trecho} />
       <div className="grid grid-cols-1 gap-[1em] sm:grid-cols-3">
-        <Data rotulo="Data do voo" data={data} minData={minData} erro={busca.erros.data} onChange={() => busca.setErro("data", "")} />
+        <Data rotulo="Data do voo" valor={data} min={minData} onChange={setData} />
         <Escolha rotulo="Companhia" name="cia" valor={cia} opcoes={cias} />
         <Escolha rotulo="Horário do voo" name="faixa" valor={faixa} opcoes={[["", "Qualquer hora"], ["madrugada", "Madrugada"], ["manha", "Manhã"], ["tarde", "Tarde"], ["noite", "Noite"]]} />
       </div>

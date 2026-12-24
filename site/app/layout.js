@@ -37,6 +37,12 @@ export default function Layout({ children }) {
       </head>
       <body className="min-h-dvh flex flex-col">
         <a href="#conteudo" className="sr-only focus:not-sr-only focus:fixed focus:left-[1em] focus:top-[1em] focus:z-50 focus:rounded-md focus:bg-card focus:px-[1em] focus:py-[0.75em] focus:shadow-lg">Pular pro conteúdo</a>
+        <aside aria-label="Versão beta" className="border-b bg-muted text-[0.85em]">
+          <p className="shell flex min-h-[2.75em] items-center gap-[0.75em] py-[0.5em] text-muted-foreground">
+            <span className="shrink-0 rounded-full bg-foreground px-[0.6em] py-[0.1em] text-[0.85em] font-semibold text-background">Beta</span>
+            <span>Ainda em teste. Confira o preço no site de quem vende antes de comprar.</span>
+          </p>
+        </aside>
         {/* No celular o logo rola pra fora e só as abas ficam presas no topo. */}
         <header className="sticky top-[-44px] z-20 border-b bg-background sm:top-0">
           <div className="shell flex flex-col justify-between pb-[0.4em] sm:h-[3.75em] sm:flex-row sm:items-center sm:gap-4 sm:pb-0">
