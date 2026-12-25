@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25 02:31",
+ "atualizado_em": "2026-12-25 03:09",
  "eventos": {
   "3311c37c2a": {
    "base": null,
@@ -59,7 +59,7 @@
    "preco": 198,
    "preco_inicial": 198,
    "saida": "21:55",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-25 02:31",
    "voos_parecidos": 7
@@ -143,7 +143,7 @@
    "preco": 312,
    "preco_inicial": 312,
    "saida": "17:50",
-   "status": "aberta",
+   "status": "voltou",
    "tipo": "barato",
    "ultima_vista": "2026-12-25 02:31",
    "voos_parecidos": 6
@@ -155,7 +155,7 @@
    "data": "2026-12-25",
    "destino": "RIO",
    "detectado_em": "2026-12-25 02:31",
-   "horas_ate_saida": 14.7,
+   "horas_ate_saida": 14.0,
    "id": "d3eeb5e828",
    "mediana_rota": 1763,
    "menor_preco": 284,
@@ -166,7 +166,7 @@
    "saida": "17:10",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-25 02:31",
+   "ultima_vista": "2026-12-25 03:09",
    "voos_parecidos": 0
   },
   "f379f2be8f": {
@@ -176,7 +176,7 @@
    "data": "2026-12-25",
    "destino": "JOI",
    "detectado_em": "2026-12-25 02:31",
-   "horas_ate_saida": 6.7,
+   "horas_ate_saida": 6.1,
    "id": "f379f2be8f",
    "mediana_rota": 1756,
    "menor_preco": 496,
@@ -187,7 +187,7 @@
    "saida": "09:15",
    "status": "aberta",
    "tipo": "barato",
-   "ultima_vista": "2026-12-25 02:31",
+   "ultima_vista": "2026-12-25 03:09",
    "voos_parecidos": 0
   },
   "fc048cd35d": {
