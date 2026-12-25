@@ -37,15 +37,22 @@ export default function Layout({ children }) {
       </head>
       <body className="min-h-dvh flex flex-col">
         <a href="#conteudo" className="sr-only focus:not-sr-only focus:fixed focus:left-[1em] focus:top-[1em] focus:z-50 focus:rounded-md focus:bg-card focus:px-[1em] focus:py-[0.75em] focus:shadow-lg">Pular pro conteúdo</a>
-        <header className="sticky top-0 z-20 border-b bg-background">
-          <div className="shell flex h-[3.75em] items-center justify-between gap-4">
-            <a href="/" className="flex min-h-[44px] items-center font-display text-[1.1em] font-semibold tracking-[-0.03em]">
-              Radar<span className="text-brand">.</span>
+        <aside aria-label="Versão beta" className="border-b bg-muted text-[0.85em]">
+          <p className="shell flex min-h-[2.75em] items-center gap-[0.75em] py-[0.5em] text-muted-foreground">
+            <span className="shrink-0 rounded-full bg-foreground px-[0.6em] py-[0.1em] text-[0.85em] font-semibold text-background">Beta</span>
+            <span>Ainda em teste. Confira o preço no site de quem vende antes de comprar.</span>
+          </p>
+        </aside>
+        {/* No celular o logo rola pra fora e só as abas ficam presas no topo. */}
+        <header className="sticky top-[-44px] z-20 border-b bg-background sm:top-0">
+          <div className="shell flex flex-col justify-between pb-[0.4em] sm:h-[3.75em] sm:flex-row sm:items-center sm:gap-4 sm:pb-0">
+            <a href="/" className="flex h-[44px] items-center self-start sm:self-auto font-display text-[1.1em] font-semibold tracking-[-0.03em]">
+              Radar<span className="text-brand">.</span><span className="sr-only"> Página inicial</span>
             </a>
             <Nav />
           </div>
         </header>
-        <main id="conteudo" className="shell flex-1 pb-[6em] pt-[3em]">{children}</main>
+        <main id="conteudo" className="shell flex-1 pb-[5em] pt-[2em]">{children}</main>
         <footer className="shell border-t py-[2em] text-[0.85em] text-muted-foreground">
           <div className="flex flex-col gap-[1.25em] sm:flex-row sm:items-start sm:justify-between">
             <div className="flex max-w-[52ch] flex-col gap-[0.5em]">

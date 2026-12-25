@@ -1,7 +1,8 @@
 // Esqueleto com a mesma forma da página, pra não pular o layout enquanto os dados chegam.
 export default function Carregando() {
   return (
-    <div aria-busy="true" aria-label="Carregando leituras">
+    <div aria-busy="true">
+      <p role="status" className="sr-only">Carregando preços</p>
       <div className="mb-[2.5em] flex flex-col gap-[1em]">
         <div className="h-[1.5em] w-[14em] rounded-sm bg-muted" />
         <div className="h-[6em] w-[16em] rounded-sm bg-muted" />

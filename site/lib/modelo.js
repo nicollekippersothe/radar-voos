@@ -1,6 +1,7 @@
 // Lê relatorios/modelo.json (gerado pelo analise.py) e responde, pra um voo,
 // qual a chance de cair nas 48 h antes de decolar, quanto e quando.
 import { baixar } from "./dados";
+import { hojeIso, reais } from "./formato";
 
 export async function modelo() {
   const bruto = await baixar("relatorios/modelo.json");
@@ -20,9 +21,9 @@ export function estimar(m, { origem, destino, companhia, h_saida }) {
   if (!m) return null;
   const rota = `${origem}-${destino}`;
   const chaves = [
-    [`${rota}|${companhia}|${faixaCurta(h_saida)}`, "rota, companhia e horário"],
-    [`${rota}|${companhia}`, "rota e companhia"],
-    [rota, "rota"],
+    [`${rota}|${companhia}|${faixaCurta(h_saida)}`, "mesmo trecho, companhia e horário"],
+    [`${rota}|${companhia}`, "mesmo trecho e companhia"],
+    [rota, "mesmo trecho"],
   ];
   for (const [k, nivel] of chaves) {
     const no = m.nos[k];
@@ -41,16 +42,35 @@ export function tipico(m, origem, destino) {
   return m?.rotas?.[`${origem}-${destino}`] || null;
 }
 
+/**
+ * Com o que comparar o preço de hoje. O "típico" do modelo sai das últimas 48 h antes da decolagem,
+ * então só vale pra voo que sai em até 2 dias. Mais longe, usa a média do trecho na mesma antecedência.
+ * Sem base do próprio trecho, não compara.
+ */
+export function referencia(m, v) {
+  const dias = Math.round((new Date(`${v.data_voo}T12:00:00Z`) - new Date(`${hojeIso()}T12:00:00Z`)) / 86400000);
+  const rota = `${v.origem}-${v.destino}`;
+  if (dias <= 2) {
+    const valor = tipico(m, v.origem, v.destino)?.tipico;
+    return valor ? { valor, curto: "abaixo do comum", longo: `do voo mais barato do dia, que nesse trecho costuma sair por ${reais(valor)} na última hora`, perto: true } : null;
+  }
+  const c = m?.curva?.[rota];
+  const f = c?.faixas.find((x) => dias >= x.de && dias <= x.ate);
+  if (!f) return null;
+  const valor = Math.round(c.base * f.rel);
+  return { valor, curto: "abaixo da média", longo: `da média desse trecho com a mesma antecedência, ${f.rotulo} (${reais(valor)})`, perto: false };
+}
+
 /** Veredito em uma frase, pra lista e pra tela do voo. */
 export function veredito(m, v) {
   const e = estimar(m, v);
-  const t = tipico(m, v.origem, v.destino);
+  const t = referencia(m, v);
   const s = estado(m, v);
   if (!e) return null;
-  const abaixo = t?.tipico ? 1 - v.preco / t.tipico : null;
+  const abaixo = t ? 1 - v.preco / t.valor : null;
   const jaCaiu = s && s.ref && v.preco <= s.ref * (1 - (m.limiar || 0.3));
   if (jaCaiu) return { tom: "bom", curto: "já baixou", longo: `Já baixou ${Math.round(100 * (1 - v.preco / s.ref))}% em relação ao que custava antes. É o momento.`, e, abaixo };
-  if (abaixo !== null && abaixo >= 0.15) return { tom: "bom", curto: `${Math.round(100 * abaixo)}% abaixo do comum`, longo: `Está ${Math.round(100 * abaixo)}% abaixo do que esse trecho costuma custar (R$ ${t.tipico}). Compra.`, e, abaixo };
+  if (abaixo !== null && abaixo >= 0.15) return { tom: "bom", titulo: t.perto ? null : "Bom preço pra essa data.", curto: `${Math.round(100 * abaixo)}% ${t.curto}`, longo: `Está ${Math.round(100 * abaixo)}% abaixo ${t.longo}.`, e, abaixo };
   const faixaRs = e.de && e.pra ? ` Quando cai, vai de R$ ${e.de} pra R$ ${e.pra}.` : "";
   if (e.p >= 0.2) return { tom: "espera", curto: `baixa ${Math.round(100 * e.p)}% das vezes`, longo: `Voos assim baixaram de preço ${Math.round(100 * e.p)}% das vezes nas 48 h antes de sair, uns ${Math.round(e.horas_antes_med || 0)} h antes.${faixaRs} Se não precisa decidir agora, dá pra esperar.`, e, abaixo };
   return { tom: "neutro", curto: `baixa ${Math.round(100 * e.p)}% das vezes`, longo: `Voos assim raramente baixam de preço na última hora (${Math.round(100 * e.p)}% das vezes). Esperar costuma não compensar.`, e, abaixo };
