@@ -1,8 +1,8 @@
 {
- "voos_partidos": 188839,
+ "voos_partidos": 190834,
  "ruido": {
   "leituras_acima_2x_mediana_pct": 1.1,
-  "voos_afetados_pct": 12.8
+  "voos_afetados_pct": 13.2
  },
  "voos_avaliados": 102694,
  "queda_sustentada": {
@@ -11,12 +11,12 @@
  },
  "alta_sustentada_30pct": 9.5,
  "por_companhia": {
-  "Gol": {
-   "voos": 31315,
-   "queda20_pct": 6.2
-  },
   "Azul": {
    "voos": 24933,
+   "queda20_pct": 6.2
+  },
+  "Gol": {
+   "voos": 31315,
    "queda20_pct": 6.2
   },
   "LATAM": {
@@ -192,6 +192,6 @@
  ],
  "periodo": [
   "2026-09-30T15:19",
-  "2026-12-30T10:31"
+  "2026-12-31T13:31"
  ]
 }
