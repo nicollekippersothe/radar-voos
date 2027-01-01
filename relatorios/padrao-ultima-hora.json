@@ -1,8 +1,8 @@
 {
- "voos_partidos": 190834,
+ "voos_partidos": 192204,
  "ruido": {
   "leituras_acima_2x_mediana_pct": 1.1,
-  "voos_afetados_pct": 13.2
+  "voos_afetados_pct": 13.5
  },
  "voos_avaliados": 102694,
  "queda_sustentada": {
@@ -192,6 +192,6 @@
  ],
  "periodo": [
   "2026-09-30T15:19",
-  "2026-12-31T13:31"
+  "2027-01-01T13:31"
  ]
 }
