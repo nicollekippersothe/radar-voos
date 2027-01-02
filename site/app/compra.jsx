@@ -46,16 +46,16 @@ export function Compra({ curva, dataVoo, hoje, rotaNome }) {
           const best = f.i === r.melhor.i;
           const aqui = r.atual && f.i === r.atual.i;
           return (
-            <li key={f.i} className={cn("grid min-h-[44px] grid-cols-[8.5em_1fr_auto] items-center gap-[1em] rounded-md px-[0.75em] py-[0.5em]", aqui && "bg-muted")}>
+            <li key={f.i} className={cn("grid min-h-[44px] grid-cols-[minmax(0,8.5em)_1fr_minmax(0,auto)] items-center gap-[1em] rounded-md px-[0.75em] py-[0.5em]", aqui && "bg-muted")}>
               <span className="flex flex-col text-[0.9em]">
                 {f.rotulo}
-                {aqui && <span className="t-label text-brand">você está aqui</span>}
+                {aqui && <span className="t-label text-brand-texto">você está aqui</span>}
               </span>
               <span className="h-[0.75em] overflow-hidden rounded-sm bg-muted">
                 <i className={cn("block h-full rounded-sm", best ? "bg-brand" : "bg-foreground/70")} style={{ width: `${Math.max(4, (100 * f.rel) / maxRel)}%` }} />
               </span>
               <span className="t-num text-[0.9em]">
-                <b className={cn("font-display text-[1.2em] font-semibold", best && "text-brand")}>{reais(Math.round(curva.base * f.rel))}</b>
+                <b className={cn("font-display text-[1.2em] font-semibold", best && "text-brand-texto")}>{reais(Math.round(curva.base * f.rel))}</b>
                 <span className="text-muted-foreground"> · {Math.round(100 * f.mudou)}% mudaram · {f.n} voos</span>
               </span>
             </li>

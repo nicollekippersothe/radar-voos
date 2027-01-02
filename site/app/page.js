@@ -1,13 +1,15 @@
 import { nome, ORIGENS_90D } from "@/lib/dados";
+import { lerCidade, lerValor, VALOR_MAX } from "@/lib/entrada";
+import { temApi } from "@/lib/api";
+import { Anuncio } from "./anuncio";
 import { dadosHome, referencias, melhorReferencia } from "@/lib/fonte";
 import { modelo, veredito } from "@/lib/modelo";
 import { reais, intervalo, duracao, paradas, diaCurto, diaLongo, horaLeitura, lidoCurto, lidoVoo, linkGoogle, hojeIso, somaDias, distancia, lerData } from "@/lib/formato";
 import { oportunidades } from "@/lib/oportunidades";
 import { FormHome } from "./filtros";
 import { Compartilhar } from "./compartilhar";
-import { Vazio, Linha, Secao, Erro, OfertaAviasales, AvisoAfiliado, AvisoPreco } from "./blocos";
+import { Vazio, Acao, Linha, Secao, Erro, OfertaAviasales, AvisoAfiliado, AvisoPreco, plural } from "./blocos";
 import { Fragment } from "react";
-import { Button } from "@/components/ui/button";
 import { CalendarDays } from "lucide-react";
 
 export const dynamic = "force-dynamic";
@@ -15,38 +17,36 @@ export const dynamic = "force-dynamic";
 const JANELAS = [
   ["0", "Hoje"],
   ["1", "Até amanhã"],
-  ["3", "3 dias"],
-  ["7", "7 dias"],
-  ["14", "14 dias"],
-  ["30", "30 dias"],
-  ["60", "60 dias"],
-  ["90", "90 dias"],
+  ["3", "Próximos 3 dias"],
+  ["7", "Próximos 7 dias"],
+  ["14", "Próximos 14 dias"],
+  ["30", "Próximos 30 dias"],
+  ["60", "Próximos 60 dias"],
+  ["90", "Próximos 90 dias"],
 ];
 
-function Achado({ o, i }) {
+function Achado({ o }) {
   const queda = o.base && o.preco < o.base ? Math.round(100 * (1 - o.preco / o.base)) : 0;
   const etiqueta = o.tipo === "queda" && queda ? `${queda}% abaixo do que estava` : "bem abaixo do normal da rota";
   const quando = o.horas_ate_saida < 1 ? "sai em menos de 1 h" : `sai em ${Math.round(o.horas_ate_saida)} h`;
   return (
     <Linha
       href={linkGoogle(o.origem, o.destino, o.data)}
-      indice={i + 1}
       titulo={nome(o.destino)}
       etiqueta={etiqueta}
       boa
       detalhe={`${diaCurto(o.data)} · ${o.companhia} · ${quando} · ${lidoCurto(o.ultima_vista)}`}
       horario={o.chegada ? intervalo(o.saida, o.chegada) : o.saida}
       preco={reais(o.preco)}
-      aria={`${nome(o.destino)}, ${reais(o.preco)}, ${etiqueta}, ${quando}. Abre no Google Voos`}
     />
   );
 }
 
 export default async function Home({ searchParams }) {
   const sp = await searchParams;
-  const origem = (sp.origem || "SAO").toUpperCase();
-  const valor = Number(sp.valor || 500);
-  const dias = Number(sp.dias || 3);
+  const origem = lerCidade(sp.origem, "SAO");
+  const valor = lerValor(sp.valor);
+  const dias = JANELAS.some(([d]) => d === sp.dias) ? Number(sp.dias) : 3;
   const hoje = hojeIso();
   const { data, folga } = lerData(sp, 1);
   // Com data exata, a janela vai de (data - folga) até (data + folga).
@@ -57,74 +57,77 @@ export default async function Home({ searchParams }) {
   const achadosOutros = ops.lista.filter((o) => o.origem !== origem).slice(0, 3);
   const limite = data ? ate : somaDias(hoje, dias);
   const refsPorDestino = new Map(await Promise.all(lista.map(async (v) => [v.destino, await referencias(origem, v.destino)])));
-  const opcoesOrigem = (origens.length ? origens : [origem]).map((o) => [o, nome(o)]);
-  const sugestao = Math.round((valor * 1.5) / 50) * 50;
+  const lida = origens.includes(origem);
+  const quando = data ? `data=${data}&folga=${folga}` : `dias=${dias}`;
+  // Nada coube: procura o que existe de verdade em volta, pra sugerir uma busca que dá resultado.
+  const [semLimite, em30] = !erro && lida && lista.length === 0
+    ? await Promise.all([
+        dadosHome({ origem, valor: VALOR_MAX, dias, de, ate }),
+        data || dias < 30 ? dadosHome({ origem, valor, dias: 30 }) : null,
+      ])
+    : [null, null];
+  const maisBarato = semLimite?.lista.length ? semLimite.lista.reduce((a, b) => (b.preco < a.preco ? b : a)) : null;
+  const valorQueServe = maisBarato && Math.ceil(maisBarato.preco / 50) * 50;
+  const resumo = erro ? "Não conseguimos carregar os preços." : `${plural(lista.length, "destino", "destinos")} por até ${reais(valor)} saindo de ${nome(origem)}.`;
 
   return (
     <>
-      <section className="mb-[2.5em] flex flex-col gap-[1em]">
-        <span className="t-kicker text-brand">Viagens de última hora</span>
-        <h1 className="t-display max-w-[10ch]">Pra onde<br />dá pra ir?</h1>
-        <p className="t-lead max-w-[42ch] text-muted-foreground">
-          Diga quanto quer gastar e quando quer viajar, em quantos dias ou numa data exata. Mostramos o voo mais barato de cada destino, só de ida{lidoEm ? `. Preços lidos ${horaLeitura(lidoEm)}` : ""}.
+      <section className="mb-[1.5em] flex flex-col gap-[0.75em]">
+        <h1 className="t-display">Pra onde dá pra ir?</h1>
+        <p className="t-lead max-w-[52ch] text-muted-foreground">
+          Diga quanto quer gastar e quando. Mostramos o voo de ida mais barato pra cada destino.
         </p>
-        <Compartilhar titulo="Pra onde dá pra ir? Radar de Voos" />
       </section>
 
-      <FormHome origem={origem} origens={opcoesOrigem} valor={valor} dias={dias} janelas={JANELAS} data={data} folga={folga} minData={hoje} />
+      <FormHome key={`${origem}|${valor}|${quando}`} origem={origem} origens={origens} valor={valor} dias={dias} janelas={JANELAS} data={data} folga={folga} minData={hoje} />
       {!data && dias > 30 && !ORIGENS_90D.includes(origem) && (
         <p className="mt-[1em] max-w-[62ch] text-[0.9em] text-muted-foreground">
           Depois de 30 dias, lemos os voos de {nome(origem)} de 3 em 3 dias e uma vez por dia. Saindo de {ORIGENS_90D.map(nome).join(", ")}, lemos todos os dias até 90.
         </p>
       )}
-      <AvisoPreco />
-
-      {!erro && (
-        <>
-          <Secao rotulo="Fora do normal agora" titulo={`Saindo de ${nome(origem)}`} />
-          {achados.length > 0 ? (
-            <div className="divide-y rounded-lg border bg-card">
-              {achados.map((o, i) => <Achado key={o.id} o={o} i={i} />)}
-            </div>
-          ) : (
-            <p className="max-w-[60ch] text-muted-foreground">
-              Nenhum voo de {nome(origem)} está muito abaixo do normal nas próximas 24 h.
-              {achadosOutros.length > 0 && " Em outras cidades: " + achadosOutros.map((o) => `${nome(o.origem)} → ${nome(o.destino)} por ${reais(o.preco)}`).join(", ") + "."}
-            </p>
-          )}
-        </>
-      )}
+      <Anuncio>{resumo}</Anuncio>
 
       {erro ? (
         <Erro href={`/?origem=${origem}&valor=${valor}&${data ? `data=${data}&folga=${folga}` : `dias=${dias}`}`} />
+      ) : semLeituras ? (
+        <Vazio id="resultados" titulo="Ainda sem preços" texto="A primeira leitura ainda não terminou. Volte em alguns minutos." />
+      ) : !lida ? (
+        <Vazio
+          id="resultados"
+          titulo={`Ainda não lemos voos saindo de ${nome(origem)}`}
+          texto={temApi() ? "Escolha também um destino em Melhor dia: o trecho entra na fila de leitura e o preço aparece aqui depois." : "Escolha uma das cidades que aparecem primeiro na lista, em “Com preço lido”."}
+          acao={temApi() && <Acao href={`/melhor-dia?origem=${origem}`}>Escolher destino</Acao>}
+        />
       ) : lista.length === 0 ? (
         <Vazio
-          titulo={semLeituras ? "Ainda sem leituras" : `Nada por até ${reais(valor)}`}
-          texto={semLeituras
-            ? "O coletor grava a primeira leitura assim que começar a rodar. Volte em alguns minutos."
-            : data
-              ? `Saindo de ${nome(origem)} em ${diaLongo(data)}${folga ? ` (com ${folga} ${folga === 1 ? "dia" : "dias"} de folga)` : ""}, nenhum voo coube no valor. Tente um valor maior ou mais dias de folga.`
-              : `Saindo de ${nome(origem)} nesse período, nenhum voo coube no valor. Tente um valor maior ou uma janela mais longa.`}
-          acao={!semLeituras && (
-            <Button variant="outline" size="lg" className="h-[44px] rounded-md text-[1em]" nativeButton={false} render={<a href={data ? `/?origem=${origem}&valor=${sugestao}&data=${data}&folga=3` : `/?origem=${origem}&valor=${sugestao}&dias=${Math.max(dias, 7)}`} />}>
-              {data ? `Tentar com ${reais(sugestao)} e 3 dias de folga` : `Tentar com ${reais(sugestao)} em 7 dias`}
-            </Button>
-          )}
+          id="resultados"
+          titulo={`Nada por até ${reais(valor)}`}
+          texto={maisBarato
+            ? `Saindo de ${nome(origem)}${data ? ` em ${diaLongo(data)}${folga ? `, com ${plural(folga, "dia", "dias")} de folga` : ""}` : " nesse período"}, o mais barato é ${nome(maisBarato.destino)}, por ${reais(maisBarato.preco)}.`
+            : `Não temos nenhum voo lido saindo de ${nome(origem)} ${data ? `perto de ${diaLongo(data)}` : "nesse período"}.`}
+          acao={
+            <>
+              {maisBarato && <Acao href={`/?origem=${origem}&valor=${valorQueServe}&${quando}#resultados`}>Ver por até {reais(valorQueServe)}</Acao>}
+              {em30?.lista.length > 0 && <Acao href={`/?origem=${origem}&valor=${valor}&dias=30#resultados`}>Ver {plural(em30.lista.length, "destino", "destinos")} por até {reais(valor)} em 30 dias</Acao>}
+            </>
+          }
         />
       ) : (
         <>
           <Secao
-            rotulo={`${lista.length === 1 ? "1 destino" : `${lista.length} destinos`} por até ${reais(valor)}`}
-            titulo={`Saindo de ${nome(origem)}`}
+            id="resultados"
+            rotulo={`Saindo de ${nome(origem)}`}
+            titulo={`${plural(lista.length, "destino", "destinos")} por até ${reais(valor)}`}
+            acao={<Compartilhar titulo="Pra onde dá pra ir? Radar de Voos" />}
           />
+          <AvisoPreco>Cada linha abre o Google Voos no trecho e na data{lidoEm ? `. Última leitura ${horaLeitura(lidoEm)}` : ""}.</AvisoPreco>
           <div className="divide-y rounded-lg border bg-card">
-            {lista.map((v, i) => {
+            {lista.map((v) => {
               const ref = melhorReferencia(refsPorDestino.get(v.destino) || [], { hoje: data ? de : hoje, limite, valor, precoGoogle: v.preco });
               return (
               <Fragment key={v.destino}>
               <Linha
                 href={linkGoogle(v.origem, v.destino, v.data_voo)}
-                indice={i + 1}
                 titulo={nome(v.destino)}
                 etiqueta={v.paradas === 0 ? "direto" : paradas(v.paradas)}
                 boa={v.paradas === 0}
@@ -132,7 +135,6 @@ export default async function Home({ searchParams }) {
                 detalhe={`${diaCurto(v.data_voo)}${data ? ` (${distancia(v.data_voo, data)})` : ""} · ${v.companhia} · ${duracao(v.duracao_min)} · ${lidoVoo(v, lidoEm)}`}
                 horario={intervalo(v.h_saida, v.h_chegada)}
                 preco={reais(v.preco)}
-                aria={`${nome(v.destino)}, ${reais(v.preco)}, ${diaCurto(v.data_voo)}, ${v.companhia}, ${paradas(v.paradas)}. Abre no Google Voos`}
               />
               {ref && (
                 <OfertaAviasales
@@ -141,31 +143,40 @@ export default async function Home({ searchParams }) {
                   dia={diaCurto(ref.data_voo)}
                   companhia={ref.companhia}
                   diferenca={Math.round((100 * (v.preco - ref.referencia)) / v.preco)}
-                  aria={`Aviasales viu ${reais(ref.referencia)} para ${nome(v.destino)} em ${diaCurto(ref.data_voo)}. Abre o Aviasales`}
                 />
               )}
               </Fragment>
               );
             })}
           </div>
-          <p className="mt-[1.5em] max-w-[60ch] text-[0.95em] text-muted-foreground">
-            Quer um trecho específico, como {nome(origem)} → Curitiba? Escolha o destino na aba{" "}
-            <a className="font-medium text-foreground underline underline-offset-4" href={`/melhor-dia?origem=${origem}`}>Melhor dia</a>.
-          </p>
+          <p className="mt-[1.5em] text-[0.95em] text-muted-foreground">Dá pra mudar a data? Compare o preço dia a dia:</p>
           <div className="mt-[1em] flex flex-wrap gap-[0.5em]">
             {lista.slice(0, 3).map((v) => (
-              <Button key={v.destino} variant="outline" className="h-[44px] rounded-full px-[1em] text-[0.9em]" nativeButton={false} render={<a href={`/melhor-dia?origem=${v.origem}&destino=${v.destino}${data ? `&data=${data}&folga=${Math.max(folga, 1)}` : ""}`} />}>
-                <CalendarDays data-icon="inline-start" /> {data ? "Comparar dias:" : "Vale esperar?"} {nome(v.destino)}
-              </Button>
+              <a key={v.destino} href={`/melhor-dia?origem=${v.origem}&destino=${v.destino}${data ? `&data=${data}&folga=${Math.max(folga, 1)}` : ""}`} className="inline-flex min-h-[44px] max-w-full items-center gap-[0.5em] rounded-full border bg-card px-[1em] py-[0.25em] text-[0.9em] font-medium outline-none transition-colors hover:bg-muted focus-visible:ring-3 focus-visible:ring-ring/50">
+                <CalendarDays className="size-[1em] shrink-0" aria-hidden="true" /> {nome(origem)} → {nome(v.destino)}
+              </a>
             ))}
           </div>
         </>
       )}
 
-      <p className="mt-[3em] max-w-[60ch] text-[0.85em] leading-[1.4] text-muted-foreground">
-        Os preços mudam a qualquer momento. Cada linha abre o Google Voos no trecho e na data pra você conferir antes de comprar.
-      </p>
-      <AvisoAfiliado />
+      {!erro && (
+        <>
+          <Secao rotulo="Próximas 24 horas" titulo={`Preço fora do normal saindo de ${nome(origem)}`} />
+          {achados.length > 0 ? (
+            <div className="divide-y rounded-lg border bg-card">
+              {achados.map((o) => <Achado key={o.id} o={o} />)}
+            </div>
+          ) : (
+            <p className="max-w-[60ch] text-muted-foreground">
+              Nenhum voo muito abaixo do normal agora.
+              {achadosOutros.length > 0 && " Em outras cidades: " + achadosOutros.map((o) => `${nome(o.origem)} → ${nome(o.destino)} por ${reais(o.preco)}`).join(", ") + "."}
+            </p>
+          )}
+        </>
+      )}
+
+      {temApi() && <AvisoAfiliado />}
     </>
   );
 }
